@@ -1,0 +1,1700 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: fungi_odb12 (Creation date: 2026-05-22, number of genomes: 144, number of BUSCOs: 1122)
+# Busco id	Status	Sequence	Gene Start	Gene End	Strand	Score	Length	OrthoDB url	Description
+364at4751	Duplicated	tig00000358	205077	214138	+	205.8	135	https://v12-1.orthodb.org/?query=364at4751	ribosomal protein
+364at4751	Duplicated	tig00000016	14916	15402	+	201.0	129	https://v12-1.orthodb.org/?query=364at4751	ribosomal protein
+876at4751	Complete	tig00000370	465768	465031	-	198.0	166	https://v12-1.orthodb.org/?query=876at4751	vacuolar protein
+916at4751	Missing
+1235at4751	Duplicated	tig00000014	12463	11875	-	218.0	183	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+1235at4751	Duplicated	tig00000360	16213	16801	+	218.0	183	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+1235at4751	Duplicated	tig00000359	327280	328013	+	211.3	180	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+3395at4751	Complete	tig00000246	230407	229658	-	266.9	188	https://v12-1.orthodb.org/?query=3395at4751	Riboflavin synthase
+4181at4751	Duplicated	tig00000363	126747	130854	+	1024.7	855	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000426	6716	14663	+	962.5	838	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000209	121960	109796	-	991.6	836	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000401	143172	151659	+	959.0	836	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000427	118589	116021	-	959.8	835	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000401	57634	60515	+	957.4	835	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000255	87006	80758	-	972.5	834	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000400	218523	221019	+	937.7	818	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	tig00000426	69841	72328	+	954.2	817	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4585at4751	Missing
+5586at4751	Duplicated	tig00000332	169886	170358	+	202.6	124	https://v12-1.orthodb.org/?query=5586at4751	methionine sulfoxide reductase
+5586at4751	Duplicated	tig00000047	2899	3460	+	199.0	124	https://v12-1.orthodb.org/?query=5586at4751	methionine sulfoxide reductase
+8559at4751	Duplicated	tig00000173	2738	12069	+	618.7	458	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+8559at4751	Duplicated	tig00000389	17	9345	+	618.7	458	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+8559at4751	Duplicated	tig00000388	18480	26320	+	611.8	434	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+10025at4751	Complete	tig00000386	92559	96230	+	467.4	367	https://v12-1.orthodb.org/?query=10025at4751	transcription factor
+10105at4751	Complete	tig00000346	259621	259216	-	153.4	143	https://v12-1.orthodb.org/?query=10105at4751	multiprotein bridging factor
+10282at4751	Missing
+10895at4751	Fragmented	tig00000210	60159	59256	-	182.6	212	https://v12-1.orthodb.org/?query=10895at4751	mitochondrial distribution and morphology protein 10
+11825at4751	Complete	tig00000468	231514	232482	+	163.4	263	https://v12-1.orthodb.org/?query=11825at4751	Pyridoxal kinase
+12028at4751	Duplicated	tig00000243	39794	40966	+	452.4	303	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12028at4751	Duplicated	tig00000474	55076	53916	-	447.7	303	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12028at4751	Duplicated	tig00000235	28251	29396	+	446.8	303	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12028at4751	Duplicated	tig00000386	385844	387015	+	432.1	303	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12345at4751	Complete	tig00000418	84943	74913	-	361.1	301	https://v12-1.orthodb.org/?query=12345at4751	sphingolipid
+12412at4751	Complete	tig00000438	216520	215651	-	260.9	224	https://v12-1.orthodb.org/?query=12412at4751	ribosomal protein
+12489at4751	Complete	tig00000461	6126	13760	+	857.0	617	https://v12-1.orthodb.org/?query=12489at4751	GTPase
+12915at4751	Complete	tig00000398	296269	297214	+	227.5	210	https://v12-1.orthodb.org/?query=12915at4751	methyltransferase
+14010at4751	Duplicated	tig00000372	192629	193361	+	270.0	158	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14010at4751	Duplicated	tig00000288	12965	12485	-	267.2	157	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14010at4751	Duplicated	tig00000268	237824	238302	+	258.7	157	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14267at4751	Complete	tig00000389	141924	140369	-	699.7	412	https://v12-1.orthodb.org/?query=14267at4751	Phosphoglycerate kinase
+15567at4751	Duplicated	tig00000346	935468	923686	-	163.5	225	https://v12-1.orthodb.org/?query=15567at4751	6 phosphogluconolactonase
+15567at4751	Duplicated	tig00000381	73309	72446	-	153.0	223	https://v12-1.orthodb.org/?query=15567at4751	6 phosphogluconolactonase
+15567at4751	Duplicated	tig00000271	5867	73	-	165.1	208	https://v12-1.orthodb.org/?query=15567at4751	6 phosphogluconolactonase
+15592at4751	Complete	tig00000398	132944	139019	+	1394.0	2016	https://v12-1.orthodb.org/?query=15592at4751	ap-1 accessory protein
+15871at4751	Complete	tig00000411	55707	54663	-	367.5	299	https://v12-1.orthodb.org/?query=15871at4751	initiation factor
+16070at4751	Missing
+16188at4751	Duplicated	tig00000150	102578	99576	-	502.7	702	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+16188at4751	Duplicated	tig00000428	453614	443724	-	484.7	681	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+16188at4751	Duplicated	tig00000484	194884	192854	-	458.0	677	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+17285at4751	Duplicated	tig00000005	72860	72539	-	148.7	101	https://v12-1.orthodb.org/?query=17285at4751	cytochrome C oxidase
+17285at4751	Duplicated	tig00000346	15832	15511	-	148.7	101	https://v12-1.orthodb.org/?query=17285at4751	cytochrome C oxidase
+19843at4751	Duplicated	tig00000246	82592	83216	+	376.6	206	https://v12-1.orthodb.org/?query=19843at4751	60S ribosomal protein
+19843at4751	Duplicated	tig00000287	12981	12357	-	376.6	206	https://v12-1.orthodb.org/?query=19843at4751	60S ribosomal protein
+20548at4751	Duplicated	tig00000398	382200	381720	-	150.8	126	https://v12-1.orthodb.org/?query=20548at4751	ribosomal protein
+20548at4751	Duplicated	tig00000249	56774	56159	-	149.1	125	https://v12-1.orthodb.org/?query=20548at4751	ribosomal protein
+21370at4751	Duplicated	tig00000146	46106	46713	+	200.7	139	https://v12-1.orthodb.org/?query=21370at4751	Prefoldin
+21370at4751	Duplicated	tig00000354	805625	806234	+	200.7	139	https://v12-1.orthodb.org/?query=21370at4751	Prefoldin
+21370at4751	Duplicated	tig00000355	5217	5824	+	200.7	139	https://v12-1.orthodb.org/?query=21370at4751	Prefoldin
+21625at4751	Duplicated	tig00000419	412381	411173	-	204.1	197	https://v12-1.orthodb.org/?query=21625at4751	histone-lysine N-methyltransferase, H3 lysine-79 specific
+21625at4751	Duplicated	tig00000107	203116	213232	+	209.6	196	https://v12-1.orthodb.org/?query=21625at4751	histone-lysine N-methyltransferase, H3 lysine-79 specific
+22306at4751	Duplicated	tig00000363	533121	531480	-	763.9	480	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+22306at4751	Duplicated	tig00000363	440130	438530	-	790.5	477	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+22306at4751	Duplicated	tig00000382	169460	167859	-	787.9	477	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+24371at4751	Complete	tig00000389	335448	333798	-	399.5	413	https://v12-1.orthodb.org/?query=24371at4751	aminopeptidase
+25050at4751	Missing
+27395at4751	Duplicated	tig00000450	424599	418666	-	90.4	68	https://v12-1.orthodb.org/?query=27395at4751	Mitochondrial pyruvate carrier
+27395at4751	Duplicated	tig00000462	51954	52260	+	90.4	67	https://v12-1.orthodb.org/?query=27395at4751	Mitochondrial pyruvate carrier
+28580at4751	Missing
+28883at4751	Complete	tig00000482	247535	248509	+	308.0	298	https://v12-1.orthodb.org/?query=28883at4751	carrier protein
+29111at4751	Complete	tig00000344	599129	598824	-	93.2	64	https://v12-1.orthodb.org/?query=29111at4751	mitochondrial import inner membrane translocase subunit
+30903at4751	Complete	tig00000389	290359	291459	+	239.3	200	https://v12-1.orthodb.org/?query=30903at4751	racemase
+31074at4751	Missing
+31812at4751	Missing
+32154at4751	Fragmented	tig00000466	199169	199874	+	71.8	99	https://v12-1.orthodb.org/?query=32154at4751	Coiled-coil domain-containing protein
+33613at4751	Complete	tig00000431	396155	397153	+	381.4	265	https://v12-1.orthodb.org/?query=33613at4751	surfeit locus protein
+35012at4751	Duplicated	tig00000346	614827	618370	+	346.4	349	https://v12-1.orthodb.org/?query=35012at4751	DNA polymerase
+35012at4751	Duplicated	tig00000051	35070	36994	+	318.2	340	https://v12-1.orthodb.org/?query=35012at4751	DNA polymerase
+35231at4751	Complete	tig00000406	280545	279215	-	302.9	386	https://v12-1.orthodb.org/?query=35231at4751	ubiquinol cytochrome c reductase
+35315at4751	Complete	tig00000203	23245	28851	+	144.9	206	https://v12-1.orthodb.org/?query=35315at4751	RWD domain-containing protein
+35796at4751	Duplicated	tig00000141	121100	123348	+	584.7	417	https://v12-1.orthodb.org/?query=35796at4751	gamma-glutamyl phosphate reductase
+35796at4751	Duplicated	tig00000404	329289	327970	-	588.4	409	https://v12-1.orthodb.org/?query=35796at4751	gamma-glutamyl phosphate reductase
+35796at4751	Duplicated	tig00000404	335761	338212	+	560.5	388	https://v12-1.orthodb.org/?query=35796at4751	gamma-glutamyl phosphate reductase
+35882at4751	Complete	tig00000370	746749	743923	-	1052.5	726	https://v12-1.orthodb.org/?query=35882at4751	ATPase
+35915at4751	Duplicated	tig00000209	323086	322693	-	167.9	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+35915at4751	Duplicated	tig00000253	122720	123113	+	167.9	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+35915at4751	Duplicated	tig00000273	97218	96825	-	167.9	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+36190at4751	Duplicated	tig00000052	33066	33640	+	76.6	117	https://v12-1.orthodb.org/?query=36190at4751	DNA-directed RNA polymerase III subunit
+36190at4751	Duplicated	tig00000346	459704	460278	+	76.6	117	https://v12-1.orthodb.org/?query=36190at4751	DNA-directed RNA polymerase III subunit
+36731at4751	Duplicated	tig00000116	85233	75073	-	503.0	445	https://v12-1.orthodb.org/?query=36731at4751	s import receptor
+36731at4751	Duplicated	tig00000439	142133	135761	-	479.1	445	https://v12-1.orthodb.org/?query=36731at4751	s import receptor
+37447at4751	Missing
+37776at4751	Duplicated	tig00000417	51135	52033	+	239.9	236	https://v12-1.orthodb.org/?query=37776at4751	cell cycle control protein
+37776at4751	Duplicated	tig00000128	31403	30501	-	237.8	236	https://v12-1.orthodb.org/?query=37776at4751	cell cycle control protein
+38017at4751	Fragmented	tig00000079	51451	55511	+	119.7	133	https://v12-1.orthodb.org/?query=38017at4751	ribonuclease
+39397at4751	Duplicated	tig00000014	29646	27566	-	302.9	383	https://v12-1.orthodb.org/?query=39397at4751	kri1
+39397at4751	Duplicated	tig00000359	310844	312924	+	302.8	383	https://v12-1.orthodb.org/?query=39397at4751	kri1
+39851at4751	Complete	tig00000344	356158	355274	-	226.4	216	https://v12-1.orthodb.org/?query=39851at4751	SHY1
+39895at4751	Missing
+40677at4751	Duplicated	tig00000346	185366	194837	+	549.0	529	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+40677at4751	Duplicated	tig00000006	65428	61141	-	548.4	523	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+41323at4751	Complete	tig00000366	156154	154609	-	336.1	374	https://v12-1.orthodb.org/?query=41323at4751	tRNA dimethylallyltransferase
+42512at4751	Missing
+43491at4751	Missing
+44701at4751	Missing
+44704at4751	Duplicated	tig00000350	61433	63117	+	765.3	463	https://v12-1.orthodb.org/?query=44704at4751	Phenylalanyl-tRNA synthetase
+44704at4751	Duplicated	tig00000023	10125	11831	+	761.3	463	https://v12-1.orthodb.org/?query=44704at4751	Phenylalanyl-tRNA synthetase
+45872at4751	Complete	tig00000401	126467	126919	+	160.4	142	https://v12-1.orthodb.org/?query=45872at4751	Ribosomal protein S8
+46450at4751	Duplicated	tig00000026	126149	133476	+	339.5	264	https://v12-1.orthodb.org/?query=46450at4751	transporter
+46450at4751	Duplicated	tig00000343	584156	591510	+	338.6	264	https://v12-1.orthodb.org/?query=46450at4751	transporter
+46536at4751	Duplicated	tig00000344	55866	64533	+	357.0	375	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+46536at4751	Duplicated	tig00000079	39356	38098	-	363.8	369	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+47292at4751	Missing
+47770at4751	Complete	tig00000344	299092	299734	+	222.4	167	https://v12-1.orthodb.org/?query=47770at4751	ATP synthase
+47832at4751	Duplicated	tig00000258	5163	2614	-	490.8	399	https://v12-1.orthodb.org/?query=47832at4751	membrane protein
+47832at4751	Duplicated	tig00000231	170840	172637	+	490.0	396	https://v12-1.orthodb.org/?query=47832at4751	membrane protein
+48151at4751	Duplicated	tig00000370	359313	358861	-	162.0	113	https://v12-1.orthodb.org/?query=48151at4751	Cytochrome B-c1 complex subunit 7
+48151at4751	Duplicated	tig00000259	31647	31195	-	161.7	113	https://v12-1.orthodb.org/?query=48151at4751	Cytochrome B-c1 complex subunit 7
+49019at4751	Duplicated	tig00000254	54771	53557	-	313.8	271	https://v12-1.orthodb.org/?query=49019at4751	Peroxisomal membrane protein
+49019at4751	Duplicated	tig00000406	160793	153119	-	311.6	271	https://v12-1.orthodb.org/?query=49019at4751	Peroxisomal membrane protein
+49102at4751	Missing
+49222at4751	Duplicated	tig00000428	30807	32468	+	675.9	468	https://v12-1.orthodb.org/?query=49222at4751	Imidazole glycerol phosphate synthase
+49222at4751	Duplicated	tig00000473	4082	2424	-	672.5	468	https://v12-1.orthodb.org/?query=49222at4751	Imidazole glycerol phosphate synthase
+50140at4751	Duplicated	tig00000013	279	597	+	87.6	64	https://v12-1.orthodb.org/?query=50140at4751	ribosomal protein
+50140at4751	Duplicated	tig00000360	209009	209327	+	87.6	64	https://v12-1.orthodb.org/?query=50140at4751	ribosomal protein
+50140at4751	Duplicated	tig00000361	13335	13653	+	87.6	64	https://v12-1.orthodb.org/?query=50140at4751	ribosomal protein
+50885at4751	Duplicated	tig00000156	25135	23563	-	309.7	417	https://v12-1.orthodb.org/?query=50885at4751	Pre-mRNA-processing factor
+50885at4751	Duplicated	tig00000410	314467	316041	+	312.6	416	https://v12-1.orthodb.org/?query=50885at4751	Pre-mRNA-processing factor
+51884at4751	Duplicated	tig00000111	58094	57273	-	128.5	163	https://v12-1.orthodb.org/?query=51884at4751	protein OPI10
+51884at4751	Duplicated	tig00000439	202556	201733	-	122.9	163	https://v12-1.orthodb.org/?query=51884at4751	protein OPI10
+51884at4751	Duplicated	tig00000441	64499	65320	+	122.9	163	https://v12-1.orthodb.org/?query=51884at4751	protein OPI10
+52828at4751	Complete	tig00000346	796687	799604	+	739.8	820	https://v12-1.orthodb.org/?query=52828at4751	importin
+53333at4751	Missing
+53662at4751	Fragmented	tig00000200	20335	20161	-	40.0	40	https://v12-1.orthodb.org/?query=53662at4751	cytochrome C oxidase
+53861at4751	Complete	tig00000334	38836	39661	+	225.6	176	https://v12-1.orthodb.org/?query=53861at4751	protein
+55375at4751	Missing
+55498at4751	Complete	tig00000472	51184	52291	+	263.5	257	https://v12-1.orthodb.org/?query=55498at4751	Mitochondrial protein
+56070at4751	Missing
+56132at4751	Complete	tig00000346	158791	160226	+	255.8	208	https://v12-1.orthodb.org/?query=56132at4751	Mitochondrial carrier
+56715at4751	Missing
+57410at4751	Complete	tig00000259	59610	60065	+	96.9	98	https://v12-1.orthodb.org/?query=57410at4751	cytochrome c oxidase
+57719at4751	Duplicated	tig00000006	56986	53337	-	234.6	253	https://v12-1.orthodb.org/?query=57719at4751	Ubiquinone biosynthesis
+57719at4751	Duplicated	tig00000346	193810	197539	+	233.9	253	https://v12-1.orthodb.org/?query=57719at4751	Ubiquinone biosynthesis
+58845at4751	Complete	tig00000438	50025	50841	+	195.5	172	https://v12-1.orthodb.org/?query=58845at4751	ribosomal protein
+59206at4751	Complete	tig00000209	22804	19892	-	492.1	538	https://v12-1.orthodb.org/?query=59206at4751	nucleolar protein
+59534at4751	Duplicated	tig00000109	46438	43247	-	1317.4	988	https://v12-1.orthodb.org/?query=59534at4751	FACT complex subunit
+59534at4751	Duplicated	tig00000439	420427	423618	+	1317.4	988	https://v12-1.orthodb.org/?query=59534at4751	FACT complex subunit
+59596at4751	Duplicated	tig00000313	44205	42853	-	120.2	141	https://v12-1.orthodb.org/?query=59596at4751	U3 small nucleolar RNA-associated protein
+59596at4751	Duplicated	tig00000237	3792	1684	-	117.9	141	https://v12-1.orthodb.org/?query=59596at4751	U3 small nucleolar RNA-associated protein
+59596at4751	Duplicated	tig00000231	428598	429942	+	119.7	140	https://v12-1.orthodb.org/?query=59596at4751	U3 small nucleolar RNA-associated protein
+60002at4751	Duplicated	tig00000398	201133	200413	-	186.3	143	https://v12-1.orthodb.org/?query=60002at4751	mitochondrial import inner membrane translocase subunit
+60002at4751	Duplicated	tig00000140	7541	8266	+	186.2	143	https://v12-1.orthodb.org/?query=60002at4751	mitochondrial import inner membrane translocase subunit
+60684at4751	Duplicated	tig00000482	192437	202847	+	449.7	344	https://v12-1.orthodb.org/?query=60684at4751	translation machinery-associated protein
+60684at4751	Duplicated	tig00000223	43036	41214	-	415.2	343	https://v12-1.orthodb.org/?query=60684at4751	translation machinery-associated protein
+60826at4751	Complete	tig00000394	7158	8929	+	197.2	356	https://v12-1.orthodb.org/?query=60826at4751	UPF0662 protein
+60859at4751	Missing
+61350at4751	Complete	tig00000450	36125	35321	-	185.0	236	https://v12-1.orthodb.org/?query=61350at4751	Eukaryotic translation initiation factor 3
+61355at4751	Duplicated	tig00000260	143629	142953	-	156.3	139	https://v12-1.orthodb.org/?query=61355at4751	Mitochondrial import receptor subunit
+61355at4751	Duplicated	tig00000264	5	540	+	148.9	127	https://v12-1.orthodb.org/?query=61355at4751	Mitochondrial import receptor subunit
+61363at4751	Complete	tig00000363	517666	516235	-	228.8	438	https://v12-1.orthodb.org/?query=61363at4751	Nca2
+62393at4751	Missing
+62481at4751	Complete	tig00000396	77721	78673	+	310.5	252	https://v12-1.orthodb.org/?query=62481at4751	ribosomal protein
+62914at4751	Duplicated	tig00000344	530564	533806	+	1230.8	824	https://v12-1.orthodb.org/?query=62914at4751	glycine dehydrogenase 
+62914at4751	Duplicated	tig00000078	22967	19724	-	1221.1	824	https://v12-1.orthodb.org/?query=62914at4751	glycine dehydrogenase 
+63536at4751	Duplicated	tig00000282	94918	94103	-	228.2	212	https://v12-1.orthodb.org/?query=63536at4751	maf-like protein
+63536at4751	Duplicated	tig00000482	279896	280712	+	211.2	209	https://v12-1.orthodb.org/?query=63536at4751	maf-like protein
+64743at4751	Missing
+64866at4751	Fragmented	tig00000184	409858	408365	-	198.1	296	https://v12-1.orthodb.org/?query=64866at4751	rna polymerase ii transcription factor
+65536at4751	Duplicated	tig00000030	4730	6717	+	205.3	276	https://v12-1.orthodb.org/?query=65536at4751	tRNA methyltransferase
+65536at4751	Duplicated	tig00000333	323158	324633	+	204.3	276	https://v12-1.orthodb.org/?query=65536at4751	tRNA methyltransferase
+65678at4751	Duplicated	tig00000339	17886	4665	-	336.3	289	https://v12-1.orthodb.org/?query=65678at4751	IRE1
+65678at4751	Duplicated	tig00000338	326386	317769	-	334.7	289	https://v12-1.orthodb.org/?query=65678at4751	IRE1
+65678at4751	Duplicated	tig00000045	119140	112790	-	332.9	289	https://v12-1.orthodb.org/?query=65678at4751	IRE1
+66731at4751	Complete	tig00000389	129774	126613	-	579.1	460	https://v12-1.orthodb.org/?query=66731at4751	Patatin-like phospholipase domain-containing protein -like protein
+67177at4751	Missing
+67225at4751	Duplicated	tig00000343	126751	128238	+	244.2	213	https://v12-1.orthodb.org/?query=67225at4751	pre-mRNA-splicing factor cwc2
+67225at4751	Duplicated	tig00000269	264711	263224	-	244.1	213	https://v12-1.orthodb.org/?query=67225at4751	pre-mRNA-splicing factor cwc2
+68569at4751	Missing
+68744at4751	Missing
+68958at4751	Duplicated	tig00000370	674449	675611	+	148.1	151	https://v12-1.orthodb.org/?query=68958at4751	Protein sum2
+68958at4751	Duplicated	tig00000197	35963	34803	-	147.0	151	https://v12-1.orthodb.org/?query=68958at4751	Protein sum2
+70278at4751	Missing
+93030at4751	Duplicated	tig00000430	177873	182869	+	179.1	127	https://v12-1.orthodb.org/?query=93030at4751	Pre-mRNA-splicing factor
+93030at4751	Duplicated	tig00000454	176496	177183	+	161.6	127	https://v12-1.orthodb.org/?query=93030at4751	Pre-mRNA-splicing factor
+93102at4751	Duplicated	tig00000364	11860	10183	-	848.4	492	https://v12-1.orthodb.org/?query=93102at4751	Prolyl-tRNA synthetase
+93102at4751	Duplicated	tig00000466	133904	135581	+	848.4	492	https://v12-1.orthodb.org/?query=93102at4751	Prolyl-tRNA synthetase
+93154at4751	Complete	tig00000231	56490	55480	-	425.3	266	https://v12-1.orthodb.org/?query=93154at4751	thymidylate synthase
+93174at4751	Complete	tig00000389	44272	53152	+	229.8	212	https://v12-1.orthodb.org/?query=93174at4751	methyltransferase
+93183at4751	Duplicated	tig00000404	446395	447659	+	592.4	348	https://v12-1.orthodb.org/?query=93183at4751	E1 component alpha subunit of pyruvate dehydrogenase
+93183at4751	Duplicated	tig00000141	50752	40489	-	576.2	348	https://v12-1.orthodb.org/?query=93183at4751	E1 component alpha subunit of pyruvate dehydrogenase
+93185at4751	Duplicated	tig00000201	4221	10145	+	135.1	104	https://v12-1.orthodb.org/?query=93185at4751	acetyltransferase
+93185at4751	Duplicated	tig00000464	63179	69557	+	135.1	104	https://v12-1.orthodb.org/?query=93185at4751	acetyltransferase
+93194at4751	Duplicated	tig00000274	52837	44177	-	173.2	116	https://v12-1.orthodb.org/?query=93194at4751	ribosomal protein
+93194at4751	Duplicated	tig00000268	19211	21778	+	172.7	112	https://v12-1.orthodb.org/?query=93194at4751	ribosomal protein
+93210at4751	Duplicated	tig00000343	611930	610849	-	299.8	203	https://v12-1.orthodb.org/?query=93210at4751	isopentenyl-diphosphate Delta-isomerase
+93210at4751	Duplicated	tig00000026	155345	154718	-	299.8	202	https://v12-1.orthodb.org/?query=93210at4751	isopentenyl-diphosphate Delta-isomerase
+93213at4751	Duplicated	tig00000174	74151	73572	-	256.0	137	https://v12-1.orthodb.org/?query=93213at4751	thioredoxin-like protein
+93213at4751	Duplicated	tig00000389	192107	192682	+	256.0	137	https://v12-1.orthodb.org/?query=93213at4751	thioredoxin-like protein
+93237at4751	Complete	tig00000484	184863	184477	-	121.2	95	https://v12-1.orthodb.org/?query=93237at4751	elongin C
+93256at4751	Duplicated	tig00000260	404295	403262	-	303.7	211	https://v12-1.orthodb.org/?query=93256at4751	DOLICHOL-PHOSPHATE MANNOSYLTRANSFERASE
+93256at4751	Duplicated	tig00000263	25103	26136	+	303.7	211	https://v12-1.orthodb.org/?query=93256at4751	DOLICHOL-PHOSPHATE MANNOSYLTRANSFERASE
+93350at4751	Duplicated	tig00000178	24598	25196	+	240.7	141	https://v12-1.orthodb.org/?query=93350at4751	ribosomal protein
+93350at4751	Duplicated	tig00000366	293769	293172	-	240.7	141	https://v12-1.orthodb.org/?query=93350at4751	ribosomal protein
+93354at4751	Complete	tig00000209	23228	23948	+	312.5	186	https://v12-1.orthodb.org/?query=93354at4751	Proteasome subunit
+93432at4751	Duplicated	tig00000246	215631	217254	+	625.2	453	https://v12-1.orthodb.org/?query=93432at4751	Ribosome biogenesis protein
+93432at4751	Duplicated	tig00000250	36192	37817	+	617.4	453	https://v12-1.orthodb.org/?query=93432at4751	Ribosome biogenesis protein
+93468at4751	Duplicated	tig00000428	281778	278785	-	606.6	575	https://v12-1.orthodb.org/?query=93468at4751	spindle pole body component
+93468at4751	Duplicated	tig00000135	159356	154345	-	599.1	570	https://v12-1.orthodb.org/?query=93468at4751	spindle pole body component
+93506at4751	Complete	tig00000370	731013	730467	-	203.3	135	https://v12-1.orthodb.org/?query=93506at4751	acetyltransferase
+93740at4751	Complete	tig00000386	294038	294716	+	261.7	149	https://v12-1.orthodb.org/?query=93740at4751	ribosomal protein
+93745at4751	Missing
+93804at4751	Complete	tig00000366	428189	426977	-	238.3	247	https://v12-1.orthodb.org/?query=93804at4751	Geranylgeranyl transferase type-2 subunit alpha
+93854at4751	Missing
+93865at4751	Missing
+93867at4751	Duplicated	tig00000034	27671	28171	+	194.3	111	https://v12-1.orthodb.org/?query=93867at4751	ribosomal protein
+93867at4751	Duplicated	tig00000339	142284	133832	-	179.1	110	https://v12-1.orthodb.org/?query=93867at4751	ribosomal protein
+93881at4751	Duplicated	tig00000406	200960	210341	+	158.9	167	https://v12-1.orthodb.org/?query=93881at4751	Csl4
+93881at4751	Duplicated	tig00000254	99693	103065	+	172.8	166	https://v12-1.orthodb.org/?query=93881at4751	Csl4
+93888at4751	Duplicated	tig00000201	50655	49276	-	583.2	404	https://v12-1.orthodb.org/?query=93888at4751	UDP-N-acetylglucosamine pyrophosphorylase
+93888at4751	Duplicated	tig00000464	112641	111261	-	581.2	404	https://v12-1.orthodb.org/?query=93888at4751	UDP-N-acetylglucosamine pyrophosphorylase
+93915at4751	Missing
+93938at4751	Fragmented	tig00000428	92599	93995	+	421.9	343	https://v12-1.orthodb.org/?query=93938at4751	Farnesyltransferase beta subunit
+93943at4751	Missing
+93993at4751	Fragmented	tig00000265	27660	28131	+	137.1	130	https://v12-1.orthodb.org/?query=93993at4751	UDP-N-acetylglucosamine transferase subunit alg13
+94016at4751	Duplicated	tig00000060	11778	12651	+	451.3	228	https://v12-1.orthodb.org/?query=94016at4751	translation initiation factor
+94016at4751	Duplicated	tig00000346	1038447	1039320	+	451.3	228	https://v12-1.orthodb.org/?query=94016at4751	translation initiation factor
+94035at4751	Duplicated	tig00000260	245048	242705	-	983.0	579	https://v12-1.orthodb.org/?query=94035at4751	Oligosaccharyl transferase subunit STT3
+94035at4751	Duplicated	tig00000265	82417	84759	+	974.3	579	https://v12-1.orthodb.org/?query=94035at4751	Oligosaccharyl transferase subunit STT3
+94086at4751	Complete	tig00000344	557074	556633	-	223.7	138	https://v12-1.orthodb.org/?query=94086at4751	cell cycle control protein
+94226at4751	Complete	tig00000404	494105	494796	+	263.9	181	https://v12-1.orthodb.org/?query=94226at4751	Protein rer1
+94241at4751	Duplicated	tig00000354	290501	289285	-	406.4	290	https://v12-1.orthodb.org/?query=94241at4751	26s proteasome regulatory subunit
+94241at4751	Duplicated	tig00000234	78696	77465	-	371.6	290	https://v12-1.orthodb.org/?query=94241at4751	26s proteasome regulatory subunit
+94310at4751	Complete	tig00000372	244770	241069	-	868.4	427	https://v12-1.orthodb.org/?query=94310at4751	Adenosylhomocysteinase
+94330at4751	Duplicated	tig00000234	36528	35172	-	502.1	287	https://v12-1.orthodb.org/?query=94330at4751	60s ribosomal protein l5
+94330at4751	Duplicated	tig00000354	246150	244793	-	502.1	287	https://v12-1.orthodb.org/?query=94330at4751	60s ribosomal protein l5
+94367at4751	Duplicated	tig00000462	57077	57878	+	227.8	190	https://v12-1.orthodb.org/?query=94367at4751	DNA-directed RNA polymerase
+94367at4751	Duplicated	tig00000450	419501	418701	-	207.5	190	https://v12-1.orthodb.org/?query=94367at4751	DNA-directed RNA polymerase
+94405at4751	Complete	tig00000341	166621	156086	-	296.3	395	https://v12-1.orthodb.org/?query=94405at4751	Transcription factor
+94518at4751	Duplicated	tig00000088	18196	17489	-	131.8	94	https://v12-1.orthodb.org/?query=94518at4751	ribosomal protein
+94518at4751	Duplicated	tig00000381	178968	178262	-	131.8	94	https://v12-1.orthodb.org/?query=94518at4751	ribosomal protein
+94528at4751	Duplicated	tig00000155	46752	47673	+	336.9	219	https://v12-1.orthodb.org/?query=94528at4751	CCR4-NOT transcription complex subunit
+94528at4751	Duplicated	tig00000410	161727	160808	-	317.5	219	https://v12-1.orthodb.org/?query=94528at4751	CCR4-NOT transcription complex subunit
+94533at4751	Duplicated	tig00000381	37416	38230	+	239.4	185	https://v12-1.orthodb.org/?query=94533at4751	SSU72
+94533at4751	Duplicated	tig00000089	35608	34913	-	229.7	185	https://v12-1.orthodb.org/?query=94533at4751	SSU72
+94591at4751	Duplicated	tig00000237	34687	35751	+	213.7	170	https://v12-1.orthodb.org/?query=94591at4751	DNA repair protein
+94591at4751	Duplicated	tig00000231	398127	397372	-	211.4	167	https://v12-1.orthodb.org/?query=94591at4751	DNA repair protein
+94628at4751	Missing
+94695at4751	Complete	tig00000355	118037	119873	+	706.2	454	https://v12-1.orthodb.org/?query=94695at4751	T-complex protein 1 subunit theta
+94744at4751	Duplicated	tig00000184	245488	237391	-	510.5	434	https://v12-1.orthodb.org/?query=94744at4751	atp-dependent rrna helicase
+94744at4751	Duplicated	tig00000354	33304	31173	-	509.8	434	https://v12-1.orthodb.org/?query=94744at4751	atp-dependent rrna helicase
+94750at4751	Duplicated	tig00000397	839	8970	+	338.9	323	https://v12-1.orthodb.org/?query=94750at4751	Cytosolic Fe-S cluster assembly factor
+94750at4751	Duplicated	tig00000396	134529	136046	+	348.5	318	https://v12-1.orthodb.org/?query=94750at4751	Cytosolic Fe-S cluster assembly factor
+94750at4751	Duplicated	tig00000153	23797	22243	-	338.7	318	https://v12-1.orthodb.org/?query=94750at4751	Cytosolic Fe-S cluster assembly factor
+94760at4751	Duplicated	tig00000248	68338	69505	+	505.3	333	https://v12-1.orthodb.org/?query=94760at4751	tyrosyl-tRNA synthetase
+94760at4751	Duplicated	tig00000386	183440	182273	-	505.3	333	https://v12-1.orthodb.org/?query=94760at4751	tyrosyl-tRNA synthetase
+94795at4751	Complete	tig00000355	450189	442357	-	210.5	345	https://v12-1.orthodb.org/?query=94795at4751	CDC37
+94833at4751	Duplicated	tig00000129	1750	2991	+	626.1	380	https://v12-1.orthodb.org/?query=94833at4751	endonuclease
+94833at4751	Duplicated	tig00000411	40628	39397	-	618.0	377	https://v12-1.orthodb.org/?query=94833at4751	endonuclease
+94835at4751	Complete	tig00000246	157667	162686	+	1629.7	995	https://v12-1.orthodb.org/?query=94835at4751	isoleucyl-trna synthetase
+94866at4751	Duplicated	tig00000380	54062	63992	+	305.7	233	https://v12-1.orthodb.org/?query=94866at4751	Rrp4
+94866at4751	Duplicated	tig00000069	49083	50030	+	302.4	233	https://v12-1.orthodb.org/?query=94866at4751	Rrp4
+94908at4751	Complete	tig00000397	30308	28312	-	496.4	572	https://v12-1.orthodb.org/?query=94908at4751	ribonuclease P/MRP protein subunit
+95013at4751	Missing
+95035at4751	Duplicated	tig00000182	48047	38816	-	359.4	381	https://v12-1.orthodb.org/?query=95035at4751	Condensin complex subunit
+95035at4751	Duplicated	tig00000468	197298	188872	-	360.3	380	https://v12-1.orthodb.org/?query=95035at4751	Condensin complex subunit
+95078at4751	Complete	tig00000351	57531	66980	+	574.7	1076	https://v12-1.orthodb.org/?query=95078at4751	nucleoporin
+95130at4751	Complete	tig00000268	91766	90850	-	348.6	250	https://v12-1.orthodb.org/?query=95130at4751	translation initiation factor
+95193at4751	Complete	tig00000332	124663	124301	-	171.4	102	https://v12-1.orthodb.org/?query=95193at4751	40S ribosomal protein
+95287at4751	Missing
+95315at4751	Missing
+95394at4751	Missing
+95397at4751	Complete	tig00000358	119035	126228	+	106.5	164	https://v12-1.orthodb.org/?query=95397at4751	Enhancer of polycomb-like protein
+95497at4751	Duplicated	tig00000344	209985	210773	+	332.6	195	https://v12-1.orthodb.org/?query=95497at4751	pre-rrna-processing protein pno1
+95497at4751	Duplicated	tig00000077	25689	24873	-	332.4	195	https://v12-1.orthodb.org/?query=95497at4751	pre-rrna-processing protein pno1
+95581at4751	Complete	tig00000370	277515	274799	-	521.3	663	https://v12-1.orthodb.org/?query=95581at4751	chromosome transmission fidelity protein 18
+95599at4751	Duplicated	tig00000098	16932	19532	+	947.2	713	https://v12-1.orthodb.org/?query=95599at4751	Periodic tryptophan protein
+95599at4751	Duplicated	tig00000419	308453	304964	-	945.7	713	https://v12-1.orthodb.org/?query=95599at4751	Periodic tryptophan protein
+95609at4751	Complete	tig00000335	99934	100786	+	209.1	221	https://v12-1.orthodb.org/?query=95609at4751	Protein AF-9
+95689at4751	Duplicated	tig00000370	13274	20420	+	428.6	320	https://v12-1.orthodb.org/?query=95689at4751	Very-long-chain 3-oxoacyl-CoA reductase
+95689at4751	Duplicated	tig00000260	8359	1618	-	428.3	320	https://v12-1.orthodb.org/?query=95689at4751	Very-long-chain 3-oxoacyl-CoA reductase
+95898at4751	Duplicated	tig00000047	18639	21296	+	389.8	249	https://v12-1.orthodb.org/?query=95898at4751	dimethyladenosine transferase
+95898at4751	Duplicated	tig00000332	188003	190718	+	389.8	249	https://v12-1.orthodb.org/?query=95898at4751	dimethyladenosine transferase
+95969at4751	Duplicated	tig00000112	35112	44223	+	461.1	373	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95969at4751	Duplicated	tig00000335	70475	61363	-	461.1	373	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95982at4751	Complete	tig00000397	45583	34485	-	443.3	440	https://v12-1.orthodb.org/?query=95982at4751	transporter
+96168at4751	Duplicated	tig00000449	247135	257598	+	366.4	204	https://v12-1.orthodb.org/?query=96168at4751	Ribosomal protein S3
+96168at4751	Duplicated	tig00000206	36205	46360	+	357.6	204	https://v12-1.orthodb.org/?query=96168at4751	Ribosomal protein S3
+96178at4751	Duplicated	tig00000217	13214	14184	+	237.0	187	https://v12-1.orthodb.org/?query=96178at4751	Yip1
+96178at4751	Duplicated	tig00000472	70945	71708	+	236.4	187	https://v12-1.orthodb.org/?query=96178at4751	Yip1
+96208at4751	Duplicated	tig00000370	783197	782002	-	391.4	344	https://v12-1.orthodb.org/?query=96208at4751	Vacuolar protein sorting-associated protein
+96208at4751	Duplicated	tig00000032	32664	31470	-	382.7	344	https://v12-1.orthodb.org/?query=96208at4751	Vacuolar protein sorting-associated protein
+96260at4751	Duplicated	tig00000344	528720	523388	-	758.1	387	https://v12-1.orthodb.org/?query=96260at4751	CBF5
+96260at4751	Duplicated	tig00000078	24094	25537	+	758.0	387	https://v12-1.orthodb.org/?query=96260at4751	CBF5
+96321at4751	Duplicated	tig00000064	27578	24511	-	1150.8	897	https://v12-1.orthodb.org/?query=96321at4751	coatomer, beta subunit
+96321at4751	Duplicated	tig00000380	284962	288029	+	1150.6	897	https://v12-1.orthodb.org/?query=96321at4751	coatomer, beta subunit
+96424at4751	Missing
+96451at4751	Missing
+96457at4751	Complete	tig00000428	345836	346734	+	318.1	231	https://v12-1.orthodb.org/?query=96457at4751	ribosome maturation protein
+96471at4751	Complete	tig00000246	498822	498297	-	170.2	109	https://v12-1.orthodb.org/?query=96471at4751	2Fe-2S iron-sulfur cluster binding protein domain protein
+96522at4751	Complete	tig00000334	11279	13000	+	356.1	339	https://v12-1.orthodb.org/?query=96522at4751	V-ATPase subunit H
+96545at4751	Duplicated	tig00000392	32118	33333	+	296.5	261	https://v12-1.orthodb.org/?query=96545at4751	SPT3
+96545at4751	Duplicated	tig00000381	100464	101670	+	273.5	261	https://v12-1.orthodb.org/?query=96545at4751	SPT3
+96616at4751	Duplicated	tig00000461	9769	11244	+	328.4	266	https://v12-1.orthodb.org/?query=96616at4751	vacuolar sorting protein
+96616at4751	Duplicated	tig00000341	32565	31168	-	299.3	245	https://v12-1.orthodb.org/?query=96616at4751	vacuolar sorting protein
+96622at4751	Complete	tig00000465	333652	328485	-	376.2	332	https://v12-1.orthodb.org/?query=96622at4751	SUA5
+96632at4751	Duplicated	tig00000075	19382	18828	-	132.5	101	https://v12-1.orthodb.org/?query=96632at4751	Transcription initiation factor
+96632at4751	Duplicated	tig00000395	70299	70853	+	132.5	101	https://v12-1.orthodb.org/?query=96632at4751	Transcription initiation factor
+96817at4751	Duplicated	tig00000038	36175	45707	+	1027.3	682	https://v12-1.orthodb.org/?query=96817at4751	dna replication licensing factor
+96817at4751	Duplicated	tig00000335	166759	175033	+	1024.8	682	https://v12-1.orthodb.org/?query=96817at4751	dna replication licensing factor
+96853at4751	Complete	tig00000335	125234	118537	-	326.6	217	https://v12-1.orthodb.org/?query=96853at4751	proteasome
+97070at4751	Complete	tig00000377	83827	84253	+	222.9	115	https://v12-1.orthodb.org/?query=97070at4751	ribosomal protein
+97101at4751	Complete	tig00000382	72352	70850	-	378.6	316	https://v12-1.orthodb.org/?query=97101at4751	transcription initiation factor TFIID subunit
+97160at4751	Duplicated	tig00000135	13872	12637	-	282.0	147	https://v12-1.orthodb.org/?query=97160at4751	ribosomal protein
+97160at4751	Duplicated	tig00000428	148716	147487	-	274.2	147	https://v12-1.orthodb.org/?query=97160at4751	ribosomal protein
+97226at4751	Complete	tig00000364	216396	212248	-	544.0	585	https://v12-1.orthodb.org/?query=97226at4751	translocation protein
+97428at4751	Complete	tig00000371	9095	18648	+	613.2	389	https://v12-1.orthodb.org/?query=97428at4751	Signal recognition particle
+97437at4751	Duplicated	tig00000474	234238	220876	-	155.0	177	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97437at4751	Duplicated	tig00000484	392184	386501	-	155.2	175	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97448at4751	Duplicated	tig00000206	65507	61047	-	463.4	457	https://v12-1.orthodb.org/?query=97448at4751	WD repeat protein
+97448at4751	Duplicated	tig00000449	299662	298043	-	460.4	451	https://v12-1.orthodb.org/?query=97448at4751	WD repeat protein
+97451at4751	Complete	tig00000431	315101	314195	-	280.4	271	https://v12-1.orthodb.org/?query=97451at4751	exoribonuclease
+97532at4751	Duplicated	tig00000268	29873	35280	+	712.4	532	https://v12-1.orthodb.org/?query=97532at4751	phosphoacetylglucosamine Mutase
+97532at4751	Duplicated	tig00000274	34436	28947	-	712.4	532	https://v12-1.orthodb.org/?query=97532at4751	phosphoacetylglucosamine Mutase
+97612at4751	Duplicated	tig00000203	7201	13930	+	426.6	954	https://v12-1.orthodb.org/?query=97612at4751	Transcription initiation factor TFIID subunit
+97612at4751	Duplicated	tig00000185	333870	327203	-	413.5	908	https://v12-1.orthodb.org/?query=97612at4751	Transcription initiation factor TFIID subunit
+97690at4751	Missing
+97882at4751	Duplicated	tig00000381	36976	28364	-	296.0	288	https://v12-1.orthodb.org/?query=97882at4751	translation initiation factor
+97882at4751	Duplicated	tig00000089	36174	37533	+	304.1	287	https://v12-1.orthodb.org/?query=97882at4751	translation initiation factor
+97987at4751	Duplicated	tig00000043	28209	27220	-	321.9	192	https://v12-1.orthodb.org/?query=97987at4751	60S ribosomal protein
+97987at4751	Duplicated	tig00000372	285859	286848	+	321.9	192	https://v12-1.orthodb.org/?query=97987at4751	60S ribosomal protein
+97989at4751	Duplicated	tig00000303	10190	9472	-	287.6	175	https://v12-1.orthodb.org/?query=97989at4751	small nucleolar ribonucleoprotein U3
+97989at4751	Duplicated	tig00000464	129187	128467	-	287.6	175	https://v12-1.orthodb.org/?query=97989at4751	small nucleolar ribonucleoprotein U3
+98048at4751	Duplicated	tig00000195	6108	5478	-	139.8	113	https://v12-1.orthodb.org/?query=98048at4751	transcription initiation factor
+98048at4751	Duplicated	tig00000411	18220	17590	-	139.8	113	https://v12-1.orthodb.org/?query=98048at4751	transcription initiation factor
+98082at4751	Duplicated	tig00000415	422657	423010	+	95.8	68	https://v12-1.orthodb.org/?query=98082at4751	U6 snRNA-associated Sm-like protein
+98082at4751	Duplicated	tig00000172	94492	94063	-	92.8	68	https://v12-1.orthodb.org/?query=98082at4751	U6 snRNA-associated Sm-like protein
+98098at4751	Complete	tig00000209	28603	27125	-	856.8	439	https://v12-1.orthodb.org/?query=98098at4751	Translation initiation factor
+98312at4751	Complete	tig00000346	522817	531157	+	285.6	175	https://v12-1.orthodb.org/?query=98312at4751	ribosomal protein
+98360at4751	Complete	tig00000381	140132	129892	-	299.1	267	https://v12-1.orthodb.org/?query=98360at4751	ATP-dependent(S)-NAD(P)H-hydrate dehydratase
+98366at4751	Missing
+98448at4751	Duplicated	tig00000132	12595	10860	-	699.5	458	https://v12-1.orthodb.org/?query=98448at4751	Asparaginyl-tRNA synthetase
+98448at4751	Duplicated	tig00000411	157369	155634	-	699.5	458	https://v12-1.orthodb.org/?query=98448at4751	Asparaginyl-tRNA synthetase
+98471at4751	Complete	tig00000411	136702	137159	+	203.7	123	https://v12-1.orthodb.org/?query=98471at4751	ribosomal protein
+98577at4751	Duplicated	tig00000395	382255	378509	-	1544.1	1154	https://v12-1.orthodb.org/?query=98577at4751	Pre-mRNA-splicing factor
+98577at4751	Duplicated	tig00000161	38324	42070	+	1544.0	1154	https://v12-1.orthodb.org/?query=98577at4751	Pre-mRNA-splicing factor
+98581at4751	Complete	tig00000355	80324	71016	-	110.9	122	https://v12-1.orthodb.org/?query=98581at4751	Ribonuclease P
+98856at4751	Complete	tig00000370	300881	300035	-	208.9	233	https://v12-1.orthodb.org/?query=98856at4751	rRNA processing protein
+98863at4751	Complete	tig00000346	501904	491466	-	233.9	199	https://v12-1.orthodb.org/?query=98863at4751	YjeF
+98899at4751	Complete	tig00000472	56941	58486	+	816.8	418	https://v12-1.orthodb.org/?query=98899at4751	proteasome regulatory subunit
+98953at4751	Duplicated	tig00000260	230697	231501	+	226.3	176	https://v12-1.orthodb.org/?query=98953at4751	thymidylate kinase
+98953at4751	Duplicated	tig00000265	94242	93438	-	226.3	176	https://v12-1.orthodb.org/?query=98953at4751	thymidylate kinase
+98999at4751	Missing
+99007at4751	Duplicated	tig00000184	95118	96523	+	380.6	326	https://v12-1.orthodb.org/?query=99007at4751	Sof1
+99007at4751	Duplicated	tig00000208	78379	79784	+	379.5	326	https://v12-1.orthodb.org/?query=99007at4751	Sof1
+99157at4751	Complete	tig00000419	367306	370424	+	1568.3	1020	https://v12-1.orthodb.org/?query=99157at4751	N-acetyltransferase
+99281at4751	Duplicated	tig00000363	524006	524813	+	246.0	185	https://v12-1.orthodb.org/?query=99281at4751	YKT6
+99281at4751	Duplicated	tig00000363	525919	526770	+	238.0	185	https://v12-1.orthodb.org/?query=99281at4751	YKT6
+99310at4751	Duplicated	tig00000465	174566	169466	-	208.3	152	https://v12-1.orthodb.org/?query=99310at4751	40S ribosomal protein S
+99310at4751	Duplicated	tig00000186	39577	40475	+	208.3	151	https://v12-1.orthodb.org/?query=99310at4751	40S ribosomal protein S
+99468at4751	Complete	tig00000398	331383	331841	+	250.4	129	https://v12-1.orthodb.org/?query=99468at4751	ribosomal protein
+99500at4751	Missing
+99503at4751	Duplicated	tig00000328	50898	53726	+	379.4	310	https://v12-1.orthodb.org/?query=99503at4751	tRNA methyltransferase
+99503at4751	Duplicated	tig00000246	320406	314866	-	394.2	306	https://v12-1.orthodb.org/?query=99503at4751	tRNA methyltransferase
+99515at4751	Missing
+99525at4751	Missing
+99660at4751	Duplicated	tig00000231	305735	306827	+	282.2	312	https://v12-1.orthodb.org/?query=99660at4751	OTU-like cysteine protease
+99660at4751	Duplicated	tig00000233	71710	70637	-	276.2	312	https://v12-1.orthodb.org/?query=99660at4751	OTU-like cysteine protease
+99773at4751	Complete	tig00000246	499143	500170	+	253.0	251	https://v12-1.orthodb.org/?query=99773at4751	protein kti12
+99816at4751	Duplicated	tig00000449	389752	388916	-	293.4	144	https://v12-1.orthodb.org/?query=99816at4751	ribosomal protein
+99816at4751	Duplicated	tig00000462	182199	183027	+	293.4	144	https://v12-1.orthodb.org/?query=99816at4751	ribosomal protein
+99840at4751	Duplicated	tig00000240	112959	112206	-	224.8	183	https://v12-1.orthodb.org/?query=99840at4751	GINS complex
+99840at4751	Duplicated	tig00000449	222163	221415	-	223.6	183	https://v12-1.orthodb.org/?query=99840at4751	GINS complex
+99964at4751	Duplicated	tig00000328	58816	59619	+	188.7	192	https://v12-1.orthodb.org/?query=99964at4751	GINS complex
+99964at4751	Duplicated	tig00000246	307856	307053	-	186.4	192	https://v12-1.orthodb.org/?query=99964at4751	GINS complex
+99992at4751	Duplicated	tig00000347	299087	301601	+	826.8	628	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+99992at4751	Duplicated	tig00000058	2629	5194	+	817.9	628	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+99992at4751	Duplicated	tig00000348	3801	6372	+	817.9	628	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+100036at4751	Duplicated	tig00000336	2637	3743	+	394.2	308	https://v12-1.orthodb.org/?query=100036at4751	eukaryotic translation initiation factor 3
+100036at4751	Duplicated	tig00000038	47488	48595	+	375.1	308	https://v12-1.orthodb.org/?query=100036at4751	eukaryotic translation initiation factor 3
+100036at4751	Duplicated	tig00000335	176806	177912	+	374.6	308	https://v12-1.orthodb.org/?query=100036at4751	eukaryotic translation initiation factor 3
+100051at4751	Complete	tig00000341	109367	100691	-	585.9	486	https://v12-1.orthodb.org/?query=100051at4751	Transcription initiation factor TFIID subunit
+100149at4751	Complete	tig00000420	71497	73019	+	296.8	227	https://v12-1.orthodb.org/?query=100149at4751	dephospho-CoA kinase
+100166at4751	Complete	tig00000370	72865	94035	+	1244.4	1413	https://v12-1.orthodb.org/?query=100166at4751	Ccr4-Not transcription complex subunit
+100177at4751	Duplicated	tig00000395	12300	9294	-	146.4	171	https://v12-1.orthodb.org/?query=100177at4751	E3 ubiquitin-protein ligase
+100177at4751	Duplicated	tig00000074	18288	9201	-	144.4	170	https://v12-1.orthodb.org/?query=100177at4751	E3 ubiquitin-protein ligase
+100207at4751	Complete	tig00000366	190819	189607	-	483.4	282	https://v12-1.orthodb.org/?query=100207at4751	Krr1
+100249at4751	Duplicated	tig00000466	33769	34072	+	161.8	92	https://v12-1.orthodb.org/?query=100249at4751	Small nuclear ribonucleoprotein
+100249at4751	Duplicated	tig00000364	90547	90244	-	159.7	92	https://v12-1.orthodb.org/?query=100249at4751	Small nuclear ribonucleoprotein
+100341at4751	Duplicated	tig00000484	281218	272202	-	558.7	348	https://v12-1.orthodb.org/?query=100341at4751	Diphthamide biosynthesis protein
+100341at4751	Duplicated	tig00000277	75445	78779	+	547.6	348	https://v12-1.orthodb.org/?query=100341at4751	Diphthamide biosynthesis protein
+100378at4751	Complete	tig00000429	118232	127414	+	2242.6	1713	https://v12-1.orthodb.org/?query=100378at4751	dna polymerase
+100402at4751	Duplicated	tig00000380	220673	221429	+	139.5	136	https://v12-1.orthodb.org/?query=100402at4751	DNA-directed RNA polymerase
+100402at4751	Duplicated	tig00000076	43102	43857	+	134.6	135	https://v12-1.orthodb.org/?query=100402at4751	DNA-directed RNA polymerase
+100533at4751	Complete	tig00000274	70165	70820	+	135.7	89	https://v12-1.orthodb.org/?query=100533at4751	mitochondrial import inner membrane translocase, subunit
+100536at4751	Complete	tig00000439	59278	61080	+	288.7	405	https://v12-1.orthodb.org/?query=100536at4751	u3 small nucleolar ribonucleoprotein
+100557at4751	Duplicated	tig00000150	7855	9538	+	480.8	409	https://v12-1.orthodb.org/?query=100557at4751	translation initiation factor
+100557at4751	Duplicated	tig00000428	361380	363073	+	475.6	409	https://v12-1.orthodb.org/?query=100557at4751	translation initiation factor
+100615at4751	Complete	tig00000347	251419	237883	-	583.9	389	https://v12-1.orthodb.org/?query=100615at4751	proteasome regulatory subunit
+100624at4751	Duplicated	tig00000474	63294	62266	-	317.4	252	https://v12-1.orthodb.org/?query=100624at4751	Deoxyhypusine hydroxylase
+100624at4751	Duplicated	tig00000235	20329	21355	+	315.9	252	https://v12-1.orthodb.org/?query=100624at4751	Deoxyhypusine hydroxylase
+100644at4751	Complete	tig00000346	256299	254145	-	744.9	464	https://v12-1.orthodb.org/?query=100644at4751	polyadenylate-binding protein
+100673at4751	Complete	tig00000419	335318	336658	+	449.8	329	https://v12-1.orthodb.org/?query=100673at4751	pelota
+100702at4751	Duplicated	tig00000279	7163	8522	+	341.0	311	https://v12-1.orthodb.org/?query=100702at4751	ribosome biogenesis protein
+100702at4751	Duplicated	tig00000465	295346	293987	-	340.7	311	https://v12-1.orthodb.org/?query=100702at4751	ribosome biogenesis protein
+100726at4751	Complete	tig00000344	371202	366387	-	1450.8	988	https://v12-1.orthodb.org/?query=100726at4751	leucyl-tRNA synthetase
+100763at4751	Complete	tig00000360	82924	81385	-	413.3	344	https://v12-1.orthodb.org/?query=100763at4751	rrb1
+100768at4751	Complete	tig00000338	136705	137497	+	197.4	185	https://v12-1.orthodb.org/?query=100768at4751	Rrp40
+100805at4751	Duplicated	tig00000054	10838	12982	+	520.6	547	https://v12-1.orthodb.org/?query=100805at4751	Sly1 protein
+100805at4751	Duplicated	tig00000349	205671	207824	+	496.9	546	https://v12-1.orthodb.org/?query=100805at4751	Sly1 protein
+100832at4751	Duplicated	tig00000231	430866	431608	+	222.5	184	https://v12-1.orthodb.org/?query=100832at4751	U3 small nucleolar RNA-associated protein
+100832at4751	Duplicated	tig00000313	41944	41202	-	222.5	184	https://v12-1.orthodb.org/?query=100832at4751	U3 small nucleolar RNA-associated protein
+100833at4751	Duplicated	tig00000273	17310	27825	+	700.3	442	https://v12-1.orthodb.org/?query=100833at4751	histidine--tRNA
+100833at4751	Duplicated	tig00000209	249533	253014	+	686.3	442	https://v12-1.orthodb.org/?query=100833at4751	histidine--tRNA
+100836at4751	Missing
+100851at4751	Duplicated	tig00000386	17147	19770	+	661.0	575	https://v12-1.orthodb.org/?query=100851at4751	Ribosome biogenesis protein
+100851at4751	Duplicated	tig00000227	93382	96003	+	650.8	572	https://v12-1.orthodb.org/?query=100851at4751	Ribosome biogenesis protein
+100952at4751	Duplicated	tig00000064	39357	40112	+	321.0	210	https://v12-1.orthodb.org/?query=100952at4751	Ribulose-phosphate 3-epimerase
+100952at4751	Duplicated	tig00000380	273455	272700	-	321.0	210	https://v12-1.orthodb.org/?query=100952at4751	Ribulose-phosphate 3-epimerase
+100964at4751	Duplicated	tig00000268	36600	38086	+	476.4	334	https://v12-1.orthodb.org/?query=100964at4751	proteasome regulatory
+100964at4751	Duplicated	tig00000274	27573	26087	-	476.4	334	https://v12-1.orthodb.org/?query=100964at4751	proteasome regulatory
+100968at4751	Complete	tig00000395	109740	118702	+	283.4	247	https://v12-1.orthodb.org/?query=100968at4751	phosphatidylserine decarboxylase
+101005at4751	Duplicated	tig00000439	248864	242979	-	313.1	341	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101005at4751	Duplicated	tig00000441	11627	13026	+	302.7	338	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101005at4751	Duplicated	tig00000440	11635	13021	+	316.4	337	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101005at4751	Duplicated	tig00000440	7159	8545	+	316.4	337	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101005at4751	Duplicated	tig00000441	7154	8541	+	316.4	337	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101010at4751	Duplicated	tig00000366	515804	516813	+	252.5	219	https://v12-1.orthodb.org/?query=101010at4751	V-type ATPase subunit E
+101010at4751	Duplicated	tig00000352	107174	109891	+	239.1	210	https://v12-1.orthodb.org/?query=101010at4751	V-type ATPase subunit E
+101055at4751	Complete	tig00000466	183160	185050	+	409.8	306	https://v12-1.orthodb.org/?query=101055at4751	transporter
+101165at4751	Duplicated	tig00000395	405181	404199	-	305.1	236	https://v12-1.orthodb.org/?query=101165at4751	Pseudouridine synthase
+101165at4751	Duplicated	tig00000161	16459	17439	+	298.5	236	https://v12-1.orthodb.org/?query=101165at4751	Pseudouridine synthase
+101165at4751	Duplicated	tig00000396	24821	19058	-	300.6	235	https://v12-1.orthodb.org/?query=101165at4751	Pseudouridine synthase
+101258at4751	Duplicated	tig00000389	254723	252681	-	485.6	490	https://v12-1.orthodb.org/?query=101258at4751	Noc2
+101258at4751	Duplicated	tig00000174	1174	3269	+	471.5	490	https://v12-1.orthodb.org/?query=101258at4751	Noc2
+101381at4751	Complete	tig00000346	1011252	1010763	-	100.2	105	https://v12-1.orthodb.org/?query=101381at4751	nascent polypeptide-associated complex
+101388at4751	Complete	tig00000339	58498	58972	+	152.5	115	https://v12-1.orthodb.org/?query=101388at4751	ribosomal protein
+101409at4751	Complete	tig00000346	1142689	1134231	-	172.6	197	https://v12-1.orthodb.org/?query=101409at4751	Translocation protein
+101411at4751	Duplicated	tig00000445	12122	10542	-	493.2	395	https://v12-1.orthodb.org/?query=101411at4751	DNA primase
+101411at4751	Duplicated	tig00000438	17565	15997	-	470.9	395	https://v12-1.orthodb.org/?query=101411at4751	DNA primase
+101429at4751	Complete	tig00000411	79100	78445	-	222.2	139	https://v12-1.orthodb.org/?query=101429at4751	RAN-specific GTPase-activating protein
+101548at4751	Duplicated	tig00000246	330500	328196	-	1040.1	696	https://v12-1.orthodb.org/?query=101548at4751	phosphofructokinase
+101548at4751	Duplicated	tig00000328	39373	41677	+	1040.1	696	https://v12-1.orthodb.org/?query=101548at4751	phosphofructokinase
+101697at4751	Duplicated	tig00000401	158059	157122	-	407.4	261	https://v12-1.orthodb.org/?query=101697at4751	ATP binding protein
+101697at4751	Duplicated	tig00000427	104981	106005	+	406.9	261	https://v12-1.orthodb.org/?query=101697at4751	ATP binding protein
+101728at4751	Missing
+101742at4751	Complete	tig00000355	254289	255295	+	422.3	266	https://v12-1.orthodb.org/?query=101742at4751	U3 small nucleolar ribonucleoprotein
+101812at4751	Duplicated	tig00000344	102980	107812	+	147.7	91	https://v12-1.orthodb.org/?query=101812at4751	Ribosomal protein
+101812at4751	Duplicated	tig00000095	3776	4114	+	146.1	85	https://v12-1.orthodb.org/?query=101812at4751	Ribosomal protein
+101857at4751	Duplicated	tig00000158	26964	28467	+	405.3	366	https://v12-1.orthodb.org/?query=101857at4751	proteasome regulatory
+101857at4751	Duplicated	tig00000390	86166	84659	-	398.9	350	https://v12-1.orthodb.org/?query=101857at4751	proteasome regulatory
+101969at4751	Duplicated	tig00000339	239823	231557	-	385.5	404	https://v12-1.orthodb.org/?query=101969at4751	DNA cross-link repair protein
+101969at4751	Duplicated	tig00000340	1522	9803	+	390.4	400	https://v12-1.orthodb.org/?query=101969at4751	DNA cross-link repair protein
+101996at4751	Duplicated	tig00000484	246632	247785	+	206.7	268	https://v12-1.orthodb.org/?query=101996at4751	Co-chaperone
+101996at4751	Duplicated	tig00000277	106349	107546	+	204.6	268	https://v12-1.orthodb.org/?query=101996at4751	Co-chaperone
+102095at4751	Duplicated	tig00000209	321576	321951	+	144.3	111	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102095at4751	Duplicated	tig00000273	95693	96068	+	144.3	111	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102095at4751	Duplicated	tig00000367	14265	14643	+	139.4	111	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102095at4751	Duplicated	tig00000349	263101	263479	+	138.9	111	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102137at4751	Complete	tig00000468	131353	133410	+	799.2	545	https://v12-1.orthodb.org/?query=102137at4751	phenylalanyl-tRNA synthetase
+102142at4751	Complete	tig00000429	98824	98276	-	183.2	123	https://v12-1.orthodb.org/?query=102142at4751	Transcription factor
+102215at4751	Missing
+102296at4751	Fragmented	tig00000259	25232	34632	+	501.7	397	https://v12-1.orthodb.org/?query=102296at4751	Multiple RNA-binding domain-containing protein 1
+102400at4751	Duplicated	tig00000231	325714	318336	-	507.6	493	https://v12-1.orthodb.org/?query=102400at4751	prolyl 3,4-dihydroxylase
+102400at4751	Duplicated	tig00000233	60350	62207	+	510.1	492	https://v12-1.orthodb.org/?query=102400at4751	prolyl 3,4-dihydroxylase
+102558at4751	Duplicated	tig00000360	82733	95836	+	127.3	152	https://v12-1.orthodb.org/?query=102558at4751	rRNA biogenesis protein
+102558at4751	Duplicated	tig00000012	27756	27186	-	121.7	152	https://v12-1.orthodb.org/?query=102558at4751	rRNA biogenesis protein
+102599at4751	Duplicated	tig00000449	331596	329512	-	572.9	418	https://v12-1.orthodb.org/?query=102599at4751	Rio1
+102599at4751	Duplicated	tig00000206	96441	92516	-	568.4	418	https://v12-1.orthodb.org/?query=102599at4751	Rio1
+102613at4751	Duplicated	tig00000429	129290	140380	+	544.2	432	https://v12-1.orthodb.org/?query=102613at4751	Pescadillo
+102613at4751	Duplicated	tig00000453	6196	15855	+	544.5	430	https://v12-1.orthodb.org/?query=102613at4751	Pescadillo
+102623at4751	Duplicated	tig00000209	198379	188438	-	907.9	630	https://v12-1.orthodb.org/?query=102623at4751	DNA replication licensing factor
+102623at4751	Duplicated	tig00000255	126676	123648	-	907.7	618	https://v12-1.orthodb.org/?query=102623at4751	DNA replication licensing factor
+102705at4751	Complete	tig00000395	236085	234978	-	271.9	261	https://v12-1.orthodb.org/?query=102705at4751	tRNA
+102743at4751	Complete	tig00000373	88494	91072	+	207.2	158	https://v12-1.orthodb.org/?query=102743at4751	sad1 unc
+103013at4751	Duplicated	tig00000251	89232	84259	-	327.7	260	https://v12-1.orthodb.org/?query=103013at4751	transport protein
+103013at4751	Duplicated	tig00000491	76182	75065	-	311.5	260	https://v12-1.orthodb.org/?query=103013at4751	transport protein
+103087at4751	Duplicated	tig00000208	53006	35307	-	188.9	223	https://v12-1.orthodb.org/?query=103087at4751	MRNA capping
+103087at4751	Duplicated	tig00000184	76213	75238	-	184.7	223	https://v12-1.orthodb.org/?query=103087at4751	MRNA capping
+103106at4751	Missing
+103191at4751	Duplicated	tig00000311	12091	15324	+	1254.9	1027	https://v12-1.orthodb.org/?query=103191at4751	Elongation factor
+103191at4751	Duplicated	tig00000483	137165	133926	-	1240.7	1027	https://v12-1.orthodb.org/?query=103191at4751	Elongation factor
+103293at4751	Complete	tig00000430	189927	197643	+	930.7	778	https://v12-1.orthodb.org/?query=103293at4751	phosphatidylinositol 3-kinase
+103358at4751	Complete	tig00000406	87383	88663	+	331.6	281	https://v12-1.orthodb.org/?query=103358at4751	asparagine synthetase
+103371at4751	Complete	tig00000260	367494	353510	-	2928.1	2163	https://v12-1.orthodb.org/?query=103371at4751	acetyl-CoA carboxylase
+103409at4751	Fragmented	tig00000339	140345	150501	+	90.9	110	https://v12-1.orthodb.org/?query=103409at4751	pab1 binding protein
+103485at4751	Duplicated	tig00000464	183129	180280	-	434.4	386	https://v12-1.orthodb.org/?query=103485at4751	Transferase
+103485at4751	Duplicated	tig00000465	4697	3274	-	413.6	370	https://v12-1.orthodb.org/?query=103485at4751	Transferase
+103504at4751	Missing
+114799at4751	Complete	tig00000355	247406	246198	-	439.5	273	https://v12-1.orthodb.org/?query=114799at4751	Vacuolar Protein
+115495at4751	Duplicated	tig00000417	8053	7494	-	250.4	144	https://v12-1.orthodb.org/?query=115495at4751	ribosomal protein
+115495at4751	Duplicated	tig00000418	30381	30940	+	250.4	144	https://v12-1.orthodb.org/?query=115495at4751	ribosomal protein
+124445at4751	Missing
+137057at4751	Complete	tig00000246	490635	490196	-	155.8	115	https://v12-1.orthodb.org/?query=137057at4751	glycine cleavage system protein H
+138857at4751	Duplicated	tig00000184	206152	202932	-	859.8	811	https://v12-1.orthodb.org/?query=138857at4751	importin
+138857at4751	Duplicated	tig00000354	4553	1332	-	834.9	811	https://v12-1.orthodb.org/?query=138857at4751	importin
+139368at4751	Duplicated	tig00000280	16656	17187	+	251.9	167	https://v12-1.orthodb.org/?query=139368at4751	adenine phosphoribosyltransferase
+139368at4751	Duplicated	tig00000446	88822	89353	+	251.9	167	https://v12-1.orthodb.org/?query=139368at4751	adenine phosphoribosyltransferase
+148787at4751	Duplicated	tig00000484	314189	321463	+	471.0	354	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+148787at4751	Duplicated	tig00000277	28157	26719	-	446.9	354	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+148787at4751	Duplicated	tig00000237	23019	26484	+	469.3	351	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+148787at4751	Duplicated	tig00000231	429338	408283	-	467.9	351	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+150157at4751	Missing
+155561at4751	Fragmented	tig00000468	106005	89510	-	386.5	499	https://v12-1.orthodb.org/?query=155561at4751	inositol phosphatase
+157325at4751	Duplicated	tig00000048	8642	19141	+	766.5	1058	https://v12-1.orthodb.org/?query=157325at4751	condensin
+157325at4751	Duplicated	tig00000333	119779	111054	-	760.9	1016	https://v12-1.orthodb.org/?query=157325at4751	condensin
+158207at4751	Complete	tig00000246	168769	170544	+	425.6	326	https://v12-1.orthodb.org/?query=158207at4751	kinase
+159616at4751	Duplicated	tig00000399	220836	219965	-	370.3	196	https://v12-1.orthodb.org/?query=159616at4751	40S ribosomal protein S
+159616at4751	Duplicated	tig00000366	208526	209332	+	367.8	196	https://v12-1.orthodb.org/?query=159616at4751	40S ribosomal protein S
+159616at4751	Duplicated	tig00000291	42794	41925	-	361.4	196	https://v12-1.orthodb.org/?query=159616at4751	40S ribosomal protein S
+161810at4751	Duplicated	tig00000386	465279	472026	+	329.3	302	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+161810at4751	Duplicated	tig00000468	69801	68307	-	323.3	302	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+161810at4751	Duplicated	tig00000207	27580	26090	-	324.0	299	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+163740at4751	Duplicated	tig00000395	409349	401933	-	435.3	426	https://v12-1.orthodb.org/?query=163740at4751	phosphatase
+163740at4751	Duplicated	tig00000161	12338	14344	+	440.9	406	https://v12-1.orthodb.org/?query=163740at4751	phosphatase
+163740at4751	Duplicated	tig00000396	24146	22390	-	442.0	401	https://v12-1.orthodb.org/?query=163740at4751	phosphatase
+164920at4751	Duplicated	tig00000340	68774	66764	-	880.1	632	https://v12-1.orthodb.org/?query=164920at4751	Dynamin
+164920at4751	Duplicated	tig00000339	193317	195326	+	869.2	632	https://v12-1.orthodb.org/?query=164920at4751	Dynamin
+169550at4751	Missing
+171050at4751	Duplicated	tig00000026	139838	141505	+	357.2	356	https://v12-1.orthodb.org/?query=171050at4751	WD repeat containing protein
+171050at4751	Duplicated	tig00000343	588294	597647	+	358.4	355	https://v12-1.orthodb.org/?query=171050at4751	WD repeat containing protein
+172560at4751	Duplicated	tig00000045	3067	1813	-	211.9	275	https://v12-1.orthodb.org/?query=172560at4751	Peroxisome membrane protein, Pex16
+172560at4751	Duplicated	tig00000039	1758	3015	+	211.4	275	https://v12-1.orthodb.org/?query=172560at4751	Peroxisome membrane protein, Pex16
+172560at4751	Duplicated	tig00000338	226326	225069	-	211.4	275	https://v12-1.orthodb.org/?query=172560at4751	Peroxisome membrane protein, Pex16
+178524at4751	Missing
+185029at4751	Duplicated	tig00000116	10214	10952	+	223.6	188	https://v12-1.orthodb.org/?query=185029at4751	Vacuolar membrane protein
+185029at4751	Duplicated	tig00000439	71847	72727	+	222.6	188	https://v12-1.orthodb.org/?query=185029at4751	Vacuolar membrane protein
+187606at4751	Duplicated	tig00000312	16702	17678	+	107.2	154	https://v12-1.orthodb.org/?query=187606at4751	Ribosome biogenesis protein
+187606at4751	Duplicated	tig00000406	370860	371836	+	107.2	154	https://v12-1.orthodb.org/?query=187606at4751	Ribosome biogenesis protein
+189355at4751	Duplicated	tig00000256	48401	48683	+	163.4	88	https://v12-1.orthodb.org/?query=189355at4751	H/ACA ribonucleoprotein complex subunit
+189355at4751	Duplicated	tig00000405	25922	25640	-	163.4	88	https://v12-1.orthodb.org/?query=189355at4751	H/ACA ribonucleoprotein complex subunit
+189355at4751	Duplicated	tig00000406	13519	12909	-	151.8	88	https://v12-1.orthodb.org/?query=189355at4751	H/ACA ribonucleoprotein complex subunit
+190952at4751	Complete	tig00000349	30068	34807	+	557.8	1086	https://v12-1.orthodb.org/?query=190952at4751	Fmp27
+191347at4751	Duplicated	tig00000360	213789	224691	+	547.0	524	https://v12-1.orthodb.org/?query=191347at4751	splicing factor
+191347at4751	Duplicated	tig00000361	21566	23965	+	565.4	512	https://v12-1.orthodb.org/?query=191347at4751	splicing factor
+191347at4751	Duplicated	tig00000013	5911	16077	+	530.2	482	https://v12-1.orthodb.org/?query=191347at4751	splicing factor
+192267at4751	Duplicated	tig00000246	51804	50773	-	190.4	276	https://v12-1.orthodb.org/?query=192267at4751	Peroxisomal membrane protein
+192267at4751	Duplicated	tig00000262	2821	3852	+	190.3	276	https://v12-1.orthodb.org/?query=192267at4751	Peroxisomal membrane protein
+193235at4751	Fragmented	tig00000164	125490	127262	+	284.4	376	https://v12-1.orthodb.org/?query=193235at4751	Dynein light intermediate chain
+193792at4751	Missing
+194092at4751	Duplicated	tig00000213	2239	4409	+	383.3	425	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+194092at4751	Duplicated	tig00000449	53617	51441	-	382.5	425	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+194092at4751	Duplicated	tig00000399	106389	91235	-	423.6	424	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+194092at4751	Duplicated	tig00000261	72305	69948	-	421.8	421	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+221883at4751	Missing
+227016at4751	Duplicated	tig00000428	552855	543186	-	303.0	477	https://v12-1.orthodb.org/?query=227016at4751	nuclear transport factor 2
+227016at4751	Duplicated	tig00000157	5414	3851	-	316.8	468	https://v12-1.orthodb.org/?query=227016at4751	nuclear transport factor 2
+227470at4751	Missing
+230516at4751	Duplicated	tig00000419	172603	172012	-	167.6	174	https://v12-1.orthodb.org/?query=230516at4751	GINS complex
+230516at4751	Duplicated	tig00000101	58391	57800	-	167.5	174	https://v12-1.orthodb.org/?query=230516at4751	GINS complex
+231478at4751	Missing
+234965at4751	Complete	tig00000355	201287	200650	-	129.4	159	https://v12-1.orthodb.org/?query=234965at4751	ER membrane protein complex subunit 2-A
+237470at4751	Duplicated	tig00000089	6989	3706	-	1426.7	979	https://v12-1.orthodb.org/?query=237470at4751	exportin
+237470at4751	Duplicated	tig00000381	62306	65589	+	1426.7	979	https://v12-1.orthodb.org/?query=237470at4751	exportin
+239481at4751	Complete	tig00000362	180622	180189	-	125.7	96	https://v12-1.orthodb.org/?query=239481at4751	Mitochondrial ribosomal protein
+248548at4751	Duplicated	tig00000373	300151	299279	-	232.4	213	https://v12-1.orthodb.org/?query=248548at4751	exosome complex
+248548at4751	Duplicated	tig00000036	9998	9123	-	218.4	213	https://v12-1.orthodb.org/?query=248548at4751	exosome complex
+259316at4751	Complete	tig00000468	235090	232892	-	537.5	600	https://v12-1.orthodb.org/?query=259316at4751	vacuolar sorting-associated protein
+260149at4751	Complete	tig00000373	126517	125287	-	553.5	323	https://v12-1.orthodb.org/?query=260149at4751	V-type proton ATpase subunit
+262474at4751	Duplicated	tig00000005	64875	62575	-	344.2	381	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+262474at4751	Duplicated	tig00000346	7475	868	-	326.7	381	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+262474at4751	Duplicated	tig00000345	94490	92703	-	324.4	381	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+271859at4751	Complete	tig00000347	278380	277860	-	253.8	149	https://v12-1.orthodb.org/?query=271859at4751	Ubiquitin-conjugating enzyme, E2
+272843at4751	Missing
+282650at4751	Complete	tig00000150	106971	108175	+	284.8	232	https://v12-1.orthodb.org/?query=282650at4751	syntaxin
+284647at4751	Complete	tig00000354	447613	446949	-	181.7	169	https://v12-1.orthodb.org/?query=284647at4751	mitochondrial acidic protein
+286697at4751	Complete	tig00000386	116595	116026	-	203.1	138	https://v12-1.orthodb.org/?query=286697at4751	ribosomal protein
+297047at4751	Duplicated	tig00000006	72532	71028	-	664.4	374	https://v12-1.orthodb.org/?query=297047at4751	actin
+297047at4751	Duplicated	tig00000346	175555	177056	+	663.2	374	https://v12-1.orthodb.org/?query=297047at4751	actin
+298966at4751	Missing
+303465at4751	Missing
+304803at4751	Complete	tig00000346	915505	919393	+	248.1	201	https://v12-1.orthodb.org/?query=304803at4751	Mitochondrial ribosomal protein
+306250at4751	Missing
+307815at4751	Duplicated	tig00000256	52005	59816	+	287.1	269	https://v12-1.orthodb.org/?query=307815at4751	splicing factor
+307815at4751	Duplicated	tig00000405	23986	14487	-	293.3	266	https://v12-1.orthodb.org/?query=307815at4751	splicing factor
+307815at4751	Duplicated	tig00000406	3226	1942	-	286.6	263	https://v12-1.orthodb.org/?query=307815at4751	splicing factor
+309626at4751	Complete	tig00000372	195224	184473	-	461.6	399	https://v12-1.orthodb.org/?query=309626at4751	cytochrome oxidase assembly
+313431at4751	Complete	tig00000355	15366	14070	-	322.3	255	https://v12-1.orthodb.org/?query=313431at4751	DnaJ
+315349at4751	Missing
+317046at4751	Duplicated	tig00000461	46152	43061	-	1372.2	959	https://v12-1.orthodb.org/?query=317046at4751	p-type atpase
+317046at4751	Duplicated	tig00000450	494457	497548	+	1396.9	953	https://v12-1.orthodb.org/?query=317046at4751	p-type atpase
+318834at4751	Complete	tig00000355	444364	453496	+	921.7	553	https://v12-1.orthodb.org/?query=318834at4751	cTP synthase
+320939at4751	Duplicated	tig00000366	45037	47860	+	411.5	333	https://v12-1.orthodb.org/?query=320939at4751	Aminomethyltransferase
+320939at4751	Duplicated	tig00000176	41506	42777	+	410.1	333	https://v12-1.orthodb.org/?query=320939at4751	Aminomethyltransferase
+321694at4751	Duplicated	tig00000086	10209	9378	-	307.8	216	https://v12-1.orthodb.org/?query=321694at4751	SEC22
+321694at4751	Duplicated	tig00000381	91148	90313	-	307.8	216	https://v12-1.orthodb.org/?query=321694at4751	SEC22
+322151at4751	Complete	tig00000386	62720	65928	+	419.3	259	https://v12-1.orthodb.org/?query=322151at4751	60S ribosomal protein
+326183at4751	Missing
+326283at4751	Duplicated	tig00000290	48858	37945	-	499.7	383	https://v12-1.orthodb.org/?query=326283at4751	phosphatase
+326283at4751	Duplicated	tig00000431	141925	139093	-	499.7	383	https://v12-1.orthodb.org/?query=326283at4751	phosphatase
+328321at4751	Complete	tig00000335	62036	60913	-	320.9	255	https://v12-1.orthodb.org/?query=328321at4751	BAR protein
+331349at4751	Duplicated	tig00000157	3304	2693	-	138.3	123	https://v12-1.orthodb.org/?query=331349at4751	ATP synthase
+331349at4751	Duplicated	tig00000428	550715	550104	-	138.3	123	https://v12-1.orthodb.org/?query=331349at4751	ATP synthase
+333279at4751	Duplicated	tig00000182	14079	13458	-	239.8	171	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+333279at4751	Duplicated	tig00000286	6130	6751	+	239.8	171	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+333279at4751	Duplicated	tig00000468	169852	169022	-	228.0	171	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+335360at4751	Duplicated	tig00000343	506825	507872	+	360.5	300	https://v12-1.orthodb.org/?query=335360at4751	exonuclease I
+335360at4751	Duplicated	tig00000026	31572	32709	+	360.0	300	https://v12-1.orthodb.org/?query=335360at4751	exonuclease I
+336364at4751	Missing
+337912at4751	Complete	tig00000346	1001904	1003248	+	165.3	161	https://v12-1.orthodb.org/?query=337912at4751	vesicle-associated membrane protein-associated protein
+340314at4751	Missing
+341078at4751	Duplicated	tig00000252	10748	12649	+	572.6	475	https://v12-1.orthodb.org/?query=341078at4751	Translation initiation factor
+341078at4751	Duplicated	tig00000407	10666	12599	+	572.4	475	https://v12-1.orthodb.org/?query=341078at4751	Translation initiation factor
+341078at4751	Duplicated	tig00000408	6992	8888	+	529.4	475	https://v12-1.orthodb.org/?query=341078at4751	Translation initiation factor
+341645at4751	Missing
+344406at4751	Fragmented	tig00000334	234332	233218	-	122.1	156	https://v12-1.orthodb.org/?query=344406at4751	ph domain-containing protein
+346437at4751	Duplicated	tig00000484	393064	402628	+	701.3	420	https://v12-1.orthodb.org/?query=346437at4751	pre-mRNA-splicing ATP-dependent RNA helicase
+346437at4751	Duplicated	tig00000474	227521	229410	+	692.9	420	https://v12-1.orthodb.org/?query=346437at4751	pre-mRNA-splicing ATP-dependent RNA helicase
+347670at4751	Duplicated	tig00000386	363818	364690	+	295.7	189	https://v12-1.orthodb.org/?query=347670at4751	charged multivesicular body protein 2a
+347670at4751	Duplicated	tig00000243	19593	20466	+	295.5	188	https://v12-1.orthodb.org/?query=347670at4751	charged multivesicular body protein 2a
+349071at4751	Complete	tig00000464	30592	31475	+	341.8	242	https://v12-1.orthodb.org/?query=349071at4751	TRIOSEphosphate isomerase
+351421at4751	Complete	tig00000399	170277	168847	-	367.1	320	https://v12-1.orthodb.org/?query=351421at4751	adenylyltransferase
+353091at4751	Missing
+353560at4751	Complete	tig00000341	94030	95009	+	200.5	258	https://v12-1.orthodb.org/?query=353560at4751	eukaryotic translation initiation factor 3 subunit
+354972at4751	Duplicated	tig00000057	21775	22774	+	389.0	291	https://v12-1.orthodb.org/?query=354972at4751	coproporphyrinogen III oxidase
+354972at4751	Duplicated	tig00000346	843352	844327	+	386.9	291	https://v12-1.orthodb.org/?query=354972at4751	coproporphyrinogen III oxidase
+355762at4751	Complete	tig00000386	137114	137978	+	253.9	200	https://v12-1.orthodb.org/?query=355762at4751	Zinc finger protein
+356743at4751	Missing
+405441at4751	Duplicated	tig00000360	214286	206577	-	323.6	325	https://v12-1.orthodb.org/?query=405441at4751	diphthamide biosynthesis protein
+405441at4751	Duplicated	tig00000361	18892	10874	-	343.5	324	https://v12-1.orthodb.org/?query=405441at4751	diphthamide biosynthesis protein
+406100at4751	Complete	tig00000389	104621	103487	-	277.6	288	https://v12-1.orthodb.org/?query=406100at4751	Phosphoserine aminotransferase
+406590at4751	Complete	tig00000438	211383	218288	+	819.4	412	https://v12-1.orthodb.org/?query=406590at4751	proteasome regulatory subunit
+407231at4751	Duplicated	tig00000057	28903	30532	+	273.0	306	https://v12-1.orthodb.org/?query=407231at4751	VID27
+407231at4751	Duplicated	tig00000346	849472	852101	+	266.6	306	https://v12-1.orthodb.org/?query=407231at4751	VID27
+407231at4751	Duplicated	tig00000334	88739	87488	-	256.1	306	https://v12-1.orthodb.org/?query=407231at4751	VID27
+407726at4751	Missing
+408156at4751	Missing
+409811at4751	Complete	tig00000344	162311	163109	+	140.4	185	https://v12-1.orthodb.org/?query=409811at4751	Vacuolar-sorting protein
+411361at4751	Missing
+411442at4751	Duplicated	tig00000237	528	1433	+	225.5	227	https://v12-1.orthodb.org/?query=411442at4751	exoribonuclease
+411442at4751	Duplicated	tig00000231	430502	429615	-	223.2	211	https://v12-1.orthodb.org/?query=411442at4751	exoribonuclease
+411442at4751	Duplicated	tig00000313	42304	43192	+	223.2	211	https://v12-1.orthodb.org/?query=411442at4751	exoribonuclease
+413314at4751	Missing
+414307at4751	Complete	tig00000482	238716	236858	-	262.0	287	https://v12-1.orthodb.org/?query=414307at4751	mpe1
+431987at4751	Complete	tig00000366	346661	347714	+	360.7	321	https://v12-1.orthodb.org/?query=431987at4751	homoserine dehydrogenase
+431989at4751	Complete	tig00000355	321869	310450	-	235.2	220	https://v12-1.orthodb.org/?query=431989at4751	transporter
+433171at4751	Missing
+436263at4751	Complete	tig00000015	31003	32813	+	264.7	376	https://v12-1.orthodb.org/?query=436263at4751	wd repeat-containing protein
+436840at4751	Duplicated	tig00000262	74662	73290	-	270.8	358	https://v12-1.orthodb.org/?query=436840at4751	vacuolar fusion protein
+436840at4751	Duplicated	tig00000418	95716	97088	+	270.8	358	https://v12-1.orthodb.org/?query=436840at4751	vacuolar fusion protein
+436840at4751	Duplicated	tig00000419	1620	2987	+	265.2	358	https://v12-1.orthodb.org/?query=436840at4751	vacuolar fusion protein
+440150at4751	Duplicated	tig00000313	2004	3388	+	722.0	374	https://v12-1.orthodb.org/?query=440150at4751	S-adenosylmethionine
+440150at4751	Duplicated	tig00000347	69060	70444	+	722.0	374	https://v12-1.orthodb.org/?query=440150at4751	S-adenosylmethionine
+441366at4751	Missing
+441458at4751	Missing
+441952at4751	Duplicated	tig00000327	17497	16702	-	171.7	192	https://v12-1.orthodb.org/?query=441952at4751	methyltransferase
+441952at4751	Duplicated	tig00000395	96285	97080	+	170.9	192	https://v12-1.orthodb.org/?query=441952at4751	methyltransferase
+442600at4751	Duplicated	tig00000060	63279	58145	-	475.3	627	https://v12-1.orthodb.org/?query=442600at4751	exocyst complex component
+442600at4751	Duplicated	tig00000346	1137662	1126770	-	449.1	625	https://v12-1.orthodb.org/?query=442600at4751	exocyst complex component
+442624at4751	Complete	tig00000316	31279	37771	+	225.3	168	https://v12-1.orthodb.org/?query=442624at4751	GTP-binding protein
+443745at4751	Duplicated	tig00000344	458076	459649	+	159.3	223	https://v12-1.orthodb.org/?query=443745at4751	Pre-rRNA-processing protein
+443745at4751	Duplicated	tig00000081	3969	2396	-	156.9	223	https://v12-1.orthodb.org/?query=443745at4751	Pre-rRNA-processing protein
+444173at4751	Complete	tig00000347	191344	190708	-	168.9	220	https://v12-1.orthodb.org/?query=444173at4751	nop16
+444859at4751	Duplicated	tig00000332	54318	53599	-	162.9	240	https://v12-1.orthodb.org/?query=444859at4751	Ribosomal RNA-processing protein
+444859at4751	Duplicated	tig00000002	62738	63456	+	145.9	240	https://v12-1.orthodb.org/?query=444859at4751	Ribosomal RNA-processing protein
+449711at4751	Complete	tig00000344	262473	263442	+	510.1	322	https://v12-1.orthodb.org/?query=449711at4751	Transaldolase
+453021at4751	Duplicated	tig00000322	284	17156	+	472.1	402	https://v12-1.orthodb.org/?query=453021at4751	cystathionine beta-lyase
+453021at4751	Duplicated	tig00000398	38990	44649	+	475.9	400	https://v12-1.orthodb.org/?query=453021at4751	cystathionine beta-lyase
+459586at4751	Duplicated	tig00000246	496726	504784	+	338.5	290	https://v12-1.orthodb.org/?query=459586at4751	Inner membrane protein
+459586at4751	Duplicated	tig00000483	64611	63712	-	292.6	269	https://v12-1.orthodb.org/?query=459586at4751	Inner membrane protein
+466700at4751	Complete	tig00000363	98949	108244	+	628.4	662	https://v12-1.orthodb.org/?query=466700at4751	Vacuolar protein
+469464at4751	Complete	tig00000268	98851	84863	-	312.2	331	https://v12-1.orthodb.org/?query=469464at4751	COP9 signalosome subunit 1
+481151at4751	Complete	tig00000231	53726	52961	-	326.5	228	https://v12-1.orthodb.org/?query=481151at4751	electron transfer flavoprotein, beta subunit
+482390at4751	Missing
+487848at4751	Complete	tig00000484	94638	93663	-	320.3	259	https://v12-1.orthodb.org/?query=487848at4751	ATP synthase
+493069at4751	Duplicated	tig00000128	57501	54711	-	375.5	515	https://v12-1.orthodb.org/?query=493069at4751	Engulfment and cell motility protein
+493069at4751	Duplicated	tig00000128	14970	17638	+	352.0	502	https://v12-1.orthodb.org/?query=493069at4751	Engulfment and cell motility protein
+496172at4751	Missing
+497341at4751	Missing
+498872at4751	Duplicated	tig00000366	31755	32561	+	241.2	213	https://v12-1.orthodb.org/?query=498872at4751	Vacuolar protein
+498872at4751	Duplicated	tig00000176	24553	25357	+	231.9	213	https://v12-1.orthodb.org/?query=498872at4751	Vacuolar protein
+500018at4751	Missing
+502208at4751	Duplicated	tig00000293	13025	11294	-	377.0	348	https://v12-1.orthodb.org/?query=502208at4751	Mannosyltransferase
+502208at4751	Duplicated	tig00000372	118171	115147	-	375.2	345	https://v12-1.orthodb.org/?query=502208at4751	Mannosyltransferase
+502374at4751	Complete	tig00000484	183981	184389	+	108.0	87	https://v12-1.orthodb.org/?query=502374at4751	fcf2
+520361at4751	Complete	tig00000334	141885	138334	-	1597.2	828	https://v12-1.orthodb.org/?query=520361at4751	splicing factor 3b, subunit 1
+534622at4751	Complete	tig00000096	40028	44078	+	217.2	162	https://v12-1.orthodb.org/?query=534622at4751	actin-related protein 2/3 complex subunit 3
+573219at4751	Duplicated	tig00000333	246383	249304	+	672.7	860	https://v12-1.orthodb.org/?query=573219at4751	transcription elongation factor
+573219at4751	Duplicated	tig00000033	25303	22384	-	656.4	857	https://v12-1.orthodb.org/?query=573219at4751	transcription elongation factor
+593658at4751	Duplicated	tig00000243	15246	19057	+	216.1	242	https://v12-1.orthodb.org/?query=593658at4751	ubx domain-containing protein
+593658at4751	Duplicated	tig00000386	362421	363281	+	216.8	233	https://v12-1.orthodb.org/?query=593658at4751	ubx domain-containing protein
+598541at4751	Duplicated	tig00000186	44667	43419	-	313.1	336	https://v12-1.orthodb.org/?query=598541at4751	WD repeat protein
+598541at4751	Duplicated	tig00000465	169474	170725	+	313.1	336	https://v12-1.orthodb.org/?query=598541at4751	WD repeat protein
+702861at4751	Duplicated	tig00000346	203445	202326	-	270.7	275	https://v12-1.orthodb.org/?query=702861at4751	arginine n-methyltransferase
+702861at4751	Duplicated	tig00000006	47318	48446	+	270.1	273	https://v12-1.orthodb.org/?query=702861at4751	arginine n-methyltransferase
+703385at4751	Complete	tig00000231	88857	88054	-	334.4	207	https://v12-1.orthodb.org/?query=703385at4751	Ribosomal RNA small subunit methyltransferase
+751442at4751	Complete	tig00000355	353801	347650	-	1667.6	1386	https://v12-1.orthodb.org/?query=751442at4751	Vacuolar protein
+789403at4751	Duplicated	tig00000415	218386	215563	-	762.9	436	https://v12-1.orthodb.org/?query=789403at4751	Gamma tubulin
+789403at4751	Duplicated	tig00000185	52332	54356	+	761.7	436	https://v12-1.orthodb.org/?query=789403at4751	Gamma tubulin
+893739at4751	Complete	tig00000344	289768	285388	-	225.6	270	https://v12-1.orthodb.org/?query=893739at4751	Rai1
+898954at4751	Duplicated	tig00000059	56614	49039	-	955.1	498	https://v12-1.orthodb.org/?query=898954at4751	ATP synthase
+898954at4751	Duplicated	tig00000346	694082	686482	-	955.1	498	https://v12-1.orthodb.org/?query=898954at4751	ATP synthase
+913506at4751	Duplicated	tig00000140	21726	22917	+	619.2	340	https://v12-1.orthodb.org/?query=913506at4751	Ketol-acid reductoisomerase
+913506at4751	Duplicated	tig00000398	186191	185106	-	612.8	340	https://v12-1.orthodb.org/?query=913506at4751	Ketol-acid reductoisomerase
+918933at4751	Complete	tig00000349	237228	238447	+	398.5	272	https://v12-1.orthodb.org/?query=918933at4751	Geranylgeranyltransferase
+922728at4751	Duplicated	tig00000053	29338	27905	-	203.0	293	https://v12-1.orthodb.org/?query=922728at4751	eukaryotic translation initiation factor 3
+922728at4751	Duplicated	tig00000343	466388	467828	+	202.9	293	https://v12-1.orthodb.org/?query=922728at4751	eukaryotic translation initiation factor 3
+945448at4751	Missing
+953269at4751	Complete	tig00000363	87698	91046	+	365.1	673	https://v12-1.orthodb.org/?query=953269at4751	RNA polymerase III transcription factor
+972763at4751	Duplicated	tig00000095	40457	38843	-	751.7	437	https://v12-1.orthodb.org/?query=972763at4751	myo-inositol-1-phosphate synthase
+972763at4751	Duplicated	tig00000344	143434	141820	-	751.7	437	https://v12-1.orthodb.org/?query=972763at4751	myo-inositol-1-phosphate synthase
+1099829at4751	Complete	tig00000354	646189	639866	-	540.9	343	https://v12-1.orthodb.org/?query=1099829at4751	Dehydrogenase
+1103887at4751	Missing
+1119526at4751	Duplicated	tig00000014	39427	41086	+	914.2	523	https://v12-1.orthodb.org/?query=1119526at4751	Glucose-6-phosphate isomerase
+1119526at4751	Duplicated	tig00000359	303309	301650	-	914.2	523	https://v12-1.orthodb.org/?query=1119526at4751	Glucose-6-phosphate isomerase
+1129104at4751	Complete	tig00000366	187442	195070	+	623.2	492	https://v12-1.orthodb.org/?query=1129104at4751	serine palmitoyltransferase
+1130672at4751	Missing
+1132616at4751	Complete	tig00000370	63202	69720	+	2926.6	1911	https://v12-1.orthodb.org/?query=1132616at4751	Glutamate synthase 
+1133255at4751	Complete	tig00000268	135148	136297	+	519.8	309	https://v12-1.orthodb.org/?query=1133255at4751	Pre-mRNA-splicing factor
+1143282at4751	Complete	tig00000429	112062	115394	+	710.5	1030	https://v12-1.orthodb.org/?query=1143282at4751	nonsense-mediated mRNA decay
+1152967at4751	Fragmented	tig00000344	537200	541936	+	826.3	1022	https://v12-1.orthodb.org/?query=1152967at4751	kinase
+1153609at4751	Missing
+1158371at4751	Complete	tig00000352	160396	166035	+	792.8	635	https://v12-1.orthodb.org/?query=1158371at4751	Pre-mRNA-splicing factor
+1159075at4751	Duplicated	tig00000041	35682	37870	+	720.0	536	https://v12-1.orthodb.org/?query=1159075at4751	peptidyl-prolyl cis-trans isomerase
+1159075at4751	Duplicated	tig00000338	194656	196844	+	719.8	536	https://v12-1.orthodb.org/?query=1159075at4751	peptidyl-prolyl cis-trans isomerase
+1163812at4751	Duplicated	tig00000027	1766	309	-	469.5	360	https://v12-1.orthodb.org/?query=1163812at4751	glycylpeptide N-tetradecanoyltransferase
+1163812at4751	Duplicated	tig00000346	92346	94101	+	441.0	360	https://v12-1.orthodb.org/?query=1163812at4751	glycylpeptide N-tetradecanoyltransferase
+1164712at4751	Complete	tig00000372	219844	218290	-	556.7	439	https://v12-1.orthodb.org/?query=1164712at4751	tRNA methyltransferase
+1168888at4751	Complete	tig00000406	28207	30363	+	324.7	543	https://v12-1.orthodb.org/?query=1168888at4751	SMK-1 domain-containing protein
+1169007at4751	Duplicated	tig00000272	7019	9334	+	587.2	536	https://v12-1.orthodb.org/?query=1169007at4751	Splicing factor
+1169007at4751	Duplicated	tig00000446	173210	180978	+	592.0	526	https://v12-1.orthodb.org/?query=1169007at4751	Splicing factor
+1171168at4751	Duplicated	tig00000474	302232	311799	+	1112.9	868	https://v12-1.orthodb.org/?query=1171168at4751	chromodomain helicase
+1171168at4751	Duplicated	tig00000200	68122	57049	-	1110.8	868	https://v12-1.orthodb.org/?query=1171168at4751	chromodomain helicase
+1172110at4751	Duplicated	tig00000346	451720	453960	+	816.0	727	https://v12-1.orthodb.org/?query=1172110at4751	SDA1
+1172110at4751	Duplicated	tig00000052	25079	27301	+	810.5	727	https://v12-1.orthodb.org/?query=1172110at4751	SDA1
+1174443at4751	Duplicated	tig00000085	8434	9921	+	683.8	427	https://v12-1.orthodb.org/?query=1174443at4751	Phospho-2-dehydro-3-deoxyheptonate aldolase
+1174443at4751	Duplicated	tig00000362	308568	310055	+	683.8	427	https://v12-1.orthodb.org/?query=1174443at4751	Phospho-2-dehydro-3-deoxyheptonate aldolase
+1177164at4751	Missing
+1240058at4751	Missing
+1241248at4751	Missing
+1247677at4751	Duplicated	tig00000363	265635	261256	-	748.6	417	https://v12-1.orthodb.org/?query=1247677at4751	protein
+1247677at4751	Duplicated	tig00000369	29631	25343	-	748.6	417	https://v12-1.orthodb.org/?query=1247677at4751	protein
+1250659at4751	Complete	tig00000484	52543	49541	-	455.2	465	https://v12-1.orthodb.org/?query=1250659at4751	UPF0061 protein
+1253034at4751	Complete	tig00000439	41214	33295	-	212.5	166	https://v12-1.orthodb.org/?query=1253034at4751	Orm1
+1254235at4751	Complete	tig00000373	120914	121843	+	412.7	257	https://v12-1.orthodb.org/?query=1254235at4751	diphthine synthase
+1259573at4751	Complete	tig00000274	44335	42642	-	216.5	172	https://v12-1.orthodb.org/?query=1259573at4751	transport protein
+1260483at4751	Complete	tig00000371	28455	29643	+	327.5	278	https://v12-1.orthodb.org/?query=1260483at4751	autophagy-related protein 3
+1261320at4751	Missing
+1261761at4751	Missing
+1262438at4751	Duplicated	tig00000329	22762	19669	-	364.5	719	https://v12-1.orthodb.org/?query=1262438at4751	Tetratricopeptide
+1262438at4751	Duplicated	tig00000042	45219	48332	+	374.0	703	https://v12-1.orthodb.org/?query=1262438at4751	Tetratricopeptide
+1262438at4751	Duplicated	tig00000371	66355	63239	-	382.5	681	https://v12-1.orthodb.org/?query=1262438at4751	Tetratricopeptide
+1263198at4751	Complete	tig00000347	281332	279986	-	327.0	289	https://v12-1.orthodb.org/?query=1263198at4751	Signalosome subunit 4
+1263883at4751	Complete	tig00000373	122894	122021	-	236.6	203	https://v12-1.orthodb.org/?query=1263883at4751	37S ribosomal protein
+1264007at4751	Missing
+1264454at4751	Duplicated	tig00000247	32450	29693	-	833.0	693	https://v12-1.orthodb.org/?query=1264454at4751	Vacuolar protein sorting-associated protein
+1264454at4751	Duplicated	tig00000246	404991	402289	-	832.5	693	https://v12-1.orthodb.org/?query=1264454at4751	Vacuolar protein sorting-associated protein
+1265983at4751	Missing
+1266389at4751	Missing
+1266672at4751	Complete	tig00000351	42334	40667	-	480.4	375	https://v12-1.orthodb.org/?query=1266672at4751	ATP-dependent RNA helicase
+1266968at4751	Duplicated	tig00000335	10598	6232	-	611.5	579	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1266968at4751	Duplicated	tig00000008	6434	11959	+	608.1	575	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1266968at4751	Duplicated	tig00000334	287965	280842	-	608.3	566	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1266968at4751	Duplicated	tig00000028	26611	32143	+	617.5	535	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1267085at4751	Duplicated	tig00000260	133098	131784	-	126.8	187	https://v12-1.orthodb.org/?query=1267085at4751	Gle1
+1267085at4751	Duplicated	tig00000264	10516	11827	+	126.8	187	https://v12-1.orthodb.org/?query=1267085at4751	Gle1
+1267959at4751	Complete	tig00000429	105932	104748	-	243.1	226	https://v12-1.orthodb.org/?query=1267959at4751	Chorismate mutase
+1268219at4751	Missing
+1268837at4751	Complete	tig00000334	41841	42302	+	193.8	141	https://v12-1.orthodb.org/?query=1268837at4751	trafficking protein particle complex subunit
+1268916at4751	Complete	tig00000398	416952	415833	-	266.6	337	https://v12-1.orthodb.org/?query=1268916at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+1269018at4751	Duplicated	tig00000262	6247	7199	+	131.3	142	https://v12-1.orthodb.org/?query=1269018at4751	nucleotide exchange factor
+1269018at4751	Duplicated	tig00000246	48340	47388	-	130.1	141	https://v12-1.orthodb.org/?query=1269018at4751	nucleotide exchange factor
+1269268at4751	Complete	tig00000260	382606	383098	+	176.6	147	https://v12-1.orthodb.org/?query=1269268at4751	transcription factor
+1269344at4751	Missing
+1269412at4751	Complete	tig00000482	76807	74955	-	931.8	518	https://v12-1.orthodb.org/?query=1269412at4751	Heat shock protein
+1269531at4751	Missing
+1269780at4751	Missing
+1271323at4751	Duplicated	tig00000017	26167	26969	+	172.5	172	https://v12-1.orthodb.org/?query=1271323at4751	ribosomal protein
+1271323at4751	Duplicated	tig00000357	16037	15106	-	170.9	172	https://v12-1.orthodb.org/?query=1271323at4751	ribosomal protein
+1271631at4751	Complete	tig00000483	97129	97615	+	92.7	97	https://v12-1.orthodb.org/?query=1271631at4751	trafficking protein particle complex subunit
+1272216at4751	Missing
+1273107at4751	Missing
+1344104at4751	Complete	tig00000438	183937	185167	+	260.4	271	https://v12-1.orthodb.org/?query=1344104at4751	SWR1-complex protein
+1357856at4751	Duplicated	tig00000132	19348	45982	+	3004.0	3207	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1357856at4751	Duplicated	tig00000411	179725	191163	+	2992.1	3176	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1469914at4751	Duplicated	tig00000111	8107	8886	+	304.5	187	https://v12-1.orthodb.org/?query=1469914at4751	rRNA-processing protein
+1469914at4751	Duplicated	tig00000439	164932	165711	+	303.5	187	https://v12-1.orthodb.org/?query=1469914at4751	rRNA-processing protein
+1576396at4751	Complete	tig00000355	282780	272550	-	849.2	542	https://v12-1.orthodb.org/?query=1576396at4751	Glutamine-dependent NAD(+) synthetase
+1596671at4751	Missing
+1767704at4751	Missing
+1831536at4751	Duplicated	tig00000445	8804	10357	+	342.0	287	https://v12-1.orthodb.org/?query=1831536at4751	Peroxisomal adenine nucleotide transporter
+1831536at4751	Duplicated	tig00000438	13525	15811	+	341.7	287	https://v12-1.orthodb.org/?query=1831536at4751	Peroxisomal adenine nucleotide transporter
+1851816at4751	Complete	tig00000386	462726	460790	-	599.2	629	https://v12-1.orthodb.org/?query=1851816at4751	signal recognition particle
+1877613at4751	Missing
+1897791at4751	Missing
+1911984at4751	Duplicated	tig00000077	1128	2593	+	181.6	127	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1911984at4751	Duplicated	tig00000406	253806	254487	+	179.4	127	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1911984at4751	Duplicated	tig00000244	67268	66587	-	179.2	127	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1911984at4751	Duplicated	tig00000344	232388	231936	-	171.6	119	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1959048at4751	Complete	tig00000437	26085	38105	+	417.7	375	https://v12-1.orthodb.org/?query=1959048at4751	mitochondrial distribution and morphology protein
+1962405at4751	Duplicated	tig00000427	15072	3726	-	691.2	458	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	tig00000426	46476	49039	+	690.4	458	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	tig00000400	67884	69577	+	689.3	457	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	tig00000426	104133	102445	-	689.3	457	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	tig00000125	23307	24999	+	667.0	457	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	tig00000401	99596	97901	-	666.3	457	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+2065606at4751	Complete	tig00000354	507579	524788	+	91.0	188	https://v12-1.orthodb.org/?query=2065606at4751	GYF
+2186098at4751	Complete	tig00000386	334925	335300	+	230.6	122	https://v12-1.orthodb.org/?query=2186098at4751	ribosomal protein
+2188879at4751	Duplicated	tig00000344	180404	177549	-	670.3	501	https://v12-1.orthodb.org/?query=2188879at4751	sphingosine-1-phosphate lyase
+2188879at4751	Duplicated	tig00000077	44527	46298	+	620.6	500	https://v12-1.orthodb.org/?query=2188879at4751	sphingosine-1-phosphate lyase
+2307142at4751	Duplicated	tig00000161	32323	31404	-	321.5	220	https://v12-1.orthodb.org/?query=2307142at4751	Proteasome
+2307142at4751	Duplicated	tig00000395	388152	389071	+	321.5	220	https://v12-1.orthodb.org/?query=2307142at4751	Proteasome
+2307142at4751	Duplicated	tig00000396	4104	5024	+	321.5	220	https://v12-1.orthodb.org/?query=2307142at4751	Proteasome
+2311317at4751	Duplicated	tig00000483	31802	30677	-	435.7	296	https://v12-1.orthodb.org/?query=2311317at4751	Farnesyl pyrophosphate
+2311317at4751	Duplicated	tig00000306	17987	16649	-	434.9	296	https://v12-1.orthodb.org/?query=2311317at4751	Farnesyl pyrophosphate
+2340282at4751	Missing
+2355374at4751	Duplicated	tig00000248	9927	15492	+	1067.5	658	https://v12-1.orthodb.org/?query=2355374at4751	tryptophan synthase
+2355374at4751	Duplicated	tig00000386	247792	240307	-	1061.1	653	https://v12-1.orthodb.org/?query=2355374at4751	tryptophan synthase
+2370670at4751	Duplicated	tig00000026	5071	4123	-	158.7	250	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2370670at4751	Duplicated	tig00000053	1361	2309	+	158.7	250	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2370670at4751	Duplicated	tig00000343	485514	486462	+	158.7	250	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2384917at4751	Complete	tig00000389	159266	160360	+	310.3	267	https://v12-1.orthodb.org/?query=2384917at4751	phosphopantothenate--cysteine ligase
+2396193at4751	Duplicated	tig00000045	79295	91943	+	139.8	98	https://v12-1.orthodb.org/?query=2396193at4751	10 kDa heat shock protein: mitochondrial
+2396193at4751	Duplicated	tig00000338	299177	307687	+	139.1	98	https://v12-1.orthodb.org/?query=2396193at4751	10 kDa heat shock protein: mitochondrial
+2601396at4751	Complete	tig00000389	241983	242922	+	259.3	242	https://v12-1.orthodb.org/?query=2601396at4751	Cyclin
+2669412at4751	Complete	tig00000347	264118	264421	+	141.8	84	https://v12-1.orthodb.org/?query=2669412at4751	eukaryotic translation initiation factor
+2708734at4751	Duplicated	tig00000065	31985	33576	+	756.4	461	https://v12-1.orthodb.org/?query=2708734at4751	cys-Gly metallodipeptidase
+2708734at4751	Duplicated	tig00000380	262895	264501	+	756.4	461	https://v12-1.orthodb.org/?query=2708734at4751	cys-Gly metallodipeptidase
+2934341at4751	Complete	tig00000372	192675	209172	+	1276.5	942	https://v12-1.orthodb.org/?query=2934341at4751	lysophospholipase
+3031289at4751	Duplicated	tig00000338	189979	188083	-	395.0	282	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3031289at4751	Duplicated	tig00000041	29366	19439	-	378.8	277	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3055655at4751	Duplicated	tig00000307	17855	19491	+	413.0	450	https://v12-1.orthodb.org/?query=3055655at4751	autophagy protein
+3055655at4751	Duplicated	tig00000354	688179	686542	-	411.6	450	https://v12-1.orthodb.org/?query=3055655at4751	autophagy protein
+3060192at4751	Duplicated	tig00000174	14919	16965	+	889.8	575	https://v12-1.orthodb.org/?query=3060192at4751	GTP-binding protein
+3060192at4751	Duplicated	tig00000389	245729	243681	-	889.8	575	https://v12-1.orthodb.org/?query=3060192at4751	GTP-binding protein
+3151657at4751	Complete	tig00000346	46643	44619	-	288.1	353	https://v12-1.orthodb.org/?query=3151657at4751	U2 snRNP-associated SURP motif-containing protein
+3180526at4751	Complete	tig00000428	340263	327080	-	366.0	242	https://v12-1.orthodb.org/?query=3180526at4751	1-(5-phosphoribosyl)-5-((5- phosphoribosylamino)methylideneamino) imidazole-4-carboxamide isomerase
+3214015at4751	Duplicated	tig00000411	199148	200705	+	691.9	452	https://v12-1.orthodb.org/?query=3214015at4751	anthranilate synthase
+3214015at4751	Duplicated	tig00000132	55576	57137	+	691.0	452	https://v12-1.orthodb.org/?query=3214015at4751	anthranilate synthase
+3217053at4751	Complete	tig00000438	68596	55062	-	310.8	246	https://v12-1.orthodb.org/?query=3217053at4751	Protohem IX farnesyltransferase
+3217553at4751	Complete	tig00000344	378989	374194	-	436.3	323	https://v12-1.orthodb.org/?query=3217553at4751	hexaprenyl pyrophosphate synthetase
+3223301at4751	Missing
+3224024at4751	Missing
+3224462at4751	Fragmented	tig00000400	124280	129779	+	443.1	426	https://v12-1.orthodb.org/?query=3224462at4751	Striatin
+3230058at4751	Duplicated	tig00000418	90290	95358	+	731.6	470	https://v12-1.orthodb.org/?query=3230058at4751	nonsense-mediated mrna decay protein
+3230058at4751	Duplicated	tig00000262	76590	75043	-	729.7	467	https://v12-1.orthodb.org/?query=3230058at4751	nonsense-mediated mrna decay protein
+3230058at4751	Duplicated	tig00000395	286204	284543	-	673.8	456	https://v12-1.orthodb.org/?query=3230058at4751	nonsense-mediated mrna decay protein
+3239693at4751	Missing
+3243217at4751	Complete	tig00000355	465462	464869	-	109.7	107	https://v12-1.orthodb.org/?query=3243217at4751	mitochondrial import inner membrane translocase subunit
+3243858at4751	Duplicated	tig00000178	62191	61159	-	106.2	225	https://v12-1.orthodb.org/?query=3243858at4751	thump domain-containing protein
+3243858at4751	Duplicated	tig00000366	249050	250082	+	103.4	225	https://v12-1.orthodb.org/?query=3243858at4751	thump domain-containing protein
+3250959at4751	Missing
+3253197at4751	Complete	tig00000338	136318	135403	-	336.6	190	https://v12-1.orthodb.org/?query=3253197at4751	proteasome
+3253955at4751	Duplicated	tig00000236	52620	46238	-	1045.6	748	https://v12-1.orthodb.org/?query=3253955at4751	DNA replication licensing factor
+3253955at4751	Duplicated	tig00000231	225160	227874	+	1046.5	725	https://v12-1.orthodb.org/?query=3253955at4751	DNA replication licensing factor
+3255389at4751	Duplicated	tig00000332	103370	88650	-	388.7	597	https://v12-1.orthodb.org/?query=3255389at4751	U3 small nucleolar RNA-associated protein
+3255389at4751	Duplicated	tig00000002	1138	11942	+	378.7	597	https://v12-1.orthodb.org/?query=3255389at4751	U3 small nucleolar RNA-associated protein
+3257351at4751	Duplicated	tig00000380	4813	3817	-	252.0	237	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257351at4751	Duplicated	tig00000378	87412	86447	-	250.1	237	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257351at4751	Duplicated	tig00000069	2603	1607	-	249.6	237	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257351at4751	Duplicated	tig00000385	1180	2144	+	245.0	237	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257351at4751	Duplicated	tig00000379	5783	4562	-	262.4	236	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257351at4751	Duplicated	tig00000384	6312	7272	+	250.3	210	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257697at4751	Missing
+3258289at4751	Duplicated	tig00000482	186207	188247	+	125.6	198	https://v12-1.orthodb.org/?query=3258289at4751	stress activated MAP kinase interacting
+3258289at4751	Duplicated	tig00000223	55344	47121	-	126.0	193	https://v12-1.orthodb.org/?query=3258289at4751	stress activated MAP kinase interacting
+3259047at4751	Complete	tig00000346	699294	704538	+	2873.6	1654	https://v12-1.orthodb.org/?query=3259047at4751	clathrin, heavy chain
+3263165at4751	Complete	tig00000360	125238	124139	-	305.4	249	https://v12-1.orthodb.org/?query=3263165at4751	Dolichyl-phosphate beta-glucosyltransferase
+3264080at4751	Complete	tig00000231	115093	116397	+	159.1	149	https://v12-1.orthodb.org/?query=3264080at4751	vacuolar protein sorting-associated protein
+3264560at4751	Duplicated	tig00000260	48884	49822	+	467.5	280	https://v12-1.orthodb.org/?query=3264560at4751	subunit alpha of translation initiation factor 2
+3264560at4751	Duplicated	tig00000264	101102	100164	-	466.9	280	https://v12-1.orthodb.org/?query=3264560at4751	subunit alpha of translation initiation factor 2
+3269138at4751	Complete	tig00000404	658496	660537	+	1086.5	566	https://v12-1.orthodb.org/?query=3269138at4751	v-type atpase
+3271347at4751	Complete	tig00000366	314370	317749	+	162.3	276	https://v12-1.orthodb.org/?query=3271347at4751	Chromatin modification-related protein
+3277635at4751	Duplicated	tig00000269	264563	260619	-	348.8	195	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3277635at4751	Duplicated	tig00000343	130029	130803	+	348.9	194	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3278604at4751	Complete	tig00000465	128898	129803	+	273.1	232	https://v12-1.orthodb.org/?query=3278604at4751	Ribosomal RNA-processing protein 8
+3283754at4751	Complete	tig00000354	715178	713913	-	324.4	269	https://v12-1.orthodb.org/?query=3283754at4751	Ubiquitin-protein ligase
+3285959at4751	Duplicated	tig00000454	25515	23987	-	314.9	295	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3285959at4751	Duplicated	tig00000430	26167	24675	-	293.4	271	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3287824at4751	Complete	tig00000431	52613	60465	+	257.4	167	https://v12-1.orthodb.org/?query=3287824at4751	ribosome biogenesis protein
+3288086at4751	Duplicated	tig00000169	19447	20402	+	144.6	128	https://v12-1.orthodb.org/?query=3288086at4751	RRP46
+3288086at4751	Duplicated	tig00000387	20290	19335	-	144.6	128	https://v12-1.orthodb.org/?query=3288086at4751	RRP46
+3290613at4751	Complete	tig00000355	151904	149484	-	436.6	581	https://v12-1.orthodb.org/?query=3290613at4751	Mitochondrial escape protein 2
+3293092at4751	Duplicated	tig00000334	250997	238918	-	1913.3	1346	https://v12-1.orthodb.org/?query=3293092at4751	Phosphoribosylformylglycinamidine synthase
+3293092at4751	Duplicated	tig00000112	15029	3020	-	1899.5	1346	https://v12-1.orthodb.org/?query=3293092at4751	Phosphoribosylformylglycinamidine synthase
+3298196at4751	Complete	tig00000428	329115	328328	-	270.2	182	https://v12-1.orthodb.org/?query=3298196at4751	proteolipid subunit
+3299670at4751	Missing
+3310525at4751	Missing
+3316917at4751	Duplicated	tig00000366	437195	439247	+	412.4	456	https://v12-1.orthodb.org/?query=3316917at4751	Helicase
+3316917at4751	Duplicated	tig00000386	114350	115665	+	364.3	452	https://v12-1.orthodb.org/?query=3316917at4751	Helicase
+3317172at4751	Complete	tig00000346	91612	103243	+	1362.4	863	https://v12-1.orthodb.org/?query=3317172at4751	DNA replication licensing factor
+3322527at4751	Duplicated	tig00000370	765398	762955	-	761.9	771	https://v12-1.orthodb.org/?query=3322527at4751	Glucosidase I
+3322527at4751	Duplicated	tig00000032	15892	13449	-	756.2	771	https://v12-1.orthodb.org/?query=3322527at4751	Glucosidase I
+3323237at4751	Complete	tig00000389	386660	384636	-	279.7	362	https://v12-1.orthodb.org/?query=3323237at4751	Sulfite reductase
+3324068at4751	Complete	tig00000355	86596	91664	+	1021.5	690	https://v12-1.orthodb.org/?query=3324068at4751	Homoaconitase
+3324678at4751	Duplicated	tig00000111	40201	47199	+	233.1	190	https://v12-1.orthodb.org/?query=3324678at4751	Vacuolar protein sorting-associated
+3324678at4751	Duplicated	tig00000439	182041	191652	+	232.9	190	https://v12-1.orthodb.org/?query=3324678at4751	Vacuolar protein sorting-associated
+3329036at4751	Duplicated	tig00000462	162985	169992	+	446.1	415	https://v12-1.orthodb.org/?query=3329036at4751	cyclase-associated protein
+3329036at4751	Duplicated	tig00000449	433831	432171	-	426.0	415	https://v12-1.orthodb.org/?query=3329036at4751	cyclase-associated protein
+3331732at4751	Duplicated	tig00000123	47235	58630	+	1016.8	825	https://v12-1.orthodb.org/?query=3331732at4751	WD repeat protein
+3331732at4751	Duplicated	tig00000401	111415	122598	+	1014.7	825	https://v12-1.orthodb.org/?query=3331732at4751	WD repeat protein
+3333647at4751	Complete	tig00000346	378759	379774	+	265.4	152	https://v12-1.orthodb.org/?query=3333647at4751	splicing factor 3b, subunit 4
+3334094at4751	Missing
+3337487at4751	Duplicated	tig00000393	69338	68610	-	77.7	148	https://v12-1.orthodb.org/?query=3337487at4751	Upf3
+3337487at4751	Duplicated	tig00000118	28015	27287	-	77.4	148	https://v12-1.orthodb.org/?query=3337487at4751	Upf3
+3337834at4751	Duplicated	tig00000354	286264	283400	-	984.2	763	https://v12-1.orthodb.org/?query=3337834at4751	Inositol hexakisphosphate
+3337834at4751	Duplicated	tig00000234	74447	71589	-	984.1	763	https://v12-1.orthodb.org/?query=3337834at4751	Inositol hexakisphosphate
+3418189at4751	Complete	tig00000484	64052	64944	+	399.6	231	https://v12-1.orthodb.org/?query=3418189at4751	Succinate dehydrogenase 
+3418883at4751	Complete	tig00000346	418178	417515	-	206.4	139	https://v12-1.orthodb.org/?query=3418883at4751	cytochrome c oxidase assembly protein
+3419196at4751	Duplicated	tig00000277	50889	51915	+	328.6	274	https://v12-1.orthodb.org/?query=3419196at4751	UPF0160 protein
+3419196at4751	Duplicated	tig00000484	300743	299717	-	328.6	274	https://v12-1.orthodb.org/?query=3419196at4751	UPF0160 protein
+3419473at4751	Complete	tig00000370	440667	445358	+	190.5	154	https://v12-1.orthodb.org/?query=3419473at4751	MOB kinase activator-like
+3421374at4751	Complete	tig00000377	96099	97129	+	371.1	266	https://v12-1.orthodb.org/?query=3421374at4751	GTP-binding protein
+3421455at4751	Complete	tig00000334	15372	17291	+	331.1	264	https://v12-1.orthodb.org/?query=3421455at4751	methyltransferase
+3422015at4751	Duplicated	tig00000209	236061	234583	-	538.7	303	https://v12-1.orthodb.org/?query=3422015at4751	Guanine nucleotide-binding subunit beta protein
+3422015at4751	Duplicated	tig00000273	5017	3541	-	538.7	303	https://v12-1.orthodb.org/?query=3422015at4751	Guanine nucleotide-binding subunit beta protein
+3422635at4751	Complete	tig00000430	185021	184293	-	227.5	164	https://v12-1.orthodb.org/?query=3422635at4751	trafficking protein particle complex subunit
+3422812at4751	Complete	tig00000381	145134	146037	+	314.7	247	https://v12-1.orthodb.org/?query=3422812at4751	F actin capping protein beta subunit
+3423259at4751	Missing
+3423694at4751	Duplicated	tig00000170	22189	12138	-	641.7	373	https://v12-1.orthodb.org/?query=3423694at4751	chorismate synthase
+3423694at4751	Duplicated	tig00000387	71374	56809	-	638.6	359	https://v12-1.orthodb.org/?query=3423694at4751	chorismate synthase
+3423845at4751	Missing
+3423848at4751	Complete	tig00000352	148223	149399	+	743.5	382	https://v12-1.orthodb.org/?query=3423848at4751	NADH:ubiquinone oxidoreductase
+3424733at4751	Duplicated	tig00000231	170260	169217	-	254.7	180	https://v12-1.orthodb.org/?query=3424733at4751	Rho GDP dissociation inhibitor
+3424733at4751	Duplicated	tig00000258	5006	6136	+	254.7	180	https://v12-1.orthodb.org/?query=3424733at4751	Rho GDP dissociation inhibitor
+3424971at4751	Complete	tig00000354	405803	404648	-	140.3	131	https://v12-1.orthodb.org/?query=3424971at4751	5'-AMP-activated protein kinase subunit beta
+3425713at4751	Duplicated	tig00000355	359723	360400	+	290.2	195	https://v12-1.orthodb.org/?query=3425713at4751	splicing factor 3a, subunit 2
+3425713at4751	Duplicated	tig00000326	12450	11773	-	287.3	195	https://v12-1.orthodb.org/?query=3425713at4751	splicing factor 3a, subunit 2
+3425867at4751	Missing
+3426020at4751	Duplicated	tig00000263	50191	49246	-	446.1	242	https://v12-1.orthodb.org/?query=3426020at4751	proteasome
+3426020at4751	Duplicated	tig00000260	395020	395961	+	438.9	242	https://v12-1.orthodb.org/?query=3426020at4751	proteasome
+3427053at4751	Complete	tig00000366	111404	112018	+	230.5	151	https://v12-1.orthodb.org/?query=3427053at4751	mitochondrial genome maintenance protein
+3427121at4751	Missing
+3427601at4751	Complete	tig00000346	1138784	1138155	-	105.3	109	https://v12-1.orthodb.org/?query=3427601at4751	Ribosomal protein
+3427739at4751	Duplicated	tig00000264	64013	65123	+	370.4	286	https://v12-1.orthodb.org/?query=3427739at4751	ARP2/3 complex
+3427739at4751	Duplicated	tig00000260	87779	86671	-	366.1	286	https://v12-1.orthodb.org/?query=3427739at4751	ARP2/3 complex
+3427916at4751	Complete	tig00000484	96526	95945	-	199.9	121	https://v12-1.orthodb.org/?query=3427916at4751	FeS_assembly_P domain-containing protein
+3427966at4751	Duplicated	tig00000411	412671	414072	+	442.9	328	https://v12-1.orthodb.org/?query=3427966at4751	Conidiophore development protein hymA
+3427966at4751	Duplicated	tig00000254	56818	55480	-	391.4	289	https://v12-1.orthodb.org/?query=3427966at4751	Conidiophore development protein hymA
+3427966at4751	Duplicated	tig00000406	156385	155008	-	376.7	278	https://v12-1.orthodb.org/?query=3427966at4751	Conidiophore development protein hymA
+3428153at4751	Duplicated	tig00000081	11489	11959	+	225.7	126	https://v12-1.orthodb.org/?query=3428153at4751	60S ribosomal protein
+3428153at4751	Duplicated	tig00000344	450528	450058	-	225.7	126	https://v12-1.orthodb.org/?query=3428153at4751	60S ribosomal protein
+3429162at4751	Missing
+3429366at4751	Duplicated	tig00000464	158695	149861	-	489.7	285	https://v12-1.orthodb.org/?query=3429366at4751	KAE1
+3429366at4751	Duplicated	tig00000303	38534	37150	-	478.5	285	https://v12-1.orthodb.org/?query=3429366at4751	KAE1
+3430381at4751	Complete	tig00000438	178784	179239	+	233.5	115	https://v12-1.orthodb.org/?query=3430381at4751	Ribosomal protein
+3431125at4751	Complete	tig00000482	141577	148217	+	203.2	250	https://v12-1.orthodb.org/?query=3431125at4751	Leucine carboxyl methyltransferase
+3431880at4751	Missing
+3432715at4751	Missing
+3433055at4751	Complete	tig00000131	278016	276494	-	409.4	439	https://v12-1.orthodb.org/?query=3433055at4751	CDP diacylglycerol glycerol 3 phosphate 3 phosphatidyltransferase
+3433125at4751	Complete	tig00000351	44520	35931	-	234.6	289	https://v12-1.orthodb.org/?query=3433125at4751	PER1
+3433562at4751	Missing
+3433607at4751	Duplicated	tig00000112	12413	12834	+	132.7	96	https://v12-1.orthodb.org/?query=3433607at4751	ER membrane
+3433607at4751	Duplicated	tig00000334	248435	248855	+	117.0	94	https://v12-1.orthodb.org/?query=3433607at4751	ER membrane
+3434331at4751	Missing
+3434435at4751	Duplicated	tig00000260	234282	235654	+	151.1	193	https://v12-1.orthodb.org/?query=3434435at4751	nucleoporin
+3434435at4751	Duplicated	tig00000265	90764	89305	-	150.9	193	https://v12-1.orthodb.org/?query=3434435at4751	nucleoporin
+3434483at4751	Duplicated	tig00000474	234427	235240	+	271.8	242	https://v12-1.orthodb.org/?query=3434483at4751	histidinol phosphatase
+3434483at4751	Duplicated	tig00000484	402954	403776	+	268.5	242	https://v12-1.orthodb.org/?query=3434483at4751	histidinol phosphatase
+3435197at4751	Duplicated	tig00000393	56886	59206	+	213.6	149	https://v12-1.orthodb.org/?query=3435197at4751	transport protein particle
+3435197at4751	Duplicated	tig00000118	15751	17774	+	213.6	149	https://v12-1.orthodb.org/?query=3435197at4751	transport protein particle
+3435197at4751	Duplicated	tig00000394	308	1045	+	205.4	144	https://v12-1.orthodb.org/?query=3435197at4751	transport protein particle
+3435729at4751	Duplicated	tig00000348	16242	17506	+	466.4	342	https://v12-1.orthodb.org/?query=3435729at4751	Phenylalanyl-tRNA synthetase
+3435729at4751	Duplicated	tig00000058	16057	17324	+	463.8	342	https://v12-1.orthodb.org/?query=3435729at4751	Phenylalanyl-tRNA synthetase
+3436108at4751	Complete	tig00000389	269609	271641	+	654.8	544	https://v12-1.orthodb.org/?query=3436108at4751	Npl4
+3436212at4751	Duplicated	tig00000131	467280	466281	-	381.4	304	https://v12-1.orthodb.org/?query=3436212at4751	ornithine carbamoyltransferase
+3436212at4751	Duplicated	tig00000163	135619	134620	-	381.1	304	https://v12-1.orthodb.org/?query=3436212at4751	ornithine carbamoyltransferase
+3436264at4751	Missing
+3436356at4751	Duplicated	tig00000381	16151	17230	+	447.7	316	https://v12-1.orthodb.org/?query=3436356at4751	Delta-aminolevulinic acid dehydratase
+3436356at4751	Duplicated	tig00000087	23227	24340	+	447.5	316	https://v12-1.orthodb.org/?query=3436356at4751	Delta-aminolevulinic acid dehydratase
+3436829at4751	Duplicated	tig00000128	98088	100612	+	651.0	611	https://v12-1.orthodb.org/?query=3436829at4751	ChAPs (Chs5p-Arf1p-binding proteins)
+3436829at4751	Duplicated	tig00000419	53593	56115	+	671.5	608	https://v12-1.orthodb.org/?query=3436829at4751	ChAPs (Chs5p-Arf1p-binding proteins)
+3436906at4751	Complete	tig00000370	477352	491310	+	494.6	287	https://v12-1.orthodb.org/?query=3436906at4751	lipoyl synthase
+3438314at4751	Duplicated	tig00000399	212927	206096	-	253.3	206	https://v12-1.orthodb.org/?query=3438314at4751	mRNA turnover protein
+3438314at4751	Duplicated	tig00000291	37567	32845	-	237.5	206	https://v12-1.orthodb.org/?query=3438314at4751	mRNA turnover protein
+3438522at4751	Complete	tig00000406	290329	290945	+	97.1	99	https://v12-1.orthodb.org/?query=3438522at4751	pre rRNA processing protein
+3438588at4751	Duplicated	tig00000347	32305	33474	+	186.2	150	https://v12-1.orthodb.org/?query=3438588at4751	arginine-tRNA-protein transferase
+3438588at4751	Duplicated	tig00000231	450150	451339	+	185.9	150	https://v12-1.orthodb.org/?query=3438588at4751	arginine-tRNA-protein transferase
+3439897at4751	Complete	tig00000398	460884	459735	-	233.0	318	https://v12-1.orthodb.org/?query=3439897at4751	Cdc73
+3439946at4751	Duplicated	tig00000472	85447	86977	+	343.5	363	https://v12-1.orthodb.org/?query=3439946at4751	methyltransferase
+3439946at4751	Duplicated	tig00000382	90985	89692	-	335.2	363	https://v12-1.orthodb.org/?query=3439946at4751	methyltransferase
+3440182at4751	Duplicated	tig00000174	92849	90611	-	421.7	290	https://v12-1.orthodb.org/?query=3440182at4751	Mitochondrial carrier
+3440182at4751	Duplicated	tig00000389	164948	175566	+	421.2	290	https://v12-1.orthodb.org/?query=3440182at4751	Mitochondrial carrier
+3440381at4751	Complete	tig00000406	391198	391648	+	191.8	131	https://v12-1.orthodb.org/?query=3440381at4751	ribosomal protein
+3441678at4751	Duplicated	tig00000373	119958	118692	-	615.6	388	https://v12-1.orthodb.org/?query=3441678at4751	Argininosuccinate
+3441678at4751	Duplicated	tig00000040	41480	40216	-	599.9	388	https://v12-1.orthodb.org/?query=3441678at4751	Argininosuccinate
+3441858at4751	Missing
+3442291at4751	Duplicated	tig00000312	21116	19988	-	223.1	271	https://v12-1.orthodb.org/?query=3442291at4751	porphobilinogen deaminase
+3442291at4751	Duplicated	tig00000406	375262	374134	-	223.1	271	https://v12-1.orthodb.org/?query=3442291at4751	porphobilinogen deaminase
+3442306at4751	Duplicated	tig00000437	19057	20486	+	536.3	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442306at4751	Duplicated	tig00000438	93711	92268	-	536.3	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442373at4751	Duplicated	tig00000163	21676	19524	-	228.3	297	https://v12-1.orthodb.org/?query=3442373at4751	actin
+3442373at4751	Duplicated	tig00000131	309315	307172	-	226.4	292	https://v12-1.orthodb.org/?query=3442373at4751	actin
+3442488at4751	Complete	tig00000346	147858	150060	+	231.6	183	https://v12-1.orthodb.org/?query=3442488at4751	Kinase
+3442714at4751	Duplicated	tig00000130	30125	32177	+	204.9	166	https://v12-1.orthodb.org/?query=3442714at4751	pre-mRNA-splicing factor
+3442714at4751	Duplicated	tig00000411	463969	466031	+	204.9	166	https://v12-1.orthodb.org/?query=3442714at4751	pre-mRNA-splicing factor
+3443183at4751	Missing
+3443896at4751	Duplicated	tig00000125	10783	16843	+	661.8	525	https://v12-1.orthodb.org/?query=3443896at4751	dihydrouridine synthase
+3443896at4751	Duplicated	tig00000400	57924	61405	+	684.2	512	https://v12-1.orthodb.org/?query=3443896at4751	dihydrouridine synthase
+3444009at4751	Complete	tig00000482	95195	94368	-	201.3	168	https://v12-1.orthodb.org/?query=3444009at4751	FAD synthase
+3444654at4751	Fragmented	tig00000346	166100	165142	-	269.2	293	https://v12-1.orthodb.org/?query=3444654at4751	Rav1p_C domain-containing protein
+3444909at4751	Complete	tig00000484	189448	190646	+	355.2	275	https://v12-1.orthodb.org/?query=3444909at4751	carrier protein
+3445003at4751	Missing
+3445007at4751	Missing
+3445447at4751	Duplicated	tig00000189	42053	43130	+	212.8	242	https://v12-1.orthodb.org/?query=3445447at4751	Oligosaccharyl transferase subunit
+3445447at4751	Duplicated	tig00000370	563573	562496	-	212.8	242	https://v12-1.orthodb.org/?query=3445447at4751	Oligosaccharyl transferase subunit
+3445454at4751	Duplicated	tig00000131	445276	437195	-	300.8	284	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3445454at4751	Duplicated	tig00000163	111263	105338	-	278.6	284	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3445454at4751	Duplicated	tig00000482	369612	370890	+	274.2	277	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3446109at4751	Duplicated	tig00000178	59535	69286	+	367.4	333	https://v12-1.orthodb.org/?query=3446109at4751	Phosphomevalonate kinase
+3446109at4751	Duplicated	tig00000366	251722	250327	-	361.2	333	https://v12-1.orthodb.org/?query=3446109at4751	Phosphomevalonate kinase
+3446158at4751	Complete	tig00000370	609765	603950	-	771.3	662	https://v12-1.orthodb.org/?query=3446158at4751	ubiquitin-like modifier-activating enzyme
+3446473at4751	Missing
+3446654at4751	Missing
+3447036at4751	Duplicated	tig00000439	251573	252265	+	327.0	180	https://v12-1.orthodb.org/?query=3447036at4751	Ubiquinol-cytochrome c reductase, iron-sulfur subunit
+3447036at4751	Duplicated	tig00000441	4320	3639	-	305.2	180	https://v12-1.orthodb.org/?query=3447036at4751	Ubiquinol-cytochrome c reductase, iron-sulfur subunit
+3447036at4751	Duplicated	tig00000440	7539	3640	-	296.5	180	https://v12-1.orthodb.org/?query=3447036at4751	Ubiquinol-cytochrome c reductase, iron-sulfur subunit
+3447994at4751	Missing
+3448007at4751	Complete	tig00000334	219871	215678	-	833.7	636	https://v12-1.orthodb.org/?query=3448007at4751	gtpase activating protein
+3448036at4751	Duplicated	tig00000399	208169	206687	-	530.1	420	https://v12-1.orthodb.org/?query=3448036at4751	Folic acid synthesis protein
+3448036at4751	Duplicated	tig00000291	29125	27643	-	527.8	420	https://v12-1.orthodb.org/?query=3448036at4751	Folic acid synthesis protein
+3448058at4751	Duplicated	tig00000131	209638	208741	-	302.3	249	https://v12-1.orthodb.org/?query=3448058at4751	Pantoate-beta-alanine ligase
+3448058at4751	Duplicated	tig00000134	50058	49182	-	293.5	249	https://v12-1.orthodb.org/?query=3448058at4751	Pantoate-beta-alanine ligase
+3448533at4751	Complete	tig00000439	53428	52058	-	414.0	346	https://v12-1.orthodb.org/?query=3448533at4751	lariat debranching enzyme
+3448749at4751	Missing
+3448888at4751	Missing
+3449337at4751	Complete	tig00000246	192096	190493	-	214.1	373	https://v12-1.orthodb.org/?query=3449337at4751	GPI transamidase
+3449341at4751	Fragmented	tig00000268	256513	256080	-	100.4	104	https://v12-1.orthodb.org/?query=3449341at4751	mitochondrial ribosomal protein
+3449423at4751	Duplicated	tig00000227	109979	108019	-	403.6	401	https://v12-1.orthodb.org/?query=3449423at4751	WD repeat-containing protein
+3449423at4751	Duplicated	tig00000386	35237	33156	-	380.0	376	https://v12-1.orthodb.org/?query=3449423at4751	WD repeat-containing protein
+3449663at4751	Complete	tig00000354	465840	463563	-	413.5	500	https://v12-1.orthodb.org/?query=3449663at4751	Pseudouridine synthase
+3449898at4751	Duplicated	tig00000404	103496	92004	-	817.8	471	https://v12-1.orthodb.org/?query=3449898at4751	phosphatase 2a
+3449898at4751	Duplicated	tig00000144	73375	61485	-	842.5	466	https://v12-1.orthodb.org/?query=3449898at4751	phosphatase 2a
+3449928at4751	Duplicated	tig00000117	25612	35468	+	287.3	327	https://v12-1.orthodb.org/?query=3449928at4751	wd repeat protein
+3449928at4751	Duplicated	tig00000438	268161	270928	+	307.7	319	https://v12-1.orthodb.org/?query=3449928at4751	wd repeat protein
+3449993at4751	Duplicated	tig00000182	26327	27337	+	472.1	256	https://v12-1.orthodb.org/?query=3449993at4751	ribosome biogenesis protein
+3449993at4751	Duplicated	tig00000468	183498	184507	+	472.1	256	https://v12-1.orthodb.org/?query=3449993at4751	ribosome biogenesis protein
+3450478at4751	Duplicated	tig00000081	54002	54479	+	238.3	140	https://v12-1.orthodb.org/?query=3450478at4751	Nuclear cap-binding protein subunit 2
+3450478at4751	Duplicated	tig00000344	402883	402356	-	228.7	140	https://v12-1.orthodb.org/?query=3450478at4751	Nuclear cap-binding protein subunit 2
+3450996at4751	Duplicated	tig00000278	12277	13442	+	463.7	318	https://v12-1.orthodb.org/?query=3450996at4751	Dehydrogenase
+3450996at4751	Duplicated	tig00000446	57828	56661	-	463.7	318	https://v12-1.orthodb.org/?query=3450996at4751	Dehydrogenase
+3451209at4751	Complete	tig00000373	69961	78218	+	312.0	230	https://v12-1.orthodb.org/?query=3451209at4751	abc transporter
+3451477at4751	Missing
+3451854at4751	Complete	tig00000406	84427	83549	-	251.3	182	https://v12-1.orthodb.org/?query=3451854at4751	Vacuolar protein
+3451918at4751	Missing
+3452134at4751	Complete	tig00000418	57769	58696	+	481.7	294	https://v12-1.orthodb.org/?query=3452134at4751	60s Acidic ribosomal protein
+3452526at4751	Complete	tig00000466	227439	227208	-	101.6	67	https://v12-1.orthodb.org/?query=3452526at4751	succinate dehydrogenase assembly factor
+3452589at4751	Complete	tig00000258	7493	8854	+	354.6	299	https://v12-1.orthodb.org/?query=3452589at4751	Translation initiation factor
+3452679at4751	Missing
+3452739at4751	Duplicated	tig00000014	56597	57861	+	156.2	138	https://v12-1.orthodb.org/?query=3452739at4751	DNA repair protein
+3452739at4751	Duplicated	tig00000359	284633	284075	-	178.8	137	https://v12-1.orthodb.org/?query=3452739at4751	DNA repair protein
+3453377at4751	Missing
+3453453at4751	Missing
+3453803at4751	Complete	tig00000389	384098	380253	-	1338.7	1170	https://v12-1.orthodb.org/?query=3453803at4751	Smc2
+3453897at4751	Complete	tig00000338	132948	134700	+	1011.9	578	https://v12-1.orthodb.org/?query=3453897at4751	Bifunctional purine biosynthesis protein
+3454445at4751	Complete	tig00000389	51277	51728	+	205.4	117	https://v12-1.orthodb.org/?query=3454445at4751	60s ribosomal protein
+3454496at4751	Missing
+3454592at4751	Duplicated	tig00000365	45003	44344	-	38.1	79	https://v12-1.orthodb.org/?query=3454592at4751	DUF833 domain-containing protein
+3454592at4751	Duplicated	tig00000391	1419	760	-	38.1	79	https://v12-1.orthodb.org/?query=3454592at4751	DUF833 domain-containing protein
+3454704at4751	Complete	tig00000410	248212	254006	+	639.5	1060	https://v12-1.orthodb.org/?query=3454704at4751	u3 small nucleolar rna-associated protein
+3455610at4751	Complete	tig00000404	23578	25206	+	419.1	302	https://v12-1.orthodb.org/?query=3455610at4751	V-ATPase subunit C
+3456028at4751	Duplicated	tig00000240	72048	65311	-	293.5	190	https://v12-1.orthodb.org/?query=3456028at4751	Imidazoleglycerol-phosphate deHydratase
+3456028at4751	Duplicated	tig00000449	158032	157377	-	291.5	189	https://v12-1.orthodb.org/?query=3456028at4751	Imidazoleglycerol-phosphate deHydratase
+3456055at4751	Complete	tig00000386	113488	111809	-	882.6	509	https://v12-1.orthodb.org/?query=3456055at4751	GMP synthase 
+3456310at4751	Duplicated	tig00000269	48028	51463	+	1626.1	1032	https://v12-1.orthodb.org/?query=3456310at4751	DNA-directed RNA polymerase
+3456310at4751	Duplicated	tig00000269	11403	7968	-	1626.1	1032	https://v12-1.orthodb.org/?query=3456310at4751	DNA-directed RNA polymerase
+3456310at4751	Duplicated	tig00000343	295648	292213	-	1625.2	1032	https://v12-1.orthodb.org/?query=3456310at4751	DNA-directed RNA polymerase
+3456420at4751	Missing
+3456610at4751	Duplicated	tig00000333	43280	42601	-	225.9	143	https://v12-1.orthodb.org/?query=3456610at4751	HAM1
+3456610at4751	Duplicated	tig00000044	1452	2126	+	220.8	143	https://v12-1.orthodb.org/?query=3456610at4751	HAM1
+3456658at4751	Complete	tig00000347	209700	215740	+	201.7	169	https://v12-1.orthodb.org/?query=3456658at4751	6, 7-dimethyl-8-ribityllumazine synthase
+3457927at4751	Duplicated	tig00000058	61833	61351	-	101.2	107	https://v12-1.orthodb.org/?query=3457927at4751	V-type ATPase, G subunit
+3457927at4751	Duplicated	tig00000348	49279	48797	-	101.2	107	https://v12-1.orthodb.org/?query=3457927at4751	V-type ATPase, G subunit
+3457927at4751	Duplicated	tig00000349	2806	2324	-	101.2	107	https://v12-1.orthodb.org/?query=3457927at4751	V-type ATPase, G subunit
+3458008at4751	Complete	tig00000472	54033	53280	-	352.1	236	https://v12-1.orthodb.org/?query=3458008at4751	ATPase
+3458075at4751	Duplicated	tig00000244	12829	13955	+	346.7	287	https://v12-1.orthodb.org/?query=3458075at4751	initiation factor
+3458075at4751	Duplicated	tig00000406	295385	294259	-	346.4	287	https://v12-1.orthodb.org/?query=3458075at4751	initiation factor
+3458254at4751	Missing
+3458275at4751	Missing
+3458354at4751	Complete	tig00000246	292851	284256	-	999.5	1341	https://v12-1.orthodb.org/?query=3458354at4751	UDP-glucose,glycoprotein glucosyltransferase
+3458406at4751	Duplicated	tig00000349	235948	236974	+	219.6	212	https://v12-1.orthodb.org/?query=3458406at4751	ribosomal protein
+3458406at4751	Duplicated	tig00000056	2892	259	-	217.8	212	https://v12-1.orthodb.org/?query=3458406at4751	ribosomal protein
+3458458at4751	Duplicated	tig00000052	32784	32095	-	172.8	145	https://v12-1.orthodb.org/?query=3458458at4751	kinase
+3458458at4751	Duplicated	tig00000346	459419	458730	-	169.4	145	https://v12-1.orthodb.org/?query=3458458at4751	kinase
+3458505at4751	Missing
+3458650at4751	Complete	tig00000410	26985	29170	+	347.8	439	https://v12-1.orthodb.org/?query=3458650at4751	Vacuolar protein
+3458829at4751	Duplicated	tig00000155	36578	35732	-	414.7	276	https://v12-1.orthodb.org/?query=3458829at4751	ATP phosphoribosyltransferase
+3458829at4751	Duplicated	tig00000410	176803	177648	+	403.9	276	https://v12-1.orthodb.org/?query=3458829at4751	ATP phosphoribosyltransferase
+3458896at4751	Duplicated	tig00000354	171963	170812	-	252.9	259	https://v12-1.orthodb.org/?query=3458896at4751	Beta subunit
+3458896at4751	Duplicated	tig00000184	397875	396624	-	227.6	259	https://v12-1.orthodb.org/?query=3458896at4751	Beta subunit
+3458954at4751	Duplicated	tig00000381	228138	232705	+	452.3	368	https://v12-1.orthodb.org/?query=3458954at4751	Anthranilate phosphoribosyltransferase
+3458954at4751	Duplicated	tig00000088	79044	75152	-	451.2	368	https://v12-1.orthodb.org/?query=3458954at4751	Anthranilate phosphoribosyltransferase
+3459418at4751	Missing
+3459525at4751	Missing
+3459546at4751	Missing
+3459611at4751	Duplicated	tig00000080	10642	16986	+	671.9	503	https://v12-1.orthodb.org/?query=3459611at4751	U3 small nucleolar RNA-associated protein
+3459611at4751	Duplicated	tig00000363	341679	335311	-	671.9	503	https://v12-1.orthodb.org/?query=3459611at4751	U3 small nucleolar RNA-associated protein
+3459668at4751	Complete	tig00000360	48297	49192	+	173.2	183	https://v12-1.orthodb.org/?query=3459668at4751	u3 small nucleolar RNA-associated protein
+3459818at4751	Duplicated	tig00000129	4530	3477	-	621.6	339	https://v12-1.orthodb.org/?query=3459818at4751	PYRUVATE DEHYDROGENASE E1 COMPONENT BETA SUBUNIT
+3459818at4751	Duplicated	tig00000411	37850	38903	+	620.6	339	https://v12-1.orthodb.org/?query=3459818at4751	PYRUVATE DEHYDROGENASE E1 COMPONENT BETA SUBUNIT
+3459831at4751	Duplicated	tig00000347	288766	291537	+	937.5	715	https://v12-1.orthodb.org/?query=3459831at4751	n-acetyl-gamma-glutamyl-phosphate reductase
+3459831at4751	Duplicated	tig00000168	14819	10125	-	930.4	712	https://v12-1.orthodb.org/?query=3459831at4751	n-acetyl-gamma-glutamyl-phosphate reductase
+3459834at4751	Missing
+3459837at4751	Complete	tig00000355	325601	322017	-	734.8	937	https://v12-1.orthodb.org/?query=3459837at4751	Structural maintenance of
+3460273at4751	Duplicated	tig00000465	278547	272854	-	474.3	278	https://v12-1.orthodb.org/?query=3460273at4751	Proteasome regulatory subunit
+3460273at4751	Duplicated	tig00000279	49064	47965	-	472.0	276	https://v12-1.orthodb.org/?query=3460273at4751	Proteasome regulatory subunit
+3460362at4751	Complete	tig00000454	118911	112274	-	769.5	1271	https://v12-1.orthodb.org/?query=3460362at4751	dopey
+3460547at4751	Fragmented	tig00000043	20194	16837	-	529.4	735	https://v12-1.orthodb.org/?query=3460547at4751	RIC1
+3460564at4751	Complete	tig00000411	398180	393804	-	178.1	110	https://v12-1.orthodb.org/?query=3460564at4751	60s ribosomal protein
+3460578at4751	Duplicated	tig00000217	24226	24880	+	237.9	196	https://v12-1.orthodb.org/?query=3460578at4751	Phosphoribosyltransferase
+3460578at4751	Duplicated	tig00000363	370722	370068	-	237.9	196	https://v12-1.orthodb.org/?query=3460578at4751	Phosphoribosyltransferase
+3460748at4751	Complete	tig00000360	112391	133074	+	162.4	146	https://v12-1.orthodb.org/?query=3460748at4751	rRNA processing protein
+3460852at4751	Missing
+3460874at4751	Duplicated	tig00000101	30109	30537	+	152.0	85	https://v12-1.orthodb.org/?query=3460874at4751	RNA polymerases I
+3460874at4751	Duplicated	tig00000419	130141	134382	+	151.6	85	https://v12-1.orthodb.org/?query=3460874at4751	RNA polymerases I
+3460986at4751	Duplicated	tig00000364	90869	91413	+	113.5	106	https://v12-1.orthodb.org/?query=3460986at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+3460986at4751	Duplicated	tig00000466	34975	32903	-	96.6	106	https://v12-1.orthodb.org/?query=3460986at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+3461242at4751	Complete	tig00000394	149618	146708	-	546.7	642	https://v12-1.orthodb.org/?query=3461242at4751	F-box
+3461567at4751	Duplicated	tig00000378	83759	89490	+	452.8	464	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461567at4751	Duplicated	tig00000380	4261	6888	+	467.5	451	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461567at4751	Duplicated	tig00000069	3036	4688	+	469.2	428	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461612at4751	Fragmented	tig00000431	65355	63771	-	374.7	587	https://v12-1.orthodb.org/?query=3461612at4751	ER membrane protein complex subunit 1
+3461633at4751	Duplicated	tig00000419	715832	714591	-	329.7	266	https://v12-1.orthodb.org/?query=3461633at4751	Methyltransferase
+3461633at4751	Duplicated	tig00000133	39044	40213	+	312.3	266	https://v12-1.orthodb.org/?query=3461633at4751	Methyltransferase
+3461750at4751	Missing
+3461916at4751	Complete	tig00000260	44275	40891	-	926.3	1123	https://v12-1.orthodb.org/?query=3461916at4751	ribosomal RNA-processing protein
+3462240at4751	Duplicated	tig00000378	9926	8481	-	205.1	209	https://v12-1.orthodb.org/?query=3462240at4751	Nuclease
+3462240at4751	Duplicated	tig00000066	47142	46299	-	199.6	197	https://v12-1.orthodb.org/?query=3462240at4751	Nuclease
+3462240at4751	Duplicated	tig00000377	182182	181361	-	198.7	196	https://v12-1.orthodb.org/?query=3462240at4751	Nuclease
+3462595at4751	Duplicated	tig00000111	18890	8986	-	510.4	561	https://v12-1.orthodb.org/?query=3462595at4751	spindle pole body component
+3462595at4751	Duplicated	tig00000439	168138	165823	-	510.9	559	https://v12-1.orthodb.org/?query=3462595at4751	spindle pole body component
+3462735at4751	Missing
+3462868at4751	Missing
+3463135at4751	Duplicated	tig00000439	209992	210625	+	140.2	100	https://v12-1.orthodb.org/?query=3463135at4751	translation initiation factor
+3463135at4751	Duplicated	tig00000441	56964	56331	-	140.2	100	https://v12-1.orthodb.org/?query=3463135at4751	translation initiation factor
+3463185at4751	Complete	tig00000428	544414	535713	-	226.0	175	https://v12-1.orthodb.org/?query=3463185at4751	transporter
+3463964at4751	Duplicated	tig00000137	2535	3110	+	202.9	155	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3463964at4751	Duplicated	tig00000099	22712	23465	+	197.9	155	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3463964at4751	Duplicated	tig00000420	28218	28971	+	197.9	155	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3464052at4751	Fragmented	tig00000366	97366	100446	+	429.7	629	https://v12-1.orthodb.org/?query=3464052at4751	Trafficking protein particle complex subunit
+3464484at4751	Complete	tig00000411	430452	444607	+	636.5	519	https://v12-1.orthodb.org/?query=3464484at4751	exonuclease
+3464756at4751	Duplicated	tig00000079	40194	44828	+	238.3	269	https://v12-1.orthodb.org/?query=3464756at4751	TPR domain-containing protein
+3464756at4751	Duplicated	tig00000344	62404	57813	-	236.4	268	https://v12-1.orthodb.org/?query=3464756at4751	TPR domain-containing protein
+3464805at4751	Duplicated	tig00000234	54978	49802	-	705.5	497	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464805at4751	Duplicated	tig00000354	255834	253955	-	702.2	497	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464805at4751	Duplicated	tig00000026	29087	30980	+	638.5	485	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464805at4751	Duplicated	tig00000343	504277	506170	+	638.5	485	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464813at4751	Missing
+3465039at4751	Complete	tig00000466	188529	189650	+	186.1	181	https://v12-1.orthodb.org/?query=3465039at4751	Coiled-coil domain-containing protein
+3465065at4751	Fragmented	tig00000372	175564	180918	+	194.5	170	https://v12-1.orthodb.org/?query=3465065at4751	Pantetheine-phosphate adenylyltransferase
+3465142at4751	Duplicated	tig00000202	4757	6107	+	147.5	269	https://v12-1.orthodb.org/?query=3465142at4751	Ribosome biogenesis protein
+3465142at4751	Duplicated	tig00000370	121716	123077	+	135.8	269	https://v12-1.orthodb.org/?query=3465142at4751	Ribosome biogenesis protein
+3465147at4751	Duplicated	tig00000344	564314	550863	-	284.6	503	https://v12-1.orthodb.org/?query=3465147at4751	SART-1 protein
+3465147at4751	Duplicated	tig00000297	6946	1083	-	284.1	502	https://v12-1.orthodb.org/?query=3465147at4751	SART-1 protein
+3465326at4751	Complete	tig00000484	34220	35844	+	297.8	368	https://v12-1.orthodb.org/?query=3465326at4751	DNA polymerase
+3465794at4751	Complete	tig00000370	640540	642901	+	273.4	390	https://v12-1.orthodb.org/?query=3465794at4751	RNA-binding
+3466011at4751	Duplicated	tig00000201	11900	10300	-	454.2	443	https://v12-1.orthodb.org/?query=3466011at4751	u3 small nucleolar rna-associated protein
+3466011at4751	Duplicated	tig00000464	71311	69712	-	453.6	443	https://v12-1.orthodb.org/?query=3466011at4751	u3 small nucleolar rna-associated protein
+3466060at4751	Duplicated	tig00000015	12392	23835	+	579.9	623	https://v12-1.orthodb.org/?query=3466060at4751	MesA protein
+3466060at4751	Duplicated	tig00000360	166170	156156	-	590.3	617	https://v12-1.orthodb.org/?query=3466060at4751	MesA protein
+3466272at4751	Complete	tig00000354	448125	454536	+	718.8	652	https://v12-1.orthodb.org/?query=3466272at4751	Eukaryotic translation initiation factor
+3466280at4751	Duplicated	tig00000354	399115	390065	-	496.9	385	https://v12-1.orthodb.org/?query=3466280at4751	Signalosome subunit 2
+3466280at4751	Duplicated	tig00000234	179890	178203	-	497.6	383	https://v12-1.orthodb.org/?query=3466280at4751	Signalosome subunit 2
+3466340at4751	Complete	tig00000381	341888	341249	-	181.6	112	https://v12-1.orthodb.org/?query=3466340at4751	subunit F of V-type ATPase
+3466372at4751	Missing
+3466538at4751	Duplicated	tig00000322	27576	26378	-	444.4	263	https://v12-1.orthodb.org/?query=3466538at4751	GPI transamidase
+3466538at4751	Duplicated	tig00000398	62144	60946	-	444.4	263	https://v12-1.orthodb.org/?query=3466538at4751	GPI transamidase
+3466615at4751	Complete	tig00000338	37425	37154	-	111.0	58	https://v12-1.orthodb.org/?query=3466615at4751	diphthamide biosynthesis protein
+3466637at4751	Complete	tig00000347	131285	125200	-	159.2	113	https://v12-1.orthodb.org/?query=3466637at4751	DNA-directed RNA polymerase I
+3466765at4751	Duplicated	tig00000334	180725	185054	+	221.5	199	https://v12-1.orthodb.org/?query=3466765at4751	protein phosphatase methylesterase
+3466765at4751	Duplicated	tig00000063	4898	2112	-	220.5	198	https://v12-1.orthodb.org/?query=3466765at4751	protein phosphatase methylesterase
+3466794at4751	Missing
+3466916at4751	Missing
+3467000at4751	Complete	tig00000410	64939	71699	+	369.9	524	https://v12-1.orthodb.org/?query=3467000at4751	Armadillo
+3467231at4751	Duplicated	tig00000482	213687	210782	-	1492.5	904	https://v12-1.orthodb.org/?query=3467231at4751	tetrahydrofolate synthase
+3467231at4751	Duplicated	tig00000223	17021	19924	+	1471.9	904	https://v12-1.orthodb.org/?query=3467231at4751	tetrahydrofolate synthase
+3467243at4751	Complete	tig00000431	384240	381524	-	311.9	441	https://v12-1.orthodb.org/?query=3467243at4751	exocyst complex component
+3467445at4751	Missing
+3467459at4751	Missing
+3467514at4751	Missing
+3467582at4751	Duplicated	tig00000192	45942	44663	-	734.0	391	https://v12-1.orthodb.org/?query=3467582at4751	Elongation factor
+3467582at4751	Duplicated	tig00000474	45297	44026	-	734.0	391	https://v12-1.orthodb.org/?query=3467582at4751	Elongation factor
+3467587at4751	Missing
+3467626at4751	Complete	tig00000395	272351	280304	+	595.0	769	https://v12-1.orthodb.org/?query=3467626at4751	AP-3 complex subunit delta
+3467923at4751	Missing
+3468237at4751	Missing
+3468362at4751	Duplicated	tig00000246	367238	368481	+	208.9	258	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468362at4751	Duplicated	tig00000247	114	1280	+	216.5	256	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468362at4751	Duplicated	tig00000328	9135	7979	-	208.7	256	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468493at4751	Duplicated	tig00000346	572152	574638	+	250.7	507	https://v12-1.orthodb.org/?query=3468493at4751	Exocyst complex EXO70
+3468493at4751	Duplicated	tig00000050	9364	11842	+	235.7	484	https://v12-1.orthodb.org/?query=3468493at4751	Exocyst complex EXO70
+3468662at4751	Complete	tig00000373	71600	73287	+	571.5	437	https://v12-1.orthodb.org/?query=3468662at4751	U4/U6.U5 tri-snRNP-associated protein
+3468692at4751	Duplicated	tig00000359	28970	27033	-	276.9	230	https://v12-1.orthodb.org/?query=3468692at4751	GDT1
+3468692at4751	Duplicated	tig00000011	30929	43856	+	267.6	230	https://v12-1.orthodb.org/?query=3468692at4751	GDT1
+3468770at4751	Complete	tig00000438	212661	214039	+	203.3	247	https://v12-1.orthodb.org/?query=3468770at4751	WD repeat-containing protein
+3468795at4751	Duplicated	tig00000359	229090	220117	-	578.8	706	https://v12-1.orthodb.org/?query=3468795at4751	vacuolar protein sorting-associated protein
+3468795at4751	Duplicated	tig00000018	18504	10050	-	560.2	701	https://v12-1.orthodb.org/?query=3468795at4751	vacuolar protein sorting-associated protein
+3468841at4751	Duplicated	tig00000370	638965	639960	+	263.1	196	https://v12-1.orthodb.org/?query=3468841at4751	atp synthase
+3468841at4751	Duplicated	tig00000285	4803	5796	+	263.0	196	https://v12-1.orthodb.org/?query=3468841at4751	atp synthase
+3468918at4751	Complete	tig00000366	472853	461964	-	391.3	336	https://v12-1.orthodb.org/?query=3468918at4751	Mitochondrial processing peptidase alpha subunit
+3469091at4751	Duplicated	tig00000234	29657	28561	-	232.3	214	https://v12-1.orthodb.org/?query=3469091at4751	membrane protein
+3469091at4751	Duplicated	tig00000354	236193	235097	-	232.3	214	https://v12-1.orthodb.org/?query=3469091at4751	membrane protein
+3469538at4751	Duplicated	tig00000051	8846	17066	+	592.3	432	https://v12-1.orthodb.org/?query=3469538at4751	wd repeat protein
+3469538at4751	Duplicated	tig00000346	599793	601266	+	590.1	432	https://v12-1.orthodb.org/?query=3469538at4751	wd repeat protein
+3469547at4751	Complete	tig00000347	133986	132612	-	327.0	245	https://v12-1.orthodb.org/?query=3469547at4751	3-methyl-2-oxobutanoate hydroxymethyltransferase
+3469778at4751	Missing
+3470025at4751	Duplicated	tig00000363	52397	45556	-	584.3	551	https://v12-1.orthodb.org/?query=3470025at4751	ribosome biogenesis protein
+3470025at4751	Duplicated	tig00000082	35124	43082	+	582.9	551	https://v12-1.orthodb.org/?query=3470025at4751	ribosome biogenesis protein
+3470094at4751	Complete	tig00000359	123820	122238	-	438.0	391	https://v12-1.orthodb.org/?query=3470094at4751	Coatomer subunit delta
+3470174at4751	Complete	tig00000389	61448	60312	-	585.7	311	https://v12-1.orthodb.org/?query=3470174at4751	ATPase
+3470295at4751	Complete	tig00000411	12285	12836	+	141.8	162	https://v12-1.orthodb.org/?query=3470295at4751	cut9 interacting protein
+3470397at4751	Missing
+3470444at4751	Duplicated	tig00000363	367013	378195	+	696.7	684	https://v12-1.orthodb.org/?query=3470444at4751	Vac14
+3470444at4751	Duplicated	tig00000217	27905	23983	-	713.7	682	https://v12-1.orthodb.org/?query=3470444at4751	Vac14
+3470484at4751	Duplicated	tig00000338	2514	3728	+	500.4	353	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470484at4751	Duplicated	tig00000035	10072	8879	-	500.3	352	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470484at4751	Duplicated	tig00000337	30020	31211	+	490.7	352	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470561at4751	Complete	tig00000483	85644	87072	+	770.2	411	https://v12-1.orthodb.org/?query=3470561at4751	Eukaryotic release factor 1
+3470904at4751	Complete	tig00000354	533513	532374	-	142.5	192	https://v12-1.orthodb.org/?query=3470904at4751	ubiquitin-protein ligase E3
+3471217at4751	Complete	tig00000355	74430	72812	-	510.9	464	https://v12-1.orthodb.org/?query=3471217at4751	u3 small nucleolar rna-associated protein
+3471362at4751	Complete	tig00000482	241552	240428	-	198.6	219	https://v12-1.orthodb.org/?query=3471362at4751	RNA polymerase II transcription factor B subunit
+3471485at4751	Duplicated	tig00000474	42031	43649	+	519.6	447	https://v12-1.orthodb.org/?query=3471485at4751	ubiquitin
+3471485at4751	Duplicated	tig00000192	42645	44266	+	496.2	447	https://v12-1.orthodb.org/?query=3471485at4751	ubiquitin
+3471660at4751	Duplicated	tig00000346	226776	224385	-	539.9	559	https://v12-1.orthodb.org/?query=3471660at4751	Ubiquitin carboxyl-terminal hydrolase
+3471660at4751	Duplicated	tig00000006	13535	15921	+	537.6	559	https://v12-1.orthodb.org/?query=3471660at4751	Ubiquitin carboxyl-terminal hydrolase
+3471771at4751	Fragmented	tig00000403	39521	32466	-	435.2	500	https://v12-1.orthodb.org/?query=3471771at4751	Guanine nucleotide exchange factor
+3471806at4751	Complete	tig00000362	275083	274666	-	200.3	131	https://v12-1.orthodb.org/?query=3471806at4751	Ubiquitin fusion degradation protein
+3471928at4751	Duplicated	tig00000484	429686	431143	+	288.0	254	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3471928at4751	Duplicated	tig00000474	260484	261940	+	266.0	254	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3472063at4751	Complete	tig00000438	29788	23235	-	216.7	273	https://v12-1.orthodb.org/?query=3472063at4751	RSM22
+3472301at4751	Missing
+3472378at4751	Complete	tig00000419	823417	823819	+	142.3	100	https://v12-1.orthodb.org/?query=3472378at4751	Mitochondrial intermembrane space import and assembly protein
+3472390at4751	Missing
+3472520at4751	Duplicated	tig00000316	17008	21335	+	617.6	470	https://v12-1.orthodb.org/?query=3472520at4751	Prp4
+3472520at4751	Duplicated	tig00000419	75611	81290	+	613.4	467	https://v12-1.orthodb.org/?query=3472520at4751	Prp4
+3472789at4751	Complete	tig00000419	337519	337114	-	133.2	83	https://v12-1.orthodb.org/?query=3472789at4751	ribosomal protein
+3472827at4751	Complete	tig00000362	171442	169226	-	342.3	621	https://v12-1.orthodb.org/?query=3472827at4751	G-patch domain-containing protein
+3472861at4751	Missing
+3472996at4751	Complete	tig00000078	38330	34386	-	340.3	310	https://v12-1.orthodb.org/?query=3472996at4751	transcription factor
+3473148at4751	Duplicated	tig00000315	11753	10040	-	171.5	294	https://v12-1.orthodb.org/?query=3473148at4751	AP-3 complex subunit mu
+3473148at4751	Duplicated	tig00000404	37964	36254	-	171.5	294	https://v12-1.orthodb.org/?query=3473148at4751	AP-3 complex subunit mu
+3473290at4751	Complete	tig00000366	400232	397692	-	404.7	274	https://v12-1.orthodb.org/?query=3473290at4751	Methylthioadenosine phosphorylase
+3473385at4751	Complete	tig00000484	117217	120618	+	1430.2	1014	https://v12-1.orthodb.org/?query=3473385at4751	Ribosome biogenesis protein
+3473690at4751	Duplicated	tig00000144	50554	51180	+	106.2	80	https://v12-1.orthodb.org/?query=3473690at4751	iron-sulfur cluster assembly protein
+3473690at4751	Duplicated	tig00000404	81060	81681	+	105.6	80	https://v12-1.orthodb.org/?query=3473690at4751	iron-sulfur cluster assembly protein
+3473728at4751	Duplicated	tig00000209	340001	350200	+	500.5	360	https://v12-1.orthodb.org/?query=3473728at4751	nuclear elongation and deformation 1 protein
+3473728at4751	Duplicated	tig00000253	104421	95070	-	500.7	358	https://v12-1.orthodb.org/?query=3473728at4751	nuclear elongation and deformation 1 protein
+3473837at4751	Duplicated	tig00000378	67337	68302	+	256.4	258	https://v12-1.orthodb.org/?query=3473837at4751	splicing factor U2AF
+3473837at4751	Duplicated	tig00000385	24388	23423	-	256.4	258	https://v12-1.orthodb.org/?query=3473837at4751	splicing factor U2AF
+3473875at4751	Duplicated	tig00000076	3790	5287	+	274.1	272	https://v12-1.orthodb.org/?query=3473875at4751	UBX domain-containing protein
+3473875at4751	Duplicated	tig00000380	190146	191647	+	273.7	272	https://v12-1.orthodb.org/?query=3473875at4751	UBX domain-containing protein
+3473906at4751	Complete	tig00000231	131628	138737	+	1032.8	520	https://v12-1.orthodb.org/?query=3473906at4751	elongator complex
+3474018at4751	Fragmented	tig00000380	298465	296795	-	330.7	361	https://v12-1.orthodb.org/?query=3474018at4751	histone transcription regulator
+3474276at4751	Missing
+3474378at4751	Duplicated	tig00000380	198880	199378	+	81.9	92	https://v12-1.orthodb.org/?query=3474378at4751	tubulin-specific chaperone a
+3474378at4751	Duplicated	tig00000076	22041	22553	+	76.5	92	https://v12-1.orthodb.org/?query=3474378at4751	tubulin-specific chaperone a
+3474582at4751	Duplicated	tig00000256	6368	8314	+	606.3	536	https://v12-1.orthodb.org/?query=3474582at4751	WD repeat-containing protein
+3474582at4751	Duplicated	tig00000406	55242	53297	-	600.0	536	https://v12-1.orthodb.org/?query=3474582at4751	WD repeat-containing protein
+3474703at4751	Missing
+3474790at4751	Duplicated	tig00000328	36839	44133	+	341.8	326	https://v12-1.orthodb.org/?query=3474790at4751	protein
+3474790at4751	Duplicated	tig00000246	336171	325645	-	336.6	322	https://v12-1.orthodb.org/?query=3474790at4751	protein
+3474889at4751	Duplicated	tig00000194	3934	4381	+	137.6	93	https://v12-1.orthodb.org/?query=3474889at4751	iron sulfur assembly protein
+3474889at4751	Duplicated	tig00000370	171038	171485	+	137.6	93	https://v12-1.orthodb.org/?query=3474889at4751	iron sulfur assembly protein
+3475024at4751	Complete	tig00000386	258523	265983	+	382.7	227	https://v12-1.orthodb.org/?query=3475024at4751	ribosomal protein
+3475190at4751	Missing
+3475246at4751	Duplicated	tig00000129	19538	17171	-	602.8	555	https://v12-1.orthodb.org/?query=3475246at4751	transporter
+3475246at4751	Duplicated	tig00000411	10897	8531	-	602.8	555	https://v12-1.orthodb.org/?query=3475246at4751	transporter
+3475246at4751	Duplicated	tig00000410	359205	356771	-	565.1	555	https://v12-1.orthodb.org/?query=3475246at4751	transporter
+3475403at4751	Duplicated	tig00000430	17588	20621	+	601.1	735	https://v12-1.orthodb.org/?query=3475403at4751	BRO1
+3475403at4751	Duplicated	tig00000454	16968	22830	+	599.7	735	https://v12-1.orthodb.org/?query=3475403at4751	BRO1
+3475447at4751	Missing
+3475694at4751	Duplicated	tig00000058	11197	11584	+	93.9	67	https://v12-1.orthodb.org/?query=3475694at4751	programmed cell death protein
+3475694at4751	Duplicated	tig00000348	11432	11819	+	93.9	67	https://v12-1.orthodb.org/?query=3475694at4751	programmed cell death protein
+3475862at4751	Complete	tig00000389	289965	288612	-	286.6	293	https://v12-1.orthodb.org/?query=3475862at4751	protein MEMO1
+3476081at4751	Complete	tig00000420	178096	177406	-	201.2	180	https://v12-1.orthodb.org/?query=3476081at4751	tryptophanyl-trna synthetase
+3476115at4751	Complete	tig00000406	324272	322963	-	339.3	358	https://v12-1.orthodb.org/?query=3476115at4751	Pig-U
+3476271at4751	Missing
+3476375at4751	Duplicated	tig00000081	20412	23847	+	516.4	700	https://v12-1.orthodb.org/?query=3476375at4751	exportin
+3476375at4751	Duplicated	tig00000344	438782	435349	-	481.9	700	https://v12-1.orthodb.org/?query=3476375at4751	exportin
+3476380at4751	Complete	tig00000373	121655	125058	+	144.8	148	https://v12-1.orthodb.org/?query=3476380at4751	Nucleolar protein
+3476409at4751	Duplicated	tig00000343	287905	297599	+	566.9	448	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476409at4751	Duplicated	tig00000269	54095	46078	-	564.3	448	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476409at4751	Duplicated	tig00000269	11178	13356	+	551.7	436	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476442at4751	Missing
+3476456at4751	Missing
+3476513at4751	Fragmented	tig00000386	183933	186219	+	190.6	455	https://v12-1.orthodb.org/?query=3476513at4751	dna polymerase
+3476525at4751	Complete	tig00000365	33565	35237	+	607.2	492	https://v12-1.orthodb.org/?query=3476525at4751	Protein arginine n-methyltransferase
+3476863at4751	Duplicated	tig00000178	64177	64951	+	285.7	198	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3476863at4751	Duplicated	tig00000366	241865	240933	-	281.1	198	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3476863at4751	Duplicated	tig00000366	194893	195855	+	277.1	196	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3477111at4751	Missing
+3477244at4751	Duplicated	tig00000157	21157	18042	-	242.4	180	https://v12-1.orthodb.org/?query=3477244at4751	Yju2
+3477244at4751	Duplicated	tig00000428	567594	566988	-	246.0	177	https://v12-1.orthodb.org/?query=3477244at4751	Yju2
+3477299at4751	Duplicated	tig00000156	32063	31022	-	119.2	160	https://v12-1.orthodb.org/?query=3477299at4751	Histone acetyltransferase
+3477299at4751	Duplicated	tig00000410	303991	305458	+	117.2	159	https://v12-1.orthodb.org/?query=3477299at4751	Histone acetyltransferase
+3477334at4751	Complete	tig00000411	330842	331998	+	397.9	280	https://v12-1.orthodb.org/?query=3477334at4751	protein kinase
+3477501at4751	Complete	tig00000347	146845	147758	+	222.5	132	https://v12-1.orthodb.org/?query=3477501at4751	60S ribosomal protein
+3477552at4751	Duplicated	tig00000354	776333	777389	+	147.1	164	https://v12-1.orthodb.org/?query=3477552at4751	transporter
+3477552at4751	Duplicated	tig00000146	13799	14855	+	146.3	164	https://v12-1.orthodb.org/?query=3477552at4751	transporter
+3477629at4751	Duplicated	tig00000002	42143	29821	-	520.7	487	https://v12-1.orthodb.org/?query=3477629at4751	spindle pole body
+3477629at4751	Duplicated	tig00000332	59690	73074	+	503.1	487	https://v12-1.orthodb.org/?query=3477629at4751	spindle pole body
+3477896at4751	Missing
+3478401at4751	Missing
+3478684at4751	Complete	tig00000468	130689	129488	-	370.6	328	https://v12-1.orthodb.org/?query=3478684at4751	GTPase activating protein
+3478817at4751	Duplicated	tig00000155	13662	20069	+	313.7	301	https://v12-1.orthodb.org/?query=3478817at4751	transferase
+3478817at4751	Duplicated	tig00000410	196499	195424	-	306.6	292	https://v12-1.orthodb.org/?query=3478817at4751	transferase
+3478826at4751	Duplicated	tig00000431	209637	216344	+	261.9	149	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478826at4751	Duplicated	tig00000240	109491	106788	-	260.5	147	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478826at4751	Duplicated	tig00000449	218750	214058	-	258.1	145	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478836at4751	Complete	tig00000363	523449	522892	-	222.3	161	https://v12-1.orthodb.org/?query=3478836at4751	Charged multivesicular body protein
+3478881at4751	Duplicated	tig00000102	31387	32704	+	366.6	364	https://v12-1.orthodb.org/?query=3478881at4751	tRNA (adenine-n -)-methyltransferase non-catalytic subunit
+3478881at4751	Duplicated	tig00000419	233513	234905	+	335.4	348	https://v12-1.orthodb.org/?query=3478881at4751	tRNA (adenine-n -)-methyltransferase non-catalytic subunit
+3478907at4751	Missing
+3479070at4751	Duplicated	tig00000036	7953	6879	-	290.1	164	https://v12-1.orthodb.org/?query=3479070at4751	60S ribosomal protein
+3479070at4751	Duplicated	tig00000373	298416	297346	-	290.1	164	https://v12-1.orthodb.org/?query=3479070at4751	60S ribosomal protein
+3479086at4751	Missing
+3479150at4751	Duplicated	tig00000262	3168	12494	+	137.4	109	https://v12-1.orthodb.org/?query=3479150at4751	acyl carrier protein
+3479150at4751	Duplicated	tig00000246	44600	38748	-	137.4	104	https://v12-1.orthodb.org/?query=3479150at4751	acyl carrier protein
+3479210at4751	Fragmented	tig00000346	813943	815932	+	457.2	500	https://v12-1.orthodb.org/?query=3479210at4751	Actin-related protein
+3479320at4751	Complete	tig00000438	130718	132866	+	724.5	496	https://v12-1.orthodb.org/?query=3479320at4751	Glutaminyl-tRNA synthetase
+3479467at4751	Duplicated	tig00000088	2744	3249	+	133.1	97	https://v12-1.orthodb.org/?query=3479467at4751	Prefoldin
+3479467at4751	Duplicated	tig00000381	163685	164189	+	133.1	97	https://v12-1.orthodb.org/?query=3479467at4751	Prefoldin
+3479511at4751	Complete	tig00000334	48927	47410	-	792.8	447	https://v12-1.orthodb.org/?query=3479511at4751	Adenylosuccinate lyase
+3479683at4751	Complete	tig00000364	193956	197025	+	413.1	499	https://v12-1.orthodb.org/?query=3479683at4751	DNA repair protein
+3479709at4751	Missing
+3479765at4751	Complete	tig00000465	11584	9159	-	520.7	712	https://v12-1.orthodb.org/?query=3479765at4751	minichromosome loss protein
+3479777at4751	Missing
+3479875at4751	Duplicated	tig00000481	28806	29404	+	134.3	144	https://v12-1.orthodb.org/?query=3479875at4751	Vid24
+3479875at4751	Duplicated	tig00000395	218833	215941	-	121.2	130	https://v12-1.orthodb.org/?query=3479875at4751	Vid24
+3479918at4751	Missing
+3480167at4751	Duplicated	tig00000184	378569	375292	-	1075.7	604	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480167at4751	Duplicated	tig00000354	157225	154301	-	1063.6	603	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480167at4751	Duplicated	tig00000428	616892	626960	+	1039.5	603	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480167at4751	Duplicated	tig00000160	69010	58832	-	985.5	602	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480167at4751	Duplicated	tig00000429	1	14518	+	1038.0	598	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480195at4751	Duplicated	tig00000397	19557	18811	-	240.5	200	https://v12-1.orthodb.org/?query=3480195at4751	nifU-like protein
+3480195at4751	Duplicated	tig00000396	153704	152895	-	240.1	200	https://v12-1.orthodb.org/?query=3480195at4751	nifU-like protein
+3480195at4751	Duplicated	tig00000153	4641	5388	+	239.9	200	https://v12-1.orthodb.org/?query=3480195at4751	nifU-like protein
+3480240at4751	Missing
+3480381at4751	Duplicated	tig00000016	6125	7073	+	245.3	201	https://v12-1.orthodb.org/?query=3480381at4751	RNA polymerase
+3480381at4751	Duplicated	tig00000358	196325	197273	+	245.3	201	https://v12-1.orthodb.org/?query=3480381at4751	RNA polymerase
+3480392at4751	Missing
+3480423at4751	Complete	tig00000366	416208	415018	-	342.5	325	https://v12-1.orthodb.org/?query=3480423at4751	RNA 3'-terminal phosphate cyclase
+3480460at4751	Complete	tig00000381	129433	128345	-	421.4	320	https://v12-1.orthodb.org/?query=3480460at4751	dihydroorotase
+3480490at4751	Duplicated	tig00000378	13201	14977	+	342.4	425	https://v12-1.orthodb.org/?query=3480490at4751	kinase
+3480490at4751	Duplicated	tig00000066	50850	52569	+	342.6	424	https://v12-1.orthodb.org/?query=3480490at4751	kinase
+3480490at4751	Duplicated	tig00000377	185166	187588	+	352.3	385	https://v12-1.orthodb.org/?query=3480490at4751	kinase
+3480586at4751	Complete	tig00000438	200596	192644	-	90.0	81	https://v12-1.orthodb.org/?query=3480586at4751	Dre2
+3480636at4751	Duplicated	tig00000246	109476	106769	-	502.2	656	https://v12-1.orthodb.org/?query=3480636at4751	trna ligase
+3480636at4751	Duplicated	tig00000287	748	3466	+	513.8	589	https://v12-1.orthodb.org/?query=3480636at4751	trna ligase
+3480641at4751	Missing
+3480722at4751	Complete	tig00000346	27833	31292	+	1462.6	918	https://v12-1.orthodb.org/?query=3480722at4751	Glutamate dehydrogenase
+3480730at4751	Duplicated	tig00000083	3111	15137	+	1451.7	1051	https://v12-1.orthodb.org/?query=3480730at4751	Translation Initiation Factor
+3480730at4751	Duplicated	tig00000362	162487	159205	-	1452.9	1008	https://v12-1.orthodb.org/?query=3480730at4751	Translation Initiation Factor
+3480760at4751	Duplicated	tig00000026	125299	124415	-	383.9	209	https://v12-1.orthodb.org/?query=3480760at4751	ribosomal protein
+3480760at4751	Duplicated	tig00000343	583313	582432	-	383.9	209	https://v12-1.orthodb.org/?query=3480760at4751	ribosomal protein
+3480833at4751	Complete	tig00000461	14148	15663	+	209.6	289	https://v12-1.orthodb.org/?query=3480833at4751	Protein hgh1
+3480968at4751	Complete	tig00000373	52641	60878	+	452.0	441	https://v12-1.orthodb.org/?query=3480968at4751	nucleolar complex protein
+3481039at4751	Missing
+3481237at4751	Duplicated	tig00000017	19652	20575	+	86.5	101	https://v12-1.orthodb.org/?query=3481237at4751	clathrin light chain
+3481237at4751	Duplicated	tig00000357	22774	21619	-	87.2	98	https://v12-1.orthodb.org/?query=3481237at4751	clathrin light chain
+3481452at4751	Missing
+3481518at4751	Duplicated	tig00000370	186536	184605	-	456.1	508	https://v12-1.orthodb.org/?query=3481518at4751	Prp31
+3481518at4751	Duplicated	tig00000194	18309	16367	-	452.0	508	https://v12-1.orthodb.org/?query=3481518at4751	Prp31
+3481556at4751	Missing
+3481680at4751	Duplicated	tig00000383	27758	26715	-	206.4	235	https://v12-1.orthodb.org/?query=3481680at4751	DnaJ
+3481680at4751	Duplicated	tig00000363	489112	482705	-	206.0	235	https://v12-1.orthodb.org/?query=3481680at4751	DnaJ
+3481859at4751	Complete	tig00000428	306473	304924	-	380.5	271	https://v12-1.orthodb.org/?query=3481859at4751	kinase
+3481928at4751	Complete	tig00000354	33930	34453	+	109.1	125	https://v12-1.orthodb.org/?query=3481928at4751	SWIB/MDM2 domain protein
+3482040at4751	Fragmented	tig00000252	14974	12811	-	226.3	253	https://v12-1.orthodb.org/?query=3482040at4751	G patch domain-containing protein
+3482177at4751	Duplicated	tig00000279	632	33	-	218.1	178	https://v12-1.orthodb.org/?query=3482177at4751	phosphoribosylglycinamide formyltransferase
+3482177at4751	Duplicated	tig00000465	301932	302532	+	214.4	178	https://v12-1.orthodb.org/?query=3482177at4751	phosphoribosylglycinamide formyltransferase
+3482369at4751	Complete	tig00000347	189437	193361	+	357.4	471	https://v12-1.orthodb.org/?query=3482369at4751	Trs85
+3482403at4751	Duplicated	tig00000346	455540	454181	-	267.4	346	https://v12-1.orthodb.org/?query=3482403at4751	origin recognition complex subunit
+3482403at4751	Duplicated	tig00000052	28881	27522	-	267.0	346	https://v12-1.orthodb.org/?query=3482403at4751	origin recognition complex subunit
+3482729at4751	Complete	tig00000370	31590	23813	-	1486.0	2183	https://v12-1.orthodb.org/?query=3482729at4751	U3 small nucleolar RNA-associated protein
+3482757at4751	Complete	tig00000430	194181	193718	-	163.9	106	https://v12-1.orthodb.org/?query=3482757at4751	RNA-binding protein s
+3483030at4751	Missing
+3483123at4751	Missing
+3483269at4751	Complete	tig00000372	152120	152486	+	136.2	114	https://v12-1.orthodb.org/?query=3483269at4751	ribosomal protein
+3483326at4751	Duplicated	tig00000389	272954	271795	-	438.7	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483326at4751	Duplicated	tig00000142	59059	60950	+	437.0	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483326at4751	Duplicated	tig00000410	110145	108308	-	432.3	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483326at4751	Duplicated	tig00000355	50079	48918	-	418.9	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483333at4751	Missing
+3483416at4751	Duplicated	tig00000027	49705	52425	+	1171.6	754	https://v12-1.orthodb.org/?query=3483416at4751	regulatory subunit of 26S proteasome
+3483416at4751	Duplicated	tig00000346	38818	36099	-	1162.4	754	https://v12-1.orthodb.org/?query=3483416at4751	regulatory subunit of 26S proteasome
+3483628at4751	Complete	tig00000483	158226	159177	+	260.3	273	https://v12-1.orthodb.org/?query=3483628at4751	Replication termination factor
+3483742at4751	Duplicated	tig00000449	20888	25559	+	372.2	434	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483742at4751	Duplicated	tig00000398	423899	434573	+	364.4	383	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483811at4751	Duplicated	tig00000102	59119	52132	-	562.9	422	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000098	59450	61227	+	561.3	422	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000404	160893	148948	-	517.5	421	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000144	114293	112741	-	517.0	421	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000419	272361	257276	-	555.9	420	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000141	182710	181274	-	512.4	420	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	tig00000404	209108	210799	+	492.2	420	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483942at4751	Complete	tig00000389	330145	330659	+	191.0	134	https://v12-1.orthodb.org/?query=3483942at4751	Peptidyl-prolyl cis-trans isomerase
+3484061at4751	Missing
+3484075at4751	Missing
+3484124at4751	Duplicated	tig00000383	33824	34987	+	134.6	218	https://v12-1.orthodb.org/?query=3484124at4751	GPALPP motifs-containing protein
+3484124at4751	Duplicated	tig00000363	494884	496042	+	133.8	218	https://v12-1.orthodb.org/?query=3484124at4751	GPALPP motifs-containing protein
+3484127at4751	Duplicated	tig00000197	10094	6898	-	511.4	620	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484127at4751	Duplicated	tig00000370	696843	700595	+	510.8	620	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484127at4751	Duplicated	tig00000193	33548	26744	-	537.0	613	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484129at4751	Complete	tig00000052	25809	35159	+	388.3	388	https://v12-1.orthodb.org/?query=3484129at4751	GTP-binding protein
+3484401at4751	Complete	tig00000355	473629	475357	+	666.0	486	https://v12-1.orthodb.org/?query=3484401at4751	Coronin
+3484492at4751	Complete	tig00000370	240487	239476	-	325.3	257	https://v12-1.orthodb.org/?query=3484492at4751	ubiquitin carboxyl-terminal hydrolase
+3484501at4751	Missing
+3484576at4751	Missing
+3484897at4751	Missing
+3485422at4751	Complete	tig00000397	27470	27914	+	142.1	104	https://v12-1.orthodb.org/?query=3485422at4751	ribosomal protein
+3485658at4751	Complete	tig00000438	155038	157758	+	268.3	189	https://v12-1.orthodb.org/?query=3485658at4751	cleavage and polyadenylation specificity factor
+3485782at4751	Duplicated	tig00000006	78249	79260	+	262.7	193	https://v12-1.orthodb.org/?query=3485782at4751	synthase
+3485782at4751	Duplicated	tig00000346	169840	168819	-	262.7	193	https://v12-1.orthodb.org/?query=3485782at4751	synthase
+3485823at4751	Duplicated	tig00000371	46314	42714	-	498.9	626	https://v12-1.orthodb.org/?query=3485823at4751	rna polymerase ii elongator
+3485823at4751	Duplicated	tig00000329	14099	11519	-	490.4	626	https://v12-1.orthodb.org/?query=3485823at4751	rna polymerase ii elongator
+3486446at4751	Duplicated	tig00000112	25261	26921	+	494.4	344	https://v12-1.orthodb.org/?query=3486446at4751	bystin
+3486446at4751	Duplicated	tig00000334	261300	262959	+	493.5	344	https://v12-1.orthodb.org/?query=3486446at4751	bystin
+3486526at4751	Duplicated	tig00000370	599663	592443	-	947.5	779	https://v12-1.orthodb.org/?query=3486526at4751	pre-mRNA-splicing factor
+3486526at4751	Duplicated	tig00000189	28219	11795	-	948.1	774	https://v12-1.orthodb.org/?query=3486526at4751	pre-mRNA-splicing factor
+3486676at4751	Duplicated	tig00000380	359141	367565	+	249.2	232	https://v12-1.orthodb.org/?query=3486676at4751	kinase
+3486676at4751	Duplicated	tig00000068	37006	45369	+	249.0	232	https://v12-1.orthodb.org/?query=3486676at4751	kinase
+3486889at4751	Complete	tig00000404	442631	445169	+	422.3	528	https://v12-1.orthodb.org/?query=3486889at4751	heat shock protein
+3486891at4751	Missing
+3486904at4751	Missing
+3487068at4751	Duplicated	tig00000252	36390	37462	+	245.5	247	https://v12-1.orthodb.org/?query=3487068at4751	Delta
+3487068at4751	Duplicated	tig00000408	32618	33668	+	241.0	242	https://v12-1.orthodb.org/?query=3487068at4751	Delta
+3487130at4751	Complete	tig00000373	83933	93716	+	604.5	504	https://v12-1.orthodb.org/?query=3487130at4751	Threonine synthase
+3487241at4751	Duplicated	tig00000231	214447	213558	-	288.6	253	https://v12-1.orthodb.org/?query=3487241at4751	RRP45
+3487241at4751	Duplicated	tig00000236	59823	60717	+	287.5	253	https://v12-1.orthodb.org/?query=3487241at4751	RRP45
+3487433at4751	Missing
+3487559at4751	Duplicated	tig00000220	21604	23736	+	496.4	365	https://v12-1.orthodb.org/?query=3487559at4751	Diphosphomevalonate decarboxylase
+3487559at4751	Duplicated	tig00000482	27923	25767	-	485.7	365	https://v12-1.orthodb.org/?query=3487559at4751	Diphosphomevalonate decarboxylase
+3487715at4751	Duplicated	tig00000277	92530	93189	+	198.9	134	https://v12-1.orthodb.org/?query=3487715at4751	RNA-binding protein
+3487715at4751	Duplicated	tig00000484	227412	228069	+	198.9	134	https://v12-1.orthodb.org/?query=3487715at4751	RNA-binding protein
+3487743at4751	Duplicated	tig00000207	13196	13730	+	150.5	120	https://v12-1.orthodb.org/?query=3487743at4751	phosphatase
+3487743at4751	Duplicated	tig00000468	45367	45900	+	149.5	120	https://v12-1.orthodb.org/?query=3487743at4751	phosphatase
+3487796at4751	Duplicated	tig00000399	180124	176921	-	365.2	323	https://v12-1.orthodb.org/?query=3487796at4751	ceramide glucosyltransferase
+3487796at4751	Duplicated	tig00000291	2425	1253	-	317.7	323	https://v12-1.orthodb.org/?query=3487796at4751	ceramide glucosyltransferase
+3487821at4751	Duplicated	tig00000055	26899	27923	+	101.3	102	https://v12-1.orthodb.org/?query=3487821at4751	coiled-coil domain-containing protein
+3487821at4751	Duplicated	tig00000349	193193	194217	+	101.3	102	https://v12-1.orthodb.org/?query=3487821at4751	coiled-coil domain-containing protein
+3487871at4751	Complete	tig00000398	323763	322859	-	132.9	156	https://v12-1.orthodb.org/?query=3487871at4751	methyltransferase
+3488032at4751	Duplicated	tig00000124	42248	41602	-	223.5	131	https://v12-1.orthodb.org/?query=3488032at4751	NADH-ubiquinone oxidoreductase 23 kda subunit
+3488032at4751	Duplicated	tig00000411	272979	273627	+	213.8	131	https://v12-1.orthodb.org/?query=3488032at4751	NADH-ubiquinone oxidoreductase 23 kda subunit
+3488283at4751	Missing
+3488325at4751	Duplicated	tig00000026	147925	149780	+	277.9	350	https://v12-1.orthodb.org/?query=3488325at4751	ENTH domain-containing protein
+3488325at4751	Duplicated	tig00000343	604085	605941	+	277.0	350	https://v12-1.orthodb.org/?query=3488325at4751	ENTH domain-containing protein
+3488361at4751	Duplicated	tig00000352	110575	111423	+	119.2	173	https://v12-1.orthodb.org/?query=3488361at4751	endoplasmic reticulum
+3488361at4751	Duplicated	tig00000366	517519	518365	+	109.3	173	https://v12-1.orthodb.org/?query=3488361at4751	endoplasmic reticulum
+3488449at4751	Duplicated	tig00000484	269047	265840	-	1006.7	794	https://v12-1.orthodb.org/?query=3488449at4751	coatomer gamma subunit
+3488449at4751	Duplicated	tig00000277	81819	85025	+	985.1	794	https://v12-1.orthodb.org/?query=3488449at4751	coatomer gamma subunit
+3488874at4751	Complete	tig00000366	402018	403772	+	660.4	456	https://v12-1.orthodb.org/?query=3488874at4751	d-lactate dehydrogenase
+3488946at4751	Complete	tig00000394	132187	138650	+	703.2	390	https://v12-1.orthodb.org/?query=3488946at4751	Tryptophanyl-tRNA synthetase
+3489288at4751	Duplicated	tig00000380	416919	419847	+	817.9	873	https://v12-1.orthodb.org/?query=3489288at4751	nuclease
+3489288at4751	Duplicated	tig00000068	83016	85955	+	816.9	873	https://v12-1.orthodb.org/?query=3489288at4751	nuclease
+3489309at4751	Complete	tig00000395	270394	267412	-	548.6	821	https://v12-1.orthodb.org/?query=3489309at4751	Importin
+3489365at4751	Complete	tig00000411	415310	415115	-	78.7	55	https://v12-1.orthodb.org/?query=3489365at4751	mRNA stability protein
+3489407at4751	Missing
+3489410at4751	Duplicated	tig00000224	27880	26870	-	561.1	290	https://v12-1.orthodb.org/?query=3489410at4751	pyridoxal 5'-phosphate synthase
+3489410at4751	Duplicated	tig00000364	119817	120827	+	561.1	290	https://v12-1.orthodb.org/?query=3489410at4751	pyridoxal 5'-phosphate synthase
+3489538at4751	Duplicated	tig00000334	62800	81139	+	335.6	422	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489538at4751	Duplicated	tig00000458	16707	11596	-	299.5	418	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489538at4751	Duplicated	tig00000229	26296	27850	+	311.6	417	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489538at4751	Duplicated	tig00000459	28611	27057	-	311.6	417	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489554at4751	Complete	tig00000346	329931	327715	-	372.2	341	https://v12-1.orthodb.org/?query=3489554at4751	ccr4-Not transcription complex
+3489670at4751	Duplicated	tig00000370	124058	123165	-	250.7	232	https://v12-1.orthodb.org/?query=3489670at4751	pre-mRNA-splicing factor
+3489670at4751	Duplicated	tig00000202	7080	6187	-	250.0	232	https://v12-1.orthodb.org/?query=3489670at4751	pre-mRNA-splicing factor
+3489725at4751	Fragmented	tig00000088	175009	176345	+	231.3	346	https://v12-1.orthodb.org/?query=3489725at4751	Subunit of the origin recognition complex
+3489767at4751	Complete	tig00000370	327622	325966	-	775.9	514	https://v12-1.orthodb.org/?query=3489767at4751	Phosphoglucomutase
+3490018at4751	Missing
+3490082at4751	Missing
+3490480at4751	Missing
+3490578at4751	Complete	tig00000430	185514	187260	+	570.0	393	https://v12-1.orthodb.org/?query=3490578at4751	polymerase
+3490695at4751	Complete	tig00000389	132520	133466	+	440.0	243	https://v12-1.orthodb.org/?query=3490695at4751	proteasome
+3490807at4751	Duplicated	tig00000335	134991	134353	-	136.0	126	https://v12-1.orthodb.org/?query=3490807at4751	PRKR-interacting protein
+3490807at4751	Duplicated	tig00000038	8442	7863	-	118.5	126	https://v12-1.orthodb.org/?query=3490807at4751	PRKR-interacting protein
+3491142at4751	Duplicated	tig00000254	36278	32663	-	443.9	911	https://v12-1.orthodb.org/?query=3491142at4751	Damaged DNA binding protein
+3491142at4751	Duplicated	tig00000406	135960	132375	-	445.0	902	https://v12-1.orthodb.org/?query=3491142at4751	Damaged DNA binding protein
+3491618at4751	Fragmented	tig00000428	559726	560620	+	156.4	106	https://v12-1.orthodb.org/?query=3491618at4751	zinc finger protein
+3491623at4751	Complete	tig00000358	126242	127313	+	363.9	287	https://v12-1.orthodb.org/?query=3491623at4751	lectin
+3491700at4751	Missing
+3491756at4751	Missing
+3491918at4751	Duplicated	tig00000347	285534	286811	+	359.5	307	https://v12-1.orthodb.org/?query=3491918at4751	signal peptide peptidase
+3491918at4751	Duplicated	tig00000168	16132	14858	-	358.9	305	https://v12-1.orthodb.org/?query=3491918at4751	signal peptide peptidase
+3491922at4751	Complete	tig00000372	212020	210390	-	395.0	228	https://v12-1.orthodb.org/?query=3491922at4751	methyltransferase
+3491959at4751	Duplicated	tig00000362	314812	324463	+	319.1	282	https://v12-1.orthodb.org/?query=3491959at4751	Membrane protein
+3491959at4751	Duplicated	tig00000085	13863	22768	+	318.5	281	https://v12-1.orthodb.org/?query=3491959at4751	Membrane protein
+3492060at4751	Missing
+3492265at4751	Duplicated	tig00000049	24426	19019	-	142.1	88	https://v12-1.orthodb.org/?query=3492265at4751	Transcription factor
+3492265at4751	Duplicated	tig00000344	47349	46757	-	142.0	88	https://v12-1.orthodb.org/?query=3492265at4751	Transcription factor
+3492390at4751	Fragmented	tig00000254	94076	92875	-	176.2	314	https://v12-1.orthodb.org/?query=3492390at4751	cue domain-containing protein
+3492583at4751	Duplicated	tig00000380	1727	3317	+	399.5	427	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492583at4751	Duplicated	tig00000378	77298	85905	+	395.1	424	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492583at4751	Duplicated	tig00000385	4242	2692	-	394.1	423	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492583at4751	Duplicated	tig00000384	9362	7790	-	366.3	416	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492583at4751	Duplicated	tig00000379	2723	4277	+	388.9	397	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492698at4751	Complete	tig00000465	165639	169462	+	68.4	78	https://v12-1.orthodb.org/?query=3492698at4751	Histone acetyltransferase
+3492826at4751	Complete	tig00000085	56182	51610	-	126.2	176	https://v12-1.orthodb.org/?query=3492826at4751	zinc finger matrin-type protein 2-like protein
+3492936at4751	Complete	tig00000465	330452	332368	+	446.8	456	https://v12-1.orthodb.org/?query=3492936at4751	replication
+3493048at4751	Complete	tig00000411	310001	319696	+	343.1	322	https://v12-1.orthodb.org/?query=3493048at4751	cactin
+3493070at4751	Missing
+3493161at4751	Duplicated	tig00000338	319624	309891	-	336.9	266	https://v12-1.orthodb.org/?query=3493161at4751	3-oxo-5-alpha-steroid 4-dehydrogenase
+3493161at4751	Duplicated	tig00000045	95208	94187	-	359.8	260	https://v12-1.orthodb.org/?query=3493161at4751	3-oxo-5-alpha-steroid 4-dehydrogenase
+3493351at4751	Duplicated	tig00000280	32011	29751	-	623.3	569	https://v12-1.orthodb.org/?query=3493351at4751	tpr repeat-containing protein
+3493351at4751	Duplicated	tig00000446	101766	99498	-	595.1	568	https://v12-1.orthodb.org/?query=3493351at4751	tpr repeat-containing protein
+3493366at4751	Complete	tig00000360	41430	42276	+	90.3	100	https://v12-1.orthodb.org/?query=3493366at4751	Ribosomal protein
+3493367at4751	Duplicated	tig00000152	23574	27441	+	916.5	915	https://v12-1.orthodb.org/?query=3493367at4751	elongator complex protein
+3493367at4751	Duplicated	tig00000354	627758	631779	+	908.2	915	https://v12-1.orthodb.org/?query=3493367at4751	elongator complex protein
+3493420at4751	Complete	tig00000484	133328	133801	+	83.5	103	https://v12-1.orthodb.org/?query=3493420at4751	ribosomal RNA-processing protein
+3493480at4751	Duplicated	tig00000386	373225	374530	+	301.3	272	https://v12-1.orthodb.org/?query=3493480at4751	Splicing factor U2AF-associated protein 2
+3493480at4751	Duplicated	tig00000243	27205	33505	+	273.1	268	https://v12-1.orthodb.org/?query=3493480at4751	Splicing factor U2AF-associated protein 2
+3493583at4751	Duplicated	tig00000244	15499	14161	-	246.4	343	https://v12-1.orthodb.org/?query=3493583at4751	mitochondrial inner membrane protein
+3493583at4751	Duplicated	tig00000406	292177	294022	+	243.0	343	https://v12-1.orthodb.org/?query=3493583at4751	mitochondrial inner membrane protein
+3493623at4751	Missing
+3493659at4751	Duplicated	tig00000278	37098	35243	-	255.0	361	https://v12-1.orthodb.org/?query=3493659at4751	Transcription factor
+3493659at4751	Duplicated	tig00000446	34051	35549	+	235.3	356	https://v12-1.orthodb.org/?query=3493659at4751	Transcription factor
+3493789at4751	Duplicated	tig00000420	27858	26470	-	496.4	306	https://v12-1.orthodb.org/?query=3493789at4751	Cytoplasmic tRNA 2-thiolation protein
+3493789at4751	Duplicated	tig00000099	22310	20906	-	495.1	306	https://v12-1.orthodb.org/?query=3493789at4751	Cytoplasmic tRNA 2-thiolation protein
+3493789at4751	Duplicated	tig00000137	1978	968	-	508.1	304	https://v12-1.orthodb.org/?query=3493789at4751	Cytoplasmic tRNA 2-thiolation protein
+3493796at4751	Complete	tig00000389	102198	103319	+	67.8	70	https://v12-1.orthodb.org/?query=3493796at4751	syntaxin
+3494268at4751	Missing
+3494367at4751	Complete	tig00000346	575919	611181	+	114.2	196	https://v12-1.orthodb.org/?query=3494367at4751	SAC3
+3494389at4751	Complete	tig00000395	356671	363353	+	649.4	1460	https://v12-1.orthodb.org/?query=3494389at4751	Cell morphogenesis protein
+3494394at4751	Complete	tig00000346	374301	373035	-	327.7	309	https://v12-1.orthodb.org/?query=3494394at4751	Transcription factor
+3494718at4751	Duplicated	tig00000156	49149	50383	+	190.2	273	https://v12-1.orthodb.org/?query=3494718at4751	SHNi-TPR domain-containing protein
+3494718at4751	Duplicated	tig00000195	56073	54862	-	185.9	270	https://v12-1.orthodb.org/?query=3494718at4751	SHNi-TPR domain-containing protein
+3494745at4751	Complete	tig00000339	175750	174566	-	371.5	256	https://v12-1.orthodb.org/?query=3494745at4751	peptidyl-prolyl cis-trans isomerase
+3494913at4751	Duplicated	tig00000082	34657	31444	-	1222.7	840	https://v12-1.orthodb.org/?query=3494913at4751	26s proteasome regulatory subunit
+3494913at4751	Duplicated	tig00000363	52805	56019	+	1218.7	840	https://v12-1.orthodb.org/?query=3494913at4751	26s proteasome regulatory subunit
+3495122at4751	Missing
+3495123at4751	Complete	tig00000389	283248	284529	+	150.2	226	https://v12-1.orthodb.org/?query=3495123at4751	transcription initiation factor tfiid subunit
+3495142at4751	Complete	tig00000394	162125	164432	+	410.2	569	https://v12-1.orthodb.org/?query=3495142at4751	topoisomerase 1-associated factor 1
+3495263at4751	Complete	tig00000428	325069	321194	-	1103.6	922	https://v12-1.orthodb.org/?query=3495263at4751	WD repeat-containing protein
+3495298at4751	Duplicated	tig00000057	84601	85453	+	134.5	173	https://v12-1.orthodb.org/?query=3495298at4751	lipoate-protein ligase
+3495298at4751	Duplicated	tig00000346	908681	909533	+	134.4	173	https://v12-1.orthodb.org/?query=3495298at4751	lipoate-protein ligase
+3495337at4751	Duplicated	tig00000274	356	7849	+	1683.7	1203	https://v12-1.orthodb.org/?query=3495337at4751	RNA polymerase A
+3495337at4751	Duplicated	tig00000268	66558	59016	-	1683.4	1203	https://v12-1.orthodb.org/?query=3495337at4751	RNA polymerase A
+3495370at4751	Complete	tig00000410	241623	257170	+	269.1	309	https://v12-1.orthodb.org/?query=3495370at4751	RING finger protein
+3495462at4751	Complete	tig00000438	154084	152265	-	558.2	501	https://v12-1.orthodb.org/?query=3495462at4751	splicing factor
+3495530at4751	Complete	tig00000096	42087	41373	-	126.8	103	https://v12-1.orthodb.org/?query=3495530at4751	Prefoldin
+3495654at4751	Complete	tig00000131	258966	261027	+	546.4	638	https://v12-1.orthodb.org/?query=3495654at4751	Pre-rRNA-processing protein
+3495706at4751	Missing
+3495753at4751	Missing
+3495765at4751	Duplicated	tig00000474	210999	226045	+	1101.4	857	https://v12-1.orthodb.org/?query=3495765at4751	DNA polymerase
+3495765at4751	Duplicated	tig00000484	382200	391573	+	1101.3	857	https://v12-1.orthodb.org/?query=3495765at4751	DNA polymerase
+3495833at4751	Missing
+3495973at4751	Duplicated	tig00000338	104259	100675	-	866.5	894	https://v12-1.orthodb.org/?query=3495973at4751	Ubiquitin conjugation factor E4 A
+3495973at4751	Duplicated	tig00000304	22205	18615	-	866.1	894	https://v12-1.orthodb.org/?query=3495973at4751	Ubiquitin conjugation factor E4 A
+3495990at4751	Complete	tig00000386	455731	445414	-	1782.8	1466	https://v12-1.orthodb.org/?query=3495990at4751	glycogen debranching enzyme
+3496043at4751	Duplicated	tig00000386	16501	15600	-	165.8	210	https://v12-1.orthodb.org/?query=3496043at4751	Protein transport protein
+3496043at4751	Duplicated	tig00000227	92732	91832	-	144.3	187	https://v12-1.orthodb.org/?query=3496043at4751	Protein transport protein
+3496297at4751	Duplicated	tig00000468	225826	227429	+	371.9	380	https://v12-1.orthodb.org/?query=3496297at4751	Glucosyltransferase
+3496297at4751	Duplicated	tig00000181	19791	28366	+	356.6	376	https://v12-1.orthodb.org/?query=3496297at4751	Glucosyltransferase
+3496401at4751	Duplicated	tig00000186	36788	35883	-	435.5	219	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496401at4751	Duplicated	tig00000465	177357	178262	+	435.5	219	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496401at4751	Duplicated	tig00000332	142015	142788	+	427.4	219	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496557at4751	Duplicated	tig00000145	38044	39056	+	124.1	116	https://v12-1.orthodb.org/?query=3496557at4751	PWI
+3496557at4751	Duplicated	tig00000410	207536	201209	-	122.5	115	https://v12-1.orthodb.org/?query=3496557at4751	PWI
+3496557at4751	Duplicated	tig00000155	5405	6657	+	114.8	112	https://v12-1.orthodb.org/?query=3496557at4751	PWI
+3496622at4751	Missing
+3496677at4751	Complete	tig00000355	304771	307909	+	527.5	663	https://v12-1.orthodb.org/?query=3496677at4751	vacuolar sorting-associated protein
+3496935at4751	Duplicated	tig00000135	4258	3366	-	237.3	200	https://v12-1.orthodb.org/?query=3496935at4751	transmembrane emp24 domain-containing protein
+3496935at4751	Duplicated	tig00000428	139174	138279	-	237.3	200	https://v12-1.orthodb.org/?query=3496935at4751	transmembrane emp24 domain-containing protein
+3497069at4751	Complete	tig00000338	62762	67619	+	734.4	809	https://v12-1.orthodb.org/?query=3497069at4751	eukaryotic translation initiation factor 3
+3497073at4751	Complete	tig00000372	95347	93651	-	589.2	470	https://v12-1.orthodb.org/?query=3497073at4751	Helicase
+3497176at4751	Complete	tig00000439	506523	503319	-	647.8	933	https://v12-1.orthodb.org/?query=3497176at4751	MMS19 nucleotide excision repair protein
+3497207at4751	Duplicated	tig00000059	17734	26869	+	303.7	281	https://v12-1.orthodb.org/?query=3497207at4751	DNA damage-responsive transcriptional repressor
+3497207at4751	Duplicated	tig00000346	655256	657645	+	303.1	281	https://v12-1.orthodb.org/?query=3497207at4751	DNA damage-responsive transcriptional repressor
+3497432at4751	Duplicated	tig00000036	3909	6328	+	263.8	357	https://v12-1.orthodb.org/?query=3497432at4751	PAT1
+3497432at4751	Duplicated	tig00000373	295095	296799	+	258.1	357	https://v12-1.orthodb.org/?query=3497432at4751	PAT1
+3497547at4751	Missing
+3497552at4751	Fragmented	tig00000465	35260	35928	+	167.8	192	https://v12-1.orthodb.org/?query=3497552at4751	Protein SDE2
+3497571at4751	Missing
+3497650at4751	Complete	tig00000439	44735	43085	-	253.5	199	https://v12-1.orthodb.org/?query=3497650at4751	Mitochondrial inner membrane protease
+3498649at4751	Duplicated	tig00000101	67598	64944	-	979.7	670	https://v12-1.orthodb.org/?query=3498649at4751	ATPase
+3498649at4751	Duplicated	tig00000419	180846	177203	-	972.0	667	https://v12-1.orthodb.org/?query=3498649at4751	ATPase
+3498732at4751	Complete	tig00000389	94534	97073	+	315.6	412	https://v12-1.orthodb.org/?query=3498732at4751	u3 small nucleolar RNA-associated protein
+3498802at4751	Fragmented	tig00000461	29384	36904	+	1330.0	1691	https://v12-1.orthodb.org/?query=3498802at4751	translational activator
+3498832at4751	Complete	tig00000429	110858	111322	+	136.3	120	https://v12-1.orthodb.org/?query=3498832at4751	Prefoldin
+3498907at4751	Duplicated	tig00000213	20995	18004	-	965.1	903	https://v12-1.orthodb.org/?query=3498907at4751	importin subunit beta-2
+3498907at4751	Duplicated	tig00000449	23431	26408	+	951.1	903	https://v12-1.orthodb.org/?query=3498907at4751	importin subunit beta-2
+3499067at4751	Duplicated	tig00000344	510200	508765	-	404.4	401	https://v12-1.orthodb.org/?query=3499067at4751	protein
+3499067at4751	Duplicated	tig00000078	42656	43960	+	382.9	382	https://v12-1.orthodb.org/?query=3499067at4751	protein
+3499139at4751	Missing
+3499362at4751	Missing
+3499376at4751	Duplicated	tig00000372	289992	290940	+	208.7	224	https://v12-1.orthodb.org/?query=3499376at4751	palmitoyl protein
+3499376at4751	Duplicated	tig00000043	24075	23127	-	208.6	224	https://v12-1.orthodb.org/?query=3499376at4751	palmitoyl protein
+3499431at4751	Missing
+3499443at4751	Duplicated	tig00000386	30264	28893	-	187.9	186	https://v12-1.orthodb.org/?query=3499443at4751	transcription factor
+3499443at4751	Duplicated	tig00000227	105129	103755	-	182.4	161	https://v12-1.orthodb.org/?query=3499443at4751	transcription factor
+3499514at4751	Complete	tig00000334	62547	67236	+	358.5	330	https://v12-1.orthodb.org/?query=3499514at4751	Mitochondrial import inner membrane translocase subunit
+3499566at4751	Duplicated	tig00000107	194997	194082	-	292.9	197	https://v12-1.orthodb.org/?query=3499566at4751	Methyltransferase
+3499566at4751	Duplicated	tig00000419	420525	421440	+	292.9	197	https://v12-1.orthodb.org/?query=3499566at4751	Methyltransferase
+3499598at4751	Missing
+3499811at4751	Missing
+3499965at4751	Duplicated	tig00000346	239615	231123	-	243.4	164	https://v12-1.orthodb.org/?query=3499965at4751	adenylate kinase
+3499965at4751	Duplicated	tig00000006	657	1313	+	222.2	161	https://v12-1.orthodb.org/?query=3499965at4751	adenylate kinase
+3500081at4751	Complete	tig00000366	406684	407375	+	275.6	197	https://v12-1.orthodb.org/?query=3500081at4751	Vacuolar sorting protein
+3500106at4751	Complete	tig00000370	221359	222742	+	648.5	364	https://v12-1.orthodb.org/?query=3500106at4751	cysteine desulfurase
+3500119at4751	Duplicated	tig00000268	32582	30654	-	644.3	459	https://v12-1.orthodb.org/?query=3500119at4751	protein phosphatase T
+3500119at4751	Duplicated	tig00000274	31743	33671	+	641.9	459	https://v12-1.orthodb.org/?query=3500119at4751	protein phosphatase T
+3500205at4751	Duplicated	tig00000266	15988	15107	-	232.6	199	https://v12-1.orthodb.org/?query=3500205at4751	Phosducin
+3500205at4751	Duplicated	tig00000398	496805	497685	+	232.1	199	https://v12-1.orthodb.org/?query=3500205at4751	Phosducin
+3500205at4751	Duplicated	tig00000399	5096	5976	+	232.1	199	https://v12-1.orthodb.org/?query=3500205at4751	Phosducin
+3500291at4751	Fragmented	tig00000339	31738	30962	-	196.0	280	https://v12-1.orthodb.org/?query=3500291at4751	gpi inositol-deacylase
+3500369at4751	Duplicated	tig00000260	310338	312763	+	870.4	673	https://v12-1.orthodb.org/?query=3500369at4751	methyltransferase
+3500369at4751	Duplicated	tig00000265	9252	6820	-	864.1	673	https://v12-1.orthodb.org/?query=3500369at4751	methyltransferase
+3500492at4751	Duplicated	tig00000155	30477	29682	-	167.9	154	https://v12-1.orthodb.org/?query=3500492at4751	methyltransferase
+3500492at4751	Duplicated	tig00000410	182974	183769	+	167.9	154	https://v12-1.orthodb.org/?query=3500492at4751	methyltransferase
+3500568at4751	Duplicated	tig00000202	7553	10102	+	665.1	607	https://v12-1.orthodb.org/?query=3500568at4751	U3 small nucleolar RNA-associated protein
+3500568at4751	Duplicated	tig00000370	143127	145670	+	671.8	606	https://v12-1.orthodb.org/?query=3500568at4751	U3 small nucleolar RNA-associated protein
+3500572at4751	Complete	tig00000269	156111	164862	+	100.9	107	https://v12-1.orthodb.org/?query=3500572at4751	co-chaperone
+3500645at4751	Complete	tig00000346	1026641	1024700	-	543.4	531	https://v12-1.orthodb.org/?query=3500645at4751	kinase
+3500795at4751	Duplicated	tig00000327	3844	4198	+	105.5	106	https://v12-1.orthodb.org/?query=3500795at4751	ribosomal protein
+3500795at4751	Duplicated	tig00000395	111306	110952	-	105.5	106	https://v12-1.orthodb.org/?query=3500795at4751	ribosomal protein
+3500935at4751	Duplicated	tig00000166	2886	10039	+	501.1	518	https://v12-1.orthodb.org/?query=3500935at4751	Eukaryotic translation initiation factor 3 subunit
+3500935at4751	Duplicated	tig00000341	165209	172424	+	493.7	518	https://v12-1.orthodb.org/?query=3500935at4751	Eukaryotic translation initiation factor 3 subunit
+3500954at4751	Complete	tig00000250	9065	10563	+	375.0	393	https://v12-1.orthodb.org/?query=3500954at4751	outer membrane
+3501198at4751	Fragmented	tig00000316	32749	35891	+	933.9	939	https://v12-1.orthodb.org/?query=3501198at4751	Rrp5
+3501267at4751	Duplicated	tig00000244	60428	61476	+	201.8	231	https://v12-1.orthodb.org/?query=3501267at4751	GTPase
+3501267at4751	Duplicated	tig00000406	259913	258865	-	196.2	231	https://v12-1.orthodb.org/?query=3501267at4751	GTPase
+3501350at4751	Duplicated	tig00000233	50215	56474	+	140.6	125	https://v12-1.orthodb.org/?query=3501350at4751	ribosomal protein
+3501350at4751	Duplicated	tig00000231	324667	324069	-	128.2	122	https://v12-1.orthodb.org/?query=3501350at4751	ribosomal protein
+3501417at4751	Missing
+3501433at4751	Fragmented	tig00000344	346678	347315	+	120.4	135	https://v12-1.orthodb.org/?query=3501433at4751	Cop9 signalosome
+3501512at4751	Missing
+3501609at4751	Missing
+3501610at4751	Complete	tig00000279	50126	54422	+	684.0	1329	https://v12-1.orthodb.org/?query=3501610at4751	Mon2
+3501625at4751	Duplicated	tig00000380	65908	64203	-	553.6	430	https://v12-1.orthodb.org/?query=3501625at4751	Mannosyltransferase
+3501625at4751	Duplicated	tig00000069	51879	50179	-	531.0	430	https://v12-1.orthodb.org/?query=3501625at4751	Mannosyltransferase
+3501639at4751	Missing
+3501738at4751	Complete	tig00000370	147963	138568	-	379.7	492	https://v12-1.orthodb.org/?query=3501738at4751	GPI transamidase
+3501928at4751	Complete	tig00000420	180489	183900	+	445.9	771	https://v12-1.orthodb.org/?query=3501928at4751	U3 small nucleolar RNA-associated protein
+3502273at4751	Complete	tig00000377	103593	104675	+	245.8	194	https://v12-1.orthodb.org/?query=3502273at4751	pre-rRNA-processing protein
+3502504at4751	Complete	tig00000404	688482	686744	-	390.8	396	https://v12-1.orthodb.org/?query=3502504at4751	Pan3
+3502536at4751	Duplicated	tig00000428	455671	456784	+	225.4	281	https://v12-1.orthodb.org/?query=3502536at4751	coiled-coil domain-containing 55 protein
+3502536at4751	Duplicated	tig00000150	109212	110312	+	221.2	280	https://v12-1.orthodb.org/?query=3502536at4751	coiled-coil domain-containing 55 protein
+3502554at4751	Duplicated	tig00000024	19704	18467	-	492.0	375	https://v12-1.orthodb.org/?query=3502554at4751	Glutamate 5-kinase
+3502554at4751	Duplicated	tig00000350	13221	11936	-	491.7	375	https://v12-1.orthodb.org/?query=3502554at4751	Glutamate 5-kinase
+3502568at4751	Complete	tig00000355	80792	81422	+	244.6	189	https://v12-1.orthodb.org/?query=3502568at4751	ribosomal protein
+3502608at4751	Missing
+3502621at4751	Duplicated	tig00000277	97102	100171	+	900.8	810	https://v12-1.orthodb.org/?query=3502621at4751	Splicing factor
+3502621at4751	Duplicated	tig00000484	237393	240462	+	900.6	810	https://v12-1.orthodb.org/?query=3502621at4751	Splicing factor
+3502638at4751	Duplicated	tig00000210	24899	35370	+	730.9	962	https://v12-1.orthodb.org/?query=3502638at4751	vacuolar membrane-associated protein
+3502638at4751	Duplicated	tig00000465	74313	88789	+	732.5	955	https://v12-1.orthodb.org/?query=3502638at4751	vacuolar membrane-associated protein
+3502763at4751	Duplicated	tig00000333	258542	269185	+	1073.1	675	https://v12-1.orthodb.org/?query=3502763at4751	branching enzyme
+3502763at4751	Duplicated	tig00000033	13047	10884	-	1062.8	669	https://v12-1.orthodb.org/?query=3502763at4751	branching enzyme
+3502909at4751	Complete	tig00000483	89591	92654	+	607.7	778	https://v12-1.orthodb.org/?query=3502909at4751	pab-dependent poly -specific ribonuclease subunit
+3503060at4751	Duplicated	tig00000484	204943	221437	+	376.2	403	https://v12-1.orthodb.org/?query=3503060at4751	atp-dependent rna helicase
+3503060at4751	Duplicated	tig00000277	137501	128263	-	374.7	395	https://v12-1.orthodb.org/?query=3503060at4751	atp-dependent rna helicase
+3503086at4751	Duplicated	tig00000362	172206	173629	+	252.2	333	https://v12-1.orthodb.org/?query=3503086at4751	dihydrofolate synthetase
+3503086at4751	Duplicated	tig00000083	2088	683	-	237.9	333	https://v12-1.orthodb.org/?query=3503086at4751	dihydrofolate synthetase
+3503144at4751	Duplicated	tig00000468	64094	61773	-	854.6	568	https://v12-1.orthodb.org/?query=3503144at4751	Topoisomerase
+3503144at4751	Duplicated	tig00000207	21735	19816	-	852.8	568	https://v12-1.orthodb.org/?query=3503144at4751	Topoisomerase
+3503424at4751	Complete	tig00000131	273051	272355	-	223.0	182	https://v12-1.orthodb.org/?query=3503424at4751	u1 small nuclear ribonucleoprotein
+3503495at4751	Duplicated	tig00000014	53058	55990	+	369.3	480	https://v12-1.orthodb.org/?query=3503495at4751	mRNA 3'-end-processing protein
+3503495at4751	Duplicated	tig00000359	288462	280027	-	368.4	480	https://v12-1.orthodb.org/?query=3503495at4751	mRNA 3'-end-processing protein
+3503500at4751	Complete	tig00000251	106119	92072	-	348.0	311	https://v12-1.orthodb.org/?query=3503500at4751	transporter
+3503696at4751	Complete	tig00000411	386193	387405	+	537.3	317	https://v12-1.orthodb.org/?query=3503696at4751	dihydrolipoyllysine-residue succinyltransferase
+3503881at4751	Duplicated	tig00000187	30166	28358	-	375.9	373	https://v12-1.orthodb.org/?query=3503881at4751	Ubiquitin carboxyl-terminal hydrolase
+3503881at4751	Duplicated	tig00000465	33682	31872	-	365.4	372	https://v12-1.orthodb.org/?query=3503881at4751	Ubiquitin carboxyl-terminal hydrolase
+3503942at4751	Duplicated	tig00000339	155483	148463	-	734.9	1073	https://v12-1.orthodb.org/?query=3503942at4751	transcription elongation factor
+3503942at4751	Duplicated	tig00000034	3361	7637	+	729.5	1071	https://v12-1.orthodb.org/?query=3503942at4751	transcription elongation factor
+3504080at4751	Complete	tig00000377	69481	69819	+	111.2	79	https://v12-1.orthodb.org/?query=3504080at4751	small nuclear ribonucleoprotein
+3504170at4751	Missing
+3504244at4751	Missing
+3504510at4751	Duplicated	tig00000095	14455	16114	+	345.8	390	https://v12-1.orthodb.org/?query=3504510at4751	Nucleolar complex-associated protein
+3504510at4751	Duplicated	tig00000344	118626	121962	+	344.9	389	https://v12-1.orthodb.org/?query=3504510at4751	Nucleolar complex-associated protein
+3504516at4751	Duplicated	tig00000128	65315	64346	-	210.5	233	https://v12-1.orthodb.org/?query=3504516at4751	ribosomal protein
+3504516at4751	Duplicated	tig00000128	5844	6894	+	207.6	233	https://v12-1.orthodb.org/?query=3504516at4751	ribosomal protein
+3504621at4751	Complete	tig00000332	134477	135073	+	155.0	144	https://v12-1.orthodb.org/?query=3504621at4751	pre-mRNA-splicing factor
+3504901at4751	Duplicated	tig00000364	146978	148919	+	116.0	153	https://v12-1.orthodb.org/?query=3504901at4751	NSP1
+3504901at4751	Duplicated	tig00000221	11447	9604	-	115.2	153	https://v12-1.orthodb.org/?query=3504901at4751	NSP1
+3505141at4751	Duplicated	tig00000052	15435	16297	+	174.3	160	https://v12-1.orthodb.org/?query=3505141at4751	pre-mRNA-splicing factor
+3505141at4751	Duplicated	tig00000346	441011	441874	+	174.2	160	https://v12-1.orthodb.org/?query=3505141at4751	pre-mRNA-splicing factor
+3505284at4751	Complete	tig00000344	145238	152260	+	780.2	539	https://v12-1.orthodb.org/?query=3505284at4751	ribosome biogenesis protein
+3505407at4751	Duplicated	tig00000143	46301	47162	+	149.8	205	https://v12-1.orthodb.org/?query=3505407at4751	Mitochondrial import inner membrane translocase subunit
+3505407at4751	Duplicated	tig00000420	161276	162137	+	149.7	205	https://v12-1.orthodb.org/?query=3505407at4751	Mitochondrial import inner membrane translocase subunit
+3505510at4751	Fragmented	tig00000355	223414	222317	-	111.9	148	https://v12-1.orthodb.org/?query=3505510at4751	Chitin biosynthesis protein
+3505613at4751	Complete	tig00000233	57307	58964	+	113.2	203	https://v12-1.orthodb.org/?query=3505613at4751	RING finger
+3505631at4751	Duplicated	tig00000415	341345	339425	-	141.2	200	https://v12-1.orthodb.org/?query=3505631at4751	MINDY_DUB domain-containing protein
+3505631at4751	Duplicated	tig00000172	149324	151560	+	139.7	200	https://v12-1.orthodb.org/?query=3505631at4751	MINDY_DUB domain-containing protein
+3505640at4751	Fragmented	tig00000257	2736	2214	-	133.1	135	https://v12-1.orthodb.org/?query=3505640at4751	gluconokinase
+3505740at4751	Complete	tig00000344	288403	291253	+	521.2	734	https://v12-1.orthodb.org/?query=3505740at4751	Vacuolar protein
+3505791at4751	Duplicated	tig00000082	60439	59342	-	127.2	206	https://v12-1.orthodb.org/?query=3505791at4751	G patch domain-containing protein
+3505791at4751	Duplicated	tig00000363	36146	35048	-	125.2	203	https://v12-1.orthodb.org/?query=3505791at4751	G patch domain-containing protein
+3505793at4751	Duplicated	tig00000195	29650	28251	-	458.0	366	https://v12-1.orthodb.org/?query=3505793at4751	Mannosyltransferase
+3505793at4751	Duplicated	tig00000410	338108	339508	+	463.6	365	https://v12-1.orthodb.org/?query=3505793at4751	Mannosyltransferase
+3505840at4751	Missing
+3505850at4751	Missing
+3505882at4751	Complete	tig00000355	309125	307200	-	137.1	282	https://v12-1.orthodb.org/?query=3505882at4751	ribosomal RNA-processing protein
+3506078at4751	Complete	tig00000394	199364	198086	-	412.6	307	https://v12-1.orthodb.org/?query=3506078at4751	ATP-dependent RNA helicase
+3506178at4751	Complete	tig00000268	175820	178522	+	360.4	489	https://v12-1.orthodb.org/?query=3506178at4751	UBA domain-containing protein
+3506361at4751	Complete	tig00000484	350871	349950	-	95.3	101	https://v12-1.orthodb.org/?query=3506361at4751	H/ACA ribonucleoprotein complex non-core subunit
+3506447at4751	Duplicated	tig00000465	206640	209480	+	252.0	261	https://v12-1.orthodb.org/?query=3506447at4751	KH domain
+3506447at4751	Duplicated	tig00000188	18111	15829	-	254.5	260	https://v12-1.orthodb.org/?query=3506447at4751	KH domain
+3506462at4751	Complete	tig00000377	101723	97939	-	434.8	305	https://v12-1.orthodb.org/?query=3506462at4751	gtpase activating protein
+3506510at4751	Missing
+3506575at4751	Missing
+3506745at4751	Missing
+3506748at4751	Duplicated	tig00000176	40560	41190	+	91.1	72	https://v12-1.orthodb.org/?query=3506748at4751	srp40
+3506748at4751	Duplicated	tig00000366	45361	46279	+	90.3	72	https://v12-1.orthodb.org/?query=3506748at4751	srp40
+3506841at4751	Complete	tig00000346	124962	123857	-	177.2	304	https://v12-1.orthodb.org/?query=3506841at4751	Pre-mRNA-splicing factor
+3507195at4751	Complete	tig00000395	140367	141798	+	216.0	160	https://v12-1.orthodb.org/?query=3507195at4751	Peptidyl-prolyl cis-trans isomerase
+3507320at4751	Duplicated	tig00000378	18540	34142	+	80.5	264	https://v12-1.orthodb.org/?query=3507320at4751	Nuclear pore
+3507320at4751	Duplicated	tig00000066	56045	64054	+	75.2	263	https://v12-1.orthodb.org/?query=3507320at4751	Nuclear pore
+3507701at4751	Duplicated	tig00000430	170358	166636	-	432.3	872	https://v12-1.orthodb.org/?query=3507701at4751	Cullin-associated NEDD8-dissociated protein
+3507701at4751	Duplicated	tig00000454	157243	153524	-	428.5	839	https://v12-1.orthodb.org/?query=3507701at4751	Cullin-associated NEDD8-dissociated protein

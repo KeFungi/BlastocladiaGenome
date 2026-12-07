@@ -1,0 +1,2 @@
+##gff-version 3
+JADGJU010000333.1_5	rdrpcatch	feature	152	258	0	+	.	Translated_sequence_name (frame)=-;Sequence_length(AA)=315;Total_databases_that_the_sequence_was_detected(No_of_Profiles)=NeoRdRp=2;Best_hit_Database=NeoRdRp;Best_hit_profile_name=295.alnta.divvy_RDRP_0.25_918-1524.full;Best_hit_profile_length=606;Best_hit_e-value=1.702108745373995e-06;Best_hit_bitscore=32.760;RdRp_from(AA)=152;RdRp_to(AA)=258;Best_hit_profile_coverage=0.117;Best_hit_sequence_coverage=0.340;Best_hit_norm_bitscore_profile=0.054;Best_hit_norm_bitscore_sequence=0.104;Best_hit_ID_score=0.449

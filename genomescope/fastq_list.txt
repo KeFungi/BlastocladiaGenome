@@ -1,0 +1,2 @@
+illumina/10539-YK-1_CCTAAGAC-CTATTAAG_S21_R1_001.trim.fastq.gz
+illumina/10539-YK-1_CCTAAGAC-CTATTAAG_S21_R2_001.trim.fastq.gz

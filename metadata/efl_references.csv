@@ -1,0 +1,16 @@
+label,taxon,protein,accession,role
+EFLref_Skeletonema_costatum,Skeletonema costatum,EFL,BAG30808.1,reference
+EFLref_Collozoum_amoeboides,Collozoum amoeboides,EFL,BAM28641.1,reference
+EFLref_Sphaerozoum_punctatum,Sphaerozoum punctatum,EFL,BAM28640.1,reference
+EFLref_Dictyocoryne_profunda,Dictyocoryne profunda,EFL,BAM28639.1,reference
+EFLref_Eucyrtidium_acuminatum,Eucyrtidium acuminatum,EFL,BAM28638.1,reference
+EFLref_Asterionellopsis_glacialis,Asterionellopsis glacialis,EFL,BAG30803.1,reference
+EFLref_Thalassionema_nitzschioides,Thalassionema nitzschioides,EFL,BAG30809.1,reference
+EFLref_Ditylum_brightwellii,Ditylum brightwellii,EFL,BAG30807.1,reference
+EFLref_Detonula_confervacea,Detonula confervacea,EFL,BAG30806.1,reference
+EFLref_Chaetoceros_didymus,Chaetoceros didymus,EFL,BAG30804.1,reference
+EFLref_Achnanthes_kuwaitensis,Achnanthes kuwaitensis,EFL,BAG30802.1,reference
+EFLref_Cylindrotheca_closterium,Cylindrotheca closterium,EFL,BAG30805.1,reference
+EF1A_YEAST,Saccharomyces cerevisiae,eEF1A,P02994,reference
+EF1A1_HUMAN,Homo sapiens,eEF1A,P68104,reference
+EF1A1_DICDI,Dictyostelium discoideum,eEF1A,P0CT31,reference

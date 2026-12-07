@@ -1,0 +1,107 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         /Users/keyh/YHK116_nanopore/secmarker-0.4/library/tRNAsec_db.cm
+# target sequence database:              ref_genomes/GCA_026937265.1.genomic.fasta
+# output directed to file:               Secmarker_rerun/GCA_026937265.1/infernal.out.tmp
+# max ASCII text line length:            unlimited
+# sequence reporting threshold:          score >= 40
+# number of worker threads:              4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       eukaryota  [CLEN=89]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (89 consensus positions)
+Target sequences:                                             5002  (43714644 residues searched)
+Target sequences re-searched for truncated hits:              5002  (2220888 residues re-searched)
+Windows   passing  local HMM SSV           filter:           79412  (0.2322); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           36892  (0.1118); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           36534  (0.1107); expected (0.15)
+Windows   passing  local HMM Forward       filter:             544  (0.001735); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:             514  (0.001637); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             147  (0.0005143); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             147  (0.0005143); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             141  (0.0003127); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              16  (2.399e-05); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 4.19u 0.13s 00:00:04.32 Elapsed: 00:00:01.33
+//
+Query:       bacteria  [CLEN=94]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (94 consensus positions)
+Target sequences:                                             5002  (43714644 residues searched)
+Target sequences re-searched for truncated hits:              5002  (2340936 residues re-searched)
+Windows   passing  local HMM SSV           filter:          106882  (0.3278); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           40625  (0.1324); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           40117  (0.1308); expected (0.15)
+Windows   passing  local HMM Forward       filter:             617  (0.002106); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:             584  (0.00199); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             153  (0.0005922); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             147  (0.0005638); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             141  (0.0003176); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              26  (4.026e-05); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 5.16u 0.16s 00:00:05.32 Elapsed: 00:00:01.58
+//
+Query:       archaea  [CLEN=90]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (90 consensus positions)
+Target sequences:                                             5002  (43714644 residues searched)
+Target sequences re-searched for truncated hits:              5002  (2240896 residues re-searched)
+Windows   passing  local HMM SSV           filter:           46128  (0.1362); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           20693  (0.06236); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           20196  (0.06083); expected (0.15)
+Windows   passing  local HMM Forward       filter:             148  (0.0004741); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:             127  (0.0004012); expected (0.003)
+Windows   passing glocal HMM Forward       filter:              38  (0.0001274); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:              33  (0.0001067); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:              32  (6.65e-05); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              13  (2.285e-05); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 2.20u 0.08s 00:00:02.28 Elapsed: 00:00:00.68
+//
+[ok]

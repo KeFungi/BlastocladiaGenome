@@ -1,0 +1,145 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         /Users/keyh/YHK116_nanopore/secmarker-0.4/library/tRNAsec_db.cm
+# target sequence database:              ref_genomes/GCA_027604645.1.genomic.fasta
+# output directed to file:               Secmarker_rerun/GCA_027604645.1/infernal.out.tmp
+# max ASCII text line length:            unlimited
+# sequence reporting threshold:          score >= 40
+# number of worker threads:              4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       eukaryota  [CLEN=89]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (89 consensus positions)
+Target sequences:                                              763  (59854644 residues searched)
+Target sequences re-searched for truncated hits:               763  (338772 residues re-searched)
+Windows   passing  local HMM SSV           filter:          182151  (0.4027); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           70862  (0.1686); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           48205  (0.1155); expected (0.15)
+Windows   passing  local HMM Forward       filter:            2927  (0.007598); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1724  (0.004387); expected (0.003)
+Windows   passing glocal HMM Forward       filter:            1189  (0.003383); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:            1114  (0.003148); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:            1117  (0.001936); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              76  (9.415e-05); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 12.44u 0.16s 00:00:12.60 Elapsed: 00:00:03.42
+//
+Query:       bacteria  [CLEN=94]
+Hit scores:
+ rank     E-value  score  bias  sequence           start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  ----------------- ------ ------   --- ----- ----  -----------
+  (1) !   5.7e-06   42.7   0.0  JADHYU010000043.1 118638 118556 -  cm    no 0.55  Allomyces javanicus strain California 12 scaffold_43, whole genome shotgun sequence
+  (2) !   1.9e-05   40.6   0.0  JADHYU010000018.1 192900 192818 -  cm    no 0.55  Allomyces javanicus strain California 12 scaffold_18, whole genome shotgun sequence
+  (3) !     2e-05   40.5   0.0  JADHYU010000315.1  23873  23801 -  cm    no 0.52  Allomyces javanicus strain California 12 scaffold_315, whole genome shotgun sequence
+
+
+Hit alignments:
+>> JADHYU010000043.1  Allomyces javanicus strain California 12 scaffold_43, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (1) !   5.7e-06   42.7   0.0  cm        1       94 []      118638      118556 - .. 0.93    no 0.55
+
+                                        vv      vv                                                                NC
+                           ((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>><<<<~~~~~~>>>>,.<<<<<_______>>>>>)))))))) CS
+           bacteria      1 gGggGcgcaUgggccCuGGUGggccccccGGuCUUCAAAaCCggggggg*[15]*ccccG.gcgGGUUCGAuUCCcgcgcgCccCc 94    
+                           :G::::::+ G::   UGGU   ::C:::GG:CUU AAA:CC:::GGG:      :CCCG :C:GGUUCGA  CC:G:::::::C:
+  JADHYU010000043.1 118638 CGACUACGUGGCCGAGUGGUUAAGGCGUUGGACUUGAAAUCCAAUGGGA*[ 3]*UCCCGcACAGGUUCGAACCCUGUCGUAGUCG 118556
+                           ********************************************97774...6..466666************************* PP
+                           AAAAAAAA,,DDDDDD====DDDDDDCCCCCC==acd==CCCCCCVVVV~~~~~~VVVV,.TTTTT=======TTTTTAAAAAAAA RF
+
+>> JADHYU010000018.1  Allomyces javanicus strain California 12 scaffold_18, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (2) !   1.9e-05   40.6   0.0  cm        1       94 []      192900      192818 - .. 0.94    no 0.55
+
+                                        vv      vv                                                                NC
+                           ((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>><<<<~~~~~~>>>>,.<<<<<_______>>>>>)))))))) CS
+           bacteria      1 gGggGcgcaUgggccCuGGUGggccccccGGuCUUCAAAaCCggggggg*[15]*ccccG.gcgGGUUCGAuUCCcgcgcgCccCc 94    
+                            G::GC :+ :::   UGGU   ::::::GG:CUU AAA:CC:::G:GG      CC:CG :C:GGUUCGA  CC:G:: GC::C 
+  JADHYU010000018.1 192900 UGUCGCUUUGUCCGAGUGGUUAAGGAGUUGGACUUGAAAUCCAAUGCGG*[ 3]*CCGCGcACAGGUUCGAACCCUGUAGGCGACG 192818
+                           ********************************************97776...6..667777************************* PP
+                           AAAAAAAA,,DDDDDD====DDDDDDCCCCCC==acd==CCCCCCVVVV~~~~~~VVVV,.TTTTT=======TTTTTAAAAAAAA RF
+
+>> JADHYU010000315.1  Allomyces javanicus strain California 12 scaffold_315, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (3) !     2e-05   40.5   0.0  cm        1       94 []       23873       23801 - .. 0.98    no 0.52
+
+                                        v      v                                                         NC
+                          ((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>.>~~~~~~,<<<<<_______>>>>>)))))))) CS
+           bacteria     1 gGggGcgcaUgggccCuGGUGggccccccGGuCUUCAAAaCCgg.g*[23]*GgcgGGUUCGAuUCCcgcgcgCccCc 94   
+                          :GG::C::+ G:G:  UGGU  :C:C:C:GG:CUU  AA:CC:G :       ::G:GUUCGA UC:C::::G::CC:
+  JADHYU010000315.1 23873 CGGUCCCAUAGUGUAGUGGUUAGCACUCUGGACUUUGAAUCCAGcA*[ 1]*CCUGAGUUCGAAUCUCAGUGGGACCG 23801
+                          ********************************************76...6..9************************* PP
+                          AAAAAAAA,,DDDDDD====DDDDDDCCCCCC==acd==CCCCC.C~~~~~~,TTTTT=======TTTTTAAAAAAAA RF
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (94 consensus positions)
+Target sequences:                                              763  (59854644 residues searched)
+Target sequences re-searched for truncated hits:               763  (357084 residues re-searched)
+Windows   passing  local HMM SSV           filter:          212730  (0.4922); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           88873  (0.2254); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           46767  (0.1203); expected (0.15)
+Windows   passing  local HMM Forward       filter:            3432  (0.009677); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1662  (0.004595); expected (0.003)
+Windows   passing glocal HMM Forward       filter:            1045  (0.003374); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             959  (0.003077); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             967  (0.001733); expected (0.003)
+Envelopes passing  local CM  CYK           filter:             163  (0.0002011); expected (0.0001)
+Total CM hits reported:                                          3  (3.969e-06); includes 0 truncated hit(s)
+
+# CPU time: 14.18u 0.11s 00:00:14.29 Elapsed: 00:00:03.65
+//
+Query:       archaea  [CLEN=90]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (90 consensus positions)
+Target sequences:                                              763  (59854644 residues searched)
+Target sequences re-searched for truncated hits:               763  (341824 residues re-searched)
+Windows   passing  local HMM SSV           filter:          273089  (0.5946); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:          122279  (0.2965); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           39152  (0.09858); expected (0.15)
+Windows   passing  local HMM Forward       filter:            6024  (0.01668); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            2058  (0.005691); expected (0.003)
+Windows   passing glocal HMM Forward       filter:            1340  (0.004331); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:            1095  (0.003472); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:            1125  (0.002044); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              61  (8.574e-05); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 14.88u 0.16s 00:00:15.04 Elapsed: 00:00:03.95
+//
+[ok]

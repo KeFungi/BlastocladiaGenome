@@ -1,0 +1,54 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=11;
+TAXLABELS
+[1] 'Blabri1_mito'
+[2] 'AlljavCaliforn12_mito'
+[3] 'AllarbBurma1F_mito'
+[4] 'YHK116_mito'
+[5] 'Blasp_mito'
+[6] 'SormilCZEUM2018_mito'
+[7] 'Blaem_mito'
+[8] 'Parsed1_mito'
+[9] 'Catan2_mito'
+[10] 'Coela_mito'
+[11] 'AlloATCC46923_mito'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=11 nsplits=28;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 2,
+	100	 11,
+	59	 2 11,
+	100	 3,
+	100	 2 3 11,
+	100	 4,
+	71	 2 3 4 11,
+	100	 6,
+	100	 8,
+	100	 6 8,
+	100	 10,
+	87	 6 8 10,
+	100	 1 5 7 9,
+	100	 7,
+	94	 1 5 9,
+	100	 9,
+	100	 1 5,
+	100	 5,
+	100	 1,
+	37	 2 3,
+	13	 4 10,
+	28	 4 6 8 10,
+	1	 7 9,
+	4	 3 11,
+	5	 1 5 7,
+	0	 4 6 8,
+	1	 2 3 4 10 11,
+	0	 8 10,
+;
+END; [Splits]
+

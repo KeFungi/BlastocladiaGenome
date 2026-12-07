@@ -1,0 +1,22 @@
+{
+    "read_files": "[ RNAseq/reads/9817-YK-1_S49_R1_001.fastq.gz, RNAseq/reads/9817-YK-1_S49_R2_001.fastq.gz]",
+    "expected_format": "IU",
+    "compatible_fragment_ratio": 1.0,
+    "num_compatible_fragments": 38187498,
+    "num_assigned_fragments": 38187498,
+    "num_frags_with_concordant_consistent_mappings": 29366245,
+    "num_frags_with_inconsistent_or_orphan_mappings": 9177705,
+    "strand_mapping_bias": 0.014178080990606733,
+    "MSF": 0,
+    "OSF": 0,
+    "ISF": 416357,
+    "MSR": 0,
+    "OSR": 0,
+    "ISR": 28949888,
+    "SF": 4894148,
+    "SR": 4283557,
+    "MU": 0,
+    "OU": 0,
+    "IU": 0,
+    "U": 0
+}

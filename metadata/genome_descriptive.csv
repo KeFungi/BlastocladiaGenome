@@ -1,0 +1,14 @@
+Strain,namecode,type,NCBI,JGI,JGI-Illumina-Mito,NCBI-Illumina-Mito,NCBI-proteins,Mito-assembly,Mito-assembly-ref,
+Allomyces javanicus California 12,AlljavCaliforn12,Genome,GCA_027604645.1,AlljavCaliforn12,"Allomyces javanicus California 12: Project: 1249973, Library: GPGZZ 13000.2.304215.AATGCCTC-GAGGCATT.fastq.gz ",N/A,y,y,ATCC46923,
+Allomyces arbuscula Burma 1F,AllarbBurma1F,Genome,GCA_027604705.1,AllarbBurma1F,"Allomyces arbuscula Burma 1F: Project: 1249972, Library: GPGZY 13000.2.304215.TTCAGGAG-CTCCTGAA.fastq.gz ",N/A,y,y,ATCC46923,
+Paraphysoderma sedebokerense JEL821,Parsed1,Genome,GCA_025602915.1,Parsed1,,SRR6447920,y,y,ATCC46923,
+Blastocladiella britannica JEL711,Blabri1,Genome,GCA_025349905.2,Blabri1,,SRR5167031,y,y,ATCC46923,
+Blastocladiella emersonii ATCC 22665,Blaem,Genome,GCA_025594325.1,,,SRR12507012,y,y,MN873040.1.fasta,check NovoPlasty control file for assembly parameters
+Coelomomyces lativittatus ClRM-AVA-1,Coela,Genome,GCA_026937265.1,,,SRR12904458,y,y,ATCC46923,
+Catenaria anguillulae PL171,Catan2,Genome,GCA_002102555.1,Catan2,,SRR3927528,y,y,ATCC46923,
+Allomyces macrogynus ATCC 38327,AlloATCC38327,Genome,GCA_000151295.1,,,N/A,y,n,,"raw reads (from sanger) are not available, use ATCC 46923 for mitochondria"
+Allomyces macrogynus ATCC 46923,AlloATCC46923,Mitochondrial Genome,U41288.1 ,N/A,,N/A,N/A,y,,
+Blastocladiella emersonii,N/A,Mitochondrial Genome,DQ287690.1,N/A,,N/A,N/A,y,,"Identical (zero mismatch) to Blastocladiella emersonii ATCC 22665, not analyzed"
+Blastocladiella sp.,Blasp,Mitochondrial Genome,MN873040.1,N/A,,N/A,N/A,y,,
+,,,,,,,,,,
+Sorochytrium milnesiophthora CZEUM2018,SormilCZEUM2018,Genome,GCA_051624525.1,,,SRR26060971,y,,,

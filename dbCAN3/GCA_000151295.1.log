@@ -1,0 +1,59 @@
+2026-06-27 20:39:12,730 - dbcan.IO.fasta - INFO - Processing protein sequences
+2026-06-27 20:39:12,730 - dbcan.IO.fasta - INFO - Reading protein sequences from ref_genomes/GCA_000151295.1.proteins.fasta
+2026-06-27 20:39:12,979 - dbcan.IO.fasta - INFO - Processed 19447 protein sequences to dbCAN3/GCA_000151295.1/uniInput.faa
+2026-06-27 20:39:13,031 - root - INFO - DIAMOND CAZy...
+2026-06-27 20:39:13,721 - dbcan.annotation.diamond - INFO - Running DIAMOND BLASTp: diamond blastp --db /nfs/turbo/lsa-tyjames/mycology/Yi-Hong/dbcan_database/CAZy.dmnd --query dbCAN3/GCA_000151295.1/uniInput.faa --out dbCAN3/GCA_000151295.1/diamond.out --outfmt 6 --evalue 1e-102 --max-target-seqs 1 --threads 36 --quiet
+2026-06-27 20:39:58,028 - dbcan.annotation.diamond - INFO - DIAMOND BLASTp completed in 44.31s
+2026-06-27 20:39:58,058 - dbcan.annotation.diamond - INFO - Results formatted and saved to dbCAN3/GCA_000151295.1/diamond.out
+2026-06-27 20:39:58,058 - root - INFO - DIAMOND CAZy done
+2026-06-27 20:39:58,058 - root - INFO - pyhmmer vs dbCAN-HMM...
+2026-06-27 20:39:58,134 - dbcan.utils.memory_monitor - INFO - Memory status [Before HMM search]: RSS=111.7MB, Available=183997.2MB, Usage=3.9%
+2026-06-27 20:39:58,134 - dbcan.annotation.pyhmmer_search - INFO - Running HMM search: hmm=dbCAN.hmm input=uniInput.faa out=dbCAN_hmm_results.tsv evalue=1e-15 cov=0.35 cpus=36
+2026-06-27 20:40:00,034 - dbcan.annotation.pyhmmer_search - INFO - Using fixed HMMER Z=875 for dbCAN.hmm
+2026-06-27 20:40:00,034 - dbcan.annotation.pyhmmer_search - INFO - Input size: 9.3MB, HMM size: 123.8MB, Available: 183997.2MB, large_mode=False, preload_targets=True, preload_hmms=True, force_batching=False, csv_buffer_size=5000, retry=0/3
+2026-06-27 20:40:00,035 - dbcan.annotation.pyhmmer_search - INFO - Pre-loading all HMMs into memory for speed...
+2026-06-27 20:40:00,035 - dbcan.annotation.pyhmmer_search - INFO - Estimated HMM memory: 619.1MB
+2026-06-27 20:40:01,964 - dbcan.annotation.pyhmmer_search - INFO - Loaded 875 HMMs into memory.
+2026-06-27 20:40:13,454 - dbcan.utils.memory_monitor - INFO - Memory report [HMM search]: Initial=111.7MB, Current=739.3MB, Peak=739.3MB (After HMM search), Increase=627.6MB, Usage=4.2%, Checkpoints=1, Elapsed=15.3s
+2026-06-27 20:40:13,455 - dbcan.annotation.pyhmmer_search - INFO - dbCAN.hmm search completed. Hits: 432, Sequences: 0, Batches: 0, Time: 15.32s, Retries: 0, Memory warnings: 0
+2026-06-27 20:40:13,460 - dbcan.process.process_utils - INFO - process_results loaded 432 hits from temp file dbCAN3/GCA_000151295.1/dbCAN_hmm_results.tsv.raw.tsv in 0.00s
+2026-06-27 20:40:13,474 - dbcan.process.process_utils - INFO - filter_overlaps: processing 432 rows across 274 targets (avg 1.6 hits/target)
+2026-06-27 20:40:13,546 - dbcan.process.process_utils - INFO - filter_overlaps: reduced 432 rows to 286 rows across 274 targets in 0.07s
+2026-06-27 20:40:13,554 - dbcan.process.process_utils - INFO - process_results: filtered overlaps from 432 to 286 rows in 0.08s
+2026-06-27 20:40:13,557 - dbcan.process.process_utils - INFO - process_results: wrote filtered results to dbCAN3/GCA_000151295.1/dbCAN_hmm_results.tsv
+2026-06-27 20:40:13,569 - root - INFO - HMMER dbCAN done
+2026-06-27 20:40:13,570 - root - INFO - pyhmmer vs dbCAN-sub-HMM...
+2026-06-27 20:40:13,570 - dbcan.annotation.pyhmmer_search - INFO - Starting PyHMMERDBCANSUBProcessor.run()
+2026-06-27 20:40:13,571 - dbcan.utils.memory_monitor - INFO - Memory status [Before HMM search]: RSS=683.6MB, Available=183426.3MB, Usage=4.2%
+2026-06-27 20:40:13,571 - dbcan.annotation.pyhmmer_search - INFO - Running HMM search: hmm=dbCAN-sub.hmm input=uniInput.faa out=dbCANsub_hmm_raw.tsv evalue=1e-15 cov=0.35 cpus=36
+2026-06-27 20:41:28,286 - dbcan.annotation.pyhmmer_search - INFO - Using fixed HMMER Z=53411 for dbCAN-sub.hmm
+2026-06-27 20:41:28,287 - dbcan.annotation.pyhmmer_search - INFO - Input size: 9.3MB, HMM size: 4894.7MB, Available: 183426.3MB, large_mode=False, preload_targets=True, preload_hmms=True, force_batching=False, csv_buffer_size=5000, retry=0/3
+2026-06-27 20:41:28,291 - dbcan.annotation.pyhmmer_search - INFO - Pre-loading all HMMs into memory for speed...
+2026-06-27 20:41:28,291 - dbcan.annotation.pyhmmer_search - INFO - Estimated HMM memory: 24473.3MB
+2026-06-27 20:42:43,531 - dbcan.annotation.pyhmmer_search - INFO - Loaded 53411 HMMs into memory.
+2026-06-27 20:48:48,893 - dbcan.utils.memory_monitor - INFO - Memory report [HMM search]: Initial=683.6MB, Current=3322.7MB, Peak=3322.7MB (After HMM search), Increase=2639.2MB, Usage=5.5%, Checkpoints=1, Elapsed=515.3s
+2026-06-27 20:48:48,893 - dbcan.annotation.pyhmmer_search - INFO - dbCAN-sub.hmm search completed. Hits: 17915, Sequences: 0, Batches: 0, Time: 515.32s, Retries: 0, Memory warnings: 0
+2026-06-27 20:48:48,928 - dbcan.process.process_utils - INFO - process_results loaded 17915 hits from temp file dbCAN3/GCA_000151295.1/dbCANsub_hmm_raw.tsv.raw.tsv in 0.03s
+2026-06-27 20:48:48,941 - dbcan.process.process_utils - INFO - filter_overlaps: processing 17915 rows across 304 targets (avg 58.9 hits/target)
+2026-06-27 20:48:50,069 - dbcan.process.process_utils - INFO - filter_overlaps: reduced 17915 rows to 322 rows across 304 targets in 1.13s
+2026-06-27 20:48:50,079 - dbcan.process.process_utils - INFO - process_results: filtered overlaps from 17915 to 322 rows in 1.14s
+2026-06-27 20:48:50,082 - dbcan.process.process_utils - INFO - process_results: wrote filtered results to dbCAN3/GCA_000151295.1/dbCANsub_hmm_raw.tsv
+2026-06-27 20:48:50,440 - dbcan.annotation.pyhmmer_search - INFO - HMM search completed successfully
+2026-06-27 20:48:50,440 - dbcan.annotation.pyhmmer_search - INFO - Calling process_dbcan_sub() to process results
+2026-06-27 20:48:50,440 - dbcan.process.process_dbcan_sub - INFO - Starting dbCAN-sub processing. Input: dbCAN3/GCA_000151295.1/dbCANsub_hmm_raw.tsv, Output: dbCAN3/GCA_000151295.1/dbCANsub_hmm_results.tsv
+2026-06-27 20:48:50,440 - dbcan.process.process_dbcan_sub - INFO - DBCAN_SUB_COLUMN_NAMES found: 14 columns: ['Subfam Name', 'Subfam Composition', 'Subfam EC', 'Substrate', 'HMM Length']...
+2026-06-27 20:48:50,546 - dbcan.process.process_dbcan_sub - INFO - Successfully processed dbCAN-sub results (322 entries) -> dbCANsub_hmm_results.tsv
+2026-06-27 20:48:50,546 - dbcan.process.process_dbcan_sub - INFO - Output file exists: dbCAN3/GCA_000151295.1/dbCANsub_hmm_results.tsv (size: 35037 bytes)
+2026-06-27 20:48:50,546 - dbcan.annotation.pyhmmer_search - INFO - PyHMMERDBCANSUBProcessor.run() completed
+2026-06-27 20:48:50,546 - root - INFO - dbCAN-sub HMM done
+2026-06-27 20:48:50,546 - root - INFO - generate overview of CAZymes...
+2026-06-27 20:48:50,562 - dbcan.IO.OverviewGenerator - INFO - Loaded 1190 rows from diamond results
+2026-06-27 20:48:50,565 - dbcan.IO.OverviewGenerator - INFO - Loaded 322 rows from dbcan_sub results
+2026-06-27 20:48:50,567 - dbcan.IO.OverviewGenerator - INFO - Loaded 286 rows from dbcan_hmm results
+2026-06-27 20:48:50,839 - dbcan.IO.OverviewGenerator - INFO - Aggregated overview saved to: dbCAN3/GCA_000151295.1/overview.tsv
+2026-06-27 20:48:50,843 - root - INFO - CAZyme overview generated
+2026-06-27 20:48:50,946 - dbcan.annotation.signalp_tmhmm - INFO - Extracted 299 sequences for topology annotation -> dbCAN3/GCA_000151295.1/topology_input_recommended.faa
+2026-06-27 20:48:50,947 - dbcan.annotation.signalp_tmhmm - INFO - Running SignalP6: signalp6 --fastafile /gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/dbCAN3/GCA_000151295.1/topology_input_recommended.faa --output_dir /gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/dbCAN3/GCA_000151295.1/signalp6_out --mode fast --organism euk --format none --torch_num_threads 36
+2026-06-27 20:50:04,094 - dbcan.annotation.signalp_tmhmm - INFO - SignalP6 finished in 73.15s: dbCAN3/GCA_000151295.1/signalp6_out
+2026-06-27 20:50:04,103 - dbcan.annotation.signalp_tmhmm - INFO - Updated overview with topology predictions
+2026-06-27 20:50:04,103 - root - INFO - SignalP results: dbCAN3/GCA_000151295.1/signalp6_out

@@ -1,0 +1,1478 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: fungi_odb12 (Creation date: 2026-05-22, number of genomes: 144, number of BUSCOs: 1122)
+# Busco id	Status	Sequence	Gene Start	Gene End	Strand	Score	Length	OrthoDB url	Description
+364at4751	Complete	MCFL01000022.1	106863	115909	+	211.8	137	https://v12-1.orthodb.org/?query=364at4751	ribosomal protein
+876at4751	Complete	MCFL01000204.1	19474	20089	+	189.3	166	https://v12-1.orthodb.org/?query=876at4751	vacuolar protein
+916at4751	Duplicated	MCFL01000140.1	48907	49465	+	170.9	155	https://v12-1.orthodb.org/?query=916at4751	mitochondrial protein
+916at4751	Duplicated	MCFL01000164.1	7870	8428	+	170.9	155	https://v12-1.orthodb.org/?query=916at4751	mitochondrial protein
+1235at4751	Duplicated	MCFL01000062.1	53145	53736	+	213.0	183	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+1235at4751	Duplicated	MCFL01000115.1	45605	46196	+	213.0	183	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+3395at4751	Complete	MCFL01000087.1	10	709	+	252.1	175	https://v12-1.orthodb.org/?query=3395at4751	Riboflavin synthase
+4181at4751	Duplicated	MCFL01000101.1	62850	67234	+	1019.7	924	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4181at4751	Duplicated	MCFL01000037.1	234382	242511	+	1032.7	922	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4585at4751	Complete	MCFL01000024.1	173631	169431	-	325.9	266	https://v12-1.orthodb.org/?query=4585at4751	transporter
+5586at4751	Duplicated	MCFL01000061.1	6465	7027	+	230.8	125	https://v12-1.orthodb.org/?query=5586at4751	methionine sulfoxide reductase
+5586at4751	Duplicated	MCFL01000060.1	13264	12613	-	229.9	125	https://v12-1.orthodb.org/?query=5586at4751	methionine sulfoxide reductase
+8559at4751	Duplicated	MCFL01000031.1	177545	184274	+	723.9	444	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+8559at4751	Duplicated	MCFL01000142.1	51975	54329	+	713.2	443	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+10025at4751	Complete	MCFL01000156.1	23524	29703	+	447.1	369	https://v12-1.orthodb.org/?query=10025at4751	transcription factor
+10105at4751	Duplicated	MCFL01000025.1	120063	120566	+	156.2	141	https://v12-1.orthodb.org/?query=10105at4751	multiprotein bridging factor
+10105at4751	Duplicated	MCFL01000337.1	22250	23993	+	151.8	128	https://v12-1.orthodb.org/?query=10105at4751	multiprotein bridging factor
+10282at4751	Missing
+10895at4751	Fragmented	MCFL01000100.1	61228	54398	-	107.2	209	https://v12-1.orthodb.org/?query=10895at4751	mitochondrial distribution and morphology protein 10
+11825at4751	Complete	MCFL01000015.1	138583	139519	+	214.9	263	https://v12-1.orthodb.org/?query=11825at4751	Pyridoxal kinase
+12028at4751	Duplicated	MCFL01000079.1	84276	85461	+	475.9	302	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12028at4751	Duplicated	MCFL01000042.1	98207	99383	+	463.2	302	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12345at4751	Duplicated	MCFL01000011.1	383442	382236	-	420.4	302	https://v12-1.orthodb.org/?query=12345at4751	sphingolipid
+12345at4751	Duplicated	MCFL01000328.1	19924	18699	-	420.4	302	https://v12-1.orthodb.org/?query=12345at4751	sphingolipid
+12412at4751	Complete	MCFL01000034.1	167960	167081	-	263.2	225	https://v12-1.orthodb.org/?query=12412at4751	ribosomal protein
+12489at4751	Duplicated	MCFL01000356.1	17634	13708	-	866.9	626	https://v12-1.orthodb.org/?query=12489at4751	GTPase
+12489at4751	Duplicated	MCFL01000275.1	17984	14051	-	894.8	619	https://v12-1.orthodb.org/?query=12489at4751	GTPase
+12915at4751	Complete	MCFL01000041.1	186693	185845	-	204.0	215	https://v12-1.orthodb.org/?query=12915at4751	methyltransferase
+14010at4751	Duplicated	MCFL01000032.1	24839	25801	+	269.4	158	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14010at4751	Duplicated	MCFL01000321.1	14059	15021	+	269.4	158	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14267at4751	Complete	MCFL01000080.1	44913	43583	-	688.2	411	https://v12-1.orthodb.org/?query=14267at4751	Phosphoglycerate kinase
+15567at4751	Complete	MCFL01000061.1	27068	23408	-	164.9	229	https://v12-1.orthodb.org/?query=15567at4751	6 phosphogluconolactonase
+15592at4751	Complete	MCFL01000042.1	131157	123272	-	1320.1	2002	https://v12-1.orthodb.org/?query=15592at4751	ap-1 accessory protein
+15871at4751	Duplicated	MCFL01000133.1	33411	32061	-	371.4	315	https://v12-1.orthodb.org/?query=15871at4751	initiation factor
+15871at4751	Duplicated	MCFL01000006.1	233080	234430	+	370.7	315	https://v12-1.orthodb.org/?query=15871at4751	initiation factor
+16070at4751	Missing
+16188at4751	Duplicated	MCFL01000014.1	334568	345075	+	540.5	694	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+16188at4751	Duplicated	MCFL01000094.1	42251	44567	+	526.5	673	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+17285at4751	Duplicated	MCFL01000011.1	75289	75619	+	155.9	101	https://v12-1.orthodb.org/?query=17285at4751	cytochrome C oxidase
+17285at4751	Duplicated	MCFL01000139.1	20012	20342	+	155.9	101	https://v12-1.orthodb.org/?query=17285at4751	cytochrome C oxidase
+19843at4751	Duplicated	MCFL01000011.1	483078	482445	-	367.2	206	https://v12-1.orthodb.org/?query=19843at4751	60S ribosomal protein
+19843at4751	Duplicated	MCFL01000271.1	20445	19812	-	367.2	206	https://v12-1.orthodb.org/?query=19843at4751	60S ribosomal protein
+20548at4751	Complete	MCFL01000016.1	57560	56981	-	165.7	134	https://v12-1.orthodb.org/?query=20548at4751	ribosomal protein
+21370at4751	Complete	MCFL01000003.1	178731	178042	-	183.8	139	https://v12-1.orthodb.org/?query=21370at4751	Prefoldin
+21625at4751	Duplicated	MCFL01000029.1	92839	93499	+	204.2	197	https://v12-1.orthodb.org/?query=21625at4751	histone-lysine N-methyltransferase, H3 lysine-79 specific
+21625at4751	Duplicated	MCFL01000144.1	48167	48827	+	204.2	197	https://v12-1.orthodb.org/?query=21625at4751	histone-lysine N-methyltransferase, H3 lysine-79 specific
+22306at4751	Duplicated	MCFL01000035.1	31524	30012	-	814.9	478	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+22306at4751	Duplicated	MCFL01000213.1	20649	19137	-	812.4	478	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+24371at4751	Complete	MCFL01000006.1	202200	197815	-	455.4	388	https://v12-1.orthodb.org/?query=24371at4751	aminopeptidase
+25050at4751	Missing
+27395at4751	Complete	MCFL01000039.1	170215	170505	+	112.4	68	https://v12-1.orthodb.org/?query=27395at4751	Mitochondrial pyruvate carrier
+28580at4751	Missing
+28883at4751	Complete	MCFL01000067.1	67771	66797	-	368.7	303	https://v12-1.orthodb.org/?query=28883at4751	carrier protein
+29111at4751	Complete	MCFL01000001.1	641817	641449	-	89.3	64	https://v12-1.orthodb.org/?query=29111at4751	mitochondrial import inner membrane translocase subunit
+30903at4751	Complete	MCFL01000013.1	23730	22962	-	263.6	207	https://v12-1.orthodb.org/?query=30903at4751	racemase
+31074at4751	Missing
+31812at4751	Duplicated	MCFL01000011.1	119427	120349	+	230.0	217	https://v12-1.orthodb.org/?query=31812at4751	Peroxisomal biogenesis factor
+31812at4751	Duplicated	MCFL01000139.1	58063	58985	+	230.0	217	https://v12-1.orthodb.org/?query=31812at4751	Peroxisomal biogenesis factor
+32154at4751	Fragmented	MCFL01000186.1	12301	12949	+	69.1	83	https://v12-1.orthodb.org/?query=32154at4751	Coiled-coil domain-containing protein
+33613at4751	Complete	MCFL01000038.1	8236	9109	+	372.9	256	https://v12-1.orthodb.org/?query=33613at4751	surfeit locus protein
+35012at4751	Complete	MCFL01000008.1	176983	175240	-	304.3	359	https://v12-1.orthodb.org/?query=35012at4751	DNA polymerase
+35231at4751	Missing
+35315at4751	Complete	MCFL01000033.1	1091	1835	+	128.2	192	https://v12-1.orthodb.org/?query=35315at4751	RWD domain-containing protein
+35796at4751	Complete	MCFL01000080.1	38393	36930	-	545.1	419	https://v12-1.orthodb.org/?query=35796at4751	gamma-glutamyl phosphate reductase
+35882at4751	Complete	MCFL01000076.1	53788	51116	-	1049.5	725	https://v12-1.orthodb.org/?query=35882at4751	ATPase
+35915at4751	Complete	MCFL01000015.1	9590	9980	+	177.5	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+36190at4751	Missing
+36731at4751	Complete	MCFL01000005.1	680551	689548	+	510.5	447	https://v12-1.orthodb.org/?query=36731at4751	s import receptor
+37447at4751	Fragmented	MCFL01000024.1	82411	78125	-	518.3	665	https://v12-1.orthodb.org/?query=37447at4751	rna binding effector protein
+37776at4751	Complete	MCFL01000018.1	418234	419395	+	265.3	235	https://v12-1.orthodb.org/?query=37776at4751	cell cycle control protein
+38017at4751	Fragmented	MCFL01000041.1	117242	117840	+	182.2	165	https://v12-1.orthodb.org/?query=38017at4751	ribonuclease
+39397at4751	Duplicated	MCFL01000015.1	332392	330229	-	302.9	391	https://v12-1.orthodb.org/?query=39397at4751	kri1
+39397at4751	Duplicated	MCFL01000266.1	30474	28299	-	302.8	379	https://v12-1.orthodb.org/?query=39397at4751	kri1
+39851at4751	Duplicated	MCFL01000029.1	148305	149308	+	238.6	234	https://v12-1.orthodb.org/?query=39851at4751	SHY1
+39851at4751	Duplicated	MCFL01000091.1	26688	25675	-	214.2	227	https://v12-1.orthodb.org/?query=39851at4751	SHY1
+39895at4751	Missing
+40677at4751	Duplicated	MCFL01000025.1	141932	139033	-	537.9	533	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+40677at4751	Duplicated	MCFL01000118.1	19367	16494	-	502.0	515	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+41323at4751	Duplicated	MCFL01000392.1	5322	11702	+	341.9	374	https://v12-1.orthodb.org/?query=41323at4751	tRNA dimethylallyltransferase
+41323at4751	Duplicated	MCFL01000016.1	496331	497879	+	340.0	374	https://v12-1.orthodb.org/?query=41323at4751	tRNA dimethylallyltransferase
+42512at4751	Duplicated	MCFL01000033.1	281404	280969	-	104.0	104	https://v12-1.orthodb.org/?query=42512at4751	ribosomal protein
+42512at4751	Duplicated	MCFL01000077.1	7337	6902	-	104.0	104	https://v12-1.orthodb.org/?query=42512at4751	ribosomal protein
+43491at4751	Missing
+44701at4751	Missing
+44704at4751	Complete	MCFL01000081.1	71935	73621	+	749.0	444	https://v12-1.orthodb.org/?query=44704at4751	Phenylalanyl-tRNA synthetase
+45872at4751	Complete	MCFL01000202.1	19723	20194	+	157.0	144	https://v12-1.orthodb.org/?query=45872at4751	Ribosomal protein S8
+46450at4751	Duplicated	MCFL01000031.1	300718	301939	+	342.6	265	https://v12-1.orthodb.org/?query=46450at4751	transporter
+46450at4751	Duplicated	MCFL01000073.1	3284	9972	+	342.2	265	https://v12-1.orthodb.org/?query=46450at4751	transporter
+46536at4751	Duplicated	MCFL01000314.1	16891	18261	+	396.3	388	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+46536at4751	Duplicated	MCFL01000395.1	14149	15519	+	396.3	388	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+46536at4751	Duplicated	MCFL01000004.1	997030	995756	-	393.1	379	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+47292at4751	Missing
+47770at4751	Complete	MCFL01000073.1	57921	58526	+	229.0	170	https://v12-1.orthodb.org/?query=47770at4751	ATP synthase
+47832at4751	Duplicated	MCFL01000001.1	1074739	1073144	-	514.8	407	https://v12-1.orthodb.org/?query=47832at4751	membrane protein
+47832at4751	Duplicated	MCFL01000088.1	19545	17950	-	512.5	407	https://v12-1.orthodb.org/?query=47832at4751	membrane protein
+48151at4751	Duplicated	MCFL01000033.1	302014	302550	+	164.1	110	https://v12-1.orthodb.org/?query=48151at4751	Cytochrome B-c1 complex subunit 7
+48151at4751	Duplicated	MCFL01000077.1	27818	28354	+	164.1	110	https://v12-1.orthodb.org/?query=48151at4751	Cytochrome B-c1 complex subunit 7
+49019at4751	Duplicated	MCFL01000006.1	254089	252974	-	375.9	272	https://v12-1.orthodb.org/?query=49019at4751	Peroxisomal membrane protein
+49019at4751	Duplicated	MCFL01000133.1	41650	40547	-	375.9	272	https://v12-1.orthodb.org/?query=49019at4751	Peroxisomal membrane protein
+49102at4751	Missing
+49222at4751	Complete	MCFL01000049.1	57987	56209	-	633.6	469	https://v12-1.orthodb.org/?query=49222at4751	Imidazole glycerol phosphate synthase
+50140at4751	Complete	MCFL01000003.1	1015228	1014832	-	91.5	64	https://v12-1.orthodb.org/?query=50140at4751	ribosomal protein
+50885at4751	Missing
+51884at4751	Complete	MCFL01000005.1	558089	558895	+	99.4	153	https://v12-1.orthodb.org/?query=51884at4751	protein OPI10
+52828at4751	Duplicated	MCFL01000171.1	16665	19697	+	775.1	804	https://v12-1.orthodb.org/?query=52828at4751	importin
+52828at4751	Duplicated	MCFL01000028.1	205432	208465	+	755.6	804	https://v12-1.orthodb.org/?query=52828at4751	importin
+53333at4751	Missing
+53662at4751	Missing
+53861at4751	Complete	MCFL01000003.1	461321	462146	+	231.7	175	https://v12-1.orthodb.org/?query=53861at4751	protein
+55375at4751	Missing
+55498at4751	Duplicated	MCFL01000037.1	233876	220547	-	262.2	254	https://v12-1.orthodb.org/?query=55498at4751	Mitochondrial protein
+55498at4751	Duplicated	MCFL01000101.1	56557	55172	-	269.0	251	https://v12-1.orthodb.org/?query=55498at4751	Mitochondrial protein
+56070at4751	Missing
+56132at4751	Duplicated	MCFL01000145.1	24239	27421	+	273.1	212	https://v12-1.orthodb.org/?query=56132at4751	Mitochondrial carrier
+56132at4751	Duplicated	MCFL01000002.1	440117	443319	+	272.9	212	https://v12-1.orthodb.org/?query=56132at4751	Mitochondrial carrier
+56715at4751	Missing
+57410at4751	Duplicated	MCFL01000033.1	299923	300564	+	102.2	98	https://v12-1.orthodb.org/?query=57410at4751	cytochrome c oxidase
+57410at4751	Duplicated	MCFL01000077.1	25733	26376	+	102.2	98	https://v12-1.orthodb.org/?query=57410at4751	cytochrome c oxidase
+57719at4751	Duplicated	MCFL01000118.1	13709	14804	+	229.6	247	https://v12-1.orthodb.org/?query=57719at4751	Ubiquinone biosynthesis
+57719at4751	Duplicated	MCFL01000025.1	136111	137299	+	229.5	247	https://v12-1.orthodb.org/?query=57719at4751	Ubiquinone biosynthesis
+58845at4751	Duplicated	MCFL01000010.1	569518	570373	+	192.4	171	https://v12-1.orthodb.org/?query=58845at4751	ribosomal protein
+58845at4751	Duplicated	MCFL01000425.1	7811	8657	+	192.4	171	https://v12-1.orthodb.org/?query=58845at4751	ribosomal protein
+59206at4751	Complete	MCFL01000004.1	548144	545039	-	516.7	584	https://v12-1.orthodb.org/?query=59206at4751	nucleolar protein
+59534at4751	Duplicated	MCFL01000155.1	55422	52092	-	1328.1	992	https://v12-1.orthodb.org/?query=59534at4751	FACT complex subunit
+59534at4751	Duplicated	MCFL01000005.1	157149	153831	-	1327.8	992	https://v12-1.orthodb.org/?query=59534at4751	FACT complex subunit
+59596at4751	Complete	MCFL01000054.1	71309	70253	-	124.2	129	https://v12-1.orthodb.org/?query=59596at4751	U3 small nucleolar RNA-associated protein
+60002at4751	Missing
+60684at4751	Duplicated	MCFL01000013.1	493611	501456	+	454.1	345	https://v12-1.orthodb.org/?query=60684at4751	translation machinery-associated protein
+60684at4751	Duplicated	MCFL01000203.1	938	9620	+	447.6	345	https://v12-1.orthodb.org/?query=60684at4751	translation machinery-associated protein
+60826at4751	Fragmented	MCFL01000039.1	121405	120083	-	203.9	249	https://v12-1.orthodb.org/?query=60826at4751	UPF0662 protein
+60859at4751	Missing
+61350at4751	Fragmented	MCFL01000072.1	65593	66443	+	131.2	197	https://v12-1.orthodb.org/?query=61350at4751	Eukaryotic translation initiation factor 3
+61355at4751	Complete	MCFL01000033.1	228809	229394	+	148.8	137	https://v12-1.orthodb.org/?query=61355at4751	Mitochondrial import receptor subunit
+61363at4751	Duplicated	MCFL01000015.1	207931	209748	+	288.4	439	https://v12-1.orthodb.org/?query=61363at4751	Nca2
+61363at4751	Duplicated	MCFL01000166.1	28664	33035	+	273.8	407	https://v12-1.orthodb.org/?query=61363at4751	Nca2
+62393at4751	Missing
+62481at4751	Duplicated	MCFL01000066.1	113330	114405	+	335.7	252	https://v12-1.orthodb.org/?query=62481at4751	ribosomal protein
+62481at4751	Duplicated	MCFL01000172.1	10670	9595	-	335.7	252	https://v12-1.orthodb.org/?query=62481at4751	ribosomal protein
+62481at4751	Duplicated	MCFL01000377.1	12936	6087	-	334.6	252	https://v12-1.orthodb.org/?query=62481at4751	ribosomal protein
+62914at4751	Duplicated	MCFL01000187.1	6824	3794	-	1310.0	825	https://v12-1.orthodb.org/?query=62914at4751	glycine dehydrogenase 
+62914at4751	Duplicated	MCFL01000011.1	33978	37008	+	1308.1	825	https://v12-1.orthodb.org/?query=62914at4751	glycine dehydrogenase 
+63536at4751	Complete	MCFL01000203.1	21492	22234	+	218.8	204	https://v12-1.orthodb.org/?query=63536at4751	maf-like protein
+64743at4751	Missing
+64866at4751	Missing
+65536at4751	Complete	MCFL01000007.1	583090	584688	+	195.8	280	https://v12-1.orthodb.org/?query=65536at4751	tRNA methyltransferase
+65678at4751	Complete	MCFL01000024.1	88652	85093	-	358.0	298	https://v12-1.orthodb.org/?query=65678at4751	IRE1
+66731at4751	Duplicated	MCFL01000235.1	12613	10722	-	570.8	436	https://v12-1.orthodb.org/?query=66731at4751	Patatin-like phospholipase domain-containing protein -like protein
+66731at4751	Duplicated	MCFL01000044.1	106721	100048	-	564.3	436	https://v12-1.orthodb.org/?query=66731at4751	Patatin-like phospholipase domain-containing protein -like protein
+67177at4751	Missing
+67225at4751	Duplicated	MCFL01000395.1	9284	10602	+	259.5	213	https://v12-1.orthodb.org/?query=67225at4751	pre-mRNA-splicing factor cwc2
+67225at4751	Duplicated	MCFL01000314.1	12351	13309	+	246.4	213	https://v12-1.orthodb.org/?query=67225at4751	pre-mRNA-splicing factor cwc2
+68569at4751	Missing
+68744at4751	Missing
+68958at4751	Duplicated	MCFL01000002.1	494977	499330	+	135.0	152	https://v12-1.orthodb.org/?query=68958at4751	Protein sum2
+68958at4751	Duplicated	MCFL01000284.1	17248	18418	+	126.7	152	https://v12-1.orthodb.org/?query=68958at4751	Protein sum2
+70278at4751	Missing
+93030at4751	Complete	MCFL01000035.1	285176	285673	+	170.4	128	https://v12-1.orthodb.org/?query=93030at4751	Pre-mRNA-splicing factor
+93102at4751	Duplicated	MCFL01000008.1	474778	476449	+	868.0	493	https://v12-1.orthodb.org/?query=93102at4751	Prolyl-tRNA synthetase
+93102at4751	Duplicated	MCFL01000184.1	931	2602	+	867.8	493	https://v12-1.orthodb.org/?query=93102at4751	Prolyl-tRNA synthetase
+93154at4751	Duplicated	MCFL01000001.1	769396	770362	+	436.0	265	https://v12-1.orthodb.org/?query=93154at4751	thymidylate synthase
+93154at4751	Duplicated	MCFL01000078.1	90776	91742	+	435.9	265	https://v12-1.orthodb.org/?query=93154at4751	thymidylate synthase
+93174at4751	Complete	MCFL01000001.1	331856	335641	+	287.1	212	https://v12-1.orthodb.org/?query=93174at4751	methyltransferase
+93183at4751	Complete	MCFL01000006.1	79731	86384	+	603.7	341	https://v12-1.orthodb.org/?query=93183at4751	E1 component alpha subunit of pyruvate dehydrogenase
+93185at4751	Complete	MCFL01000057.1	32982	33858	+	134.5	103	https://v12-1.orthodb.org/?query=93185at4751	acetyltransferase
+93194at4751	Duplicated	MCFL01000010.1	173177	164931	-	165.7	112	https://v12-1.orthodb.org/?query=93194at4751	ribosomal protein
+93194at4751	Duplicated	MCFL01000130.1	64641	60736	-	164.9	110	https://v12-1.orthodb.org/?query=93194at4751	ribosomal protein
+93210at4751	Duplicated	MCFL01000014.1	313037	312128	-	324.1	212	https://v12-1.orthodb.org/?query=93210at4751	isopentenyl-diphosphate Delta-isomerase
+93210at4751	Duplicated	MCFL01000094.1	22573	21667	-	314.6	212	https://v12-1.orthodb.org/?query=93210at4751	isopentenyl-diphosphate Delta-isomerase
+93213at4751	Complete	MCFL01000037.1	269051	268546	-	252.2	132	https://v12-1.orthodb.org/?query=93213at4751	thioredoxin-like protein
+93237at4751	Duplicated	MCFL01000024.1	105807	105431	-	124.7	95	https://v12-1.orthodb.org/?query=93237at4751	elongin C
+93237at4751	Duplicated	MCFL01000292.1	19933	19547	-	124.7	95	https://v12-1.orthodb.org/?query=93237at4751	elongin C
+93256at4751	Duplicated	MCFL01000163.1	27325	28376	+	304.8	210	https://v12-1.orthodb.org/?query=93256at4751	DOLICHOL-PHOSPHATE MANNOSYLTRANSFERASE
+93256at4751	Duplicated	MCFL01000002.1	1191212	1192257	+	287.3	210	https://v12-1.orthodb.org/?query=93256at4751	DOLICHOL-PHOSPHATE MANNOSYLTRANSFERASE
+93350at4751	Duplicated	MCFL01000021.1	142544	141926	-	241.2	140	https://v12-1.orthodb.org/?query=93350at4751	ribosomal protein
+93350at4751	Duplicated	MCFL01000070.1	19183	18565	-	241.2	140	https://v12-1.orthodb.org/?query=93350at4751	ribosomal protein
+93354at4751	Complete	MCFL01000004.1	548647	549571	+	303.6	187	https://v12-1.orthodb.org/?query=93354at4751	Proteasome subunit
+93432at4751	Duplicated	MCFL01000025.1	97268	98918	+	640.4	452	https://v12-1.orthodb.org/?query=93432at4751	Ribosome biogenesis protein
+93432at4751	Duplicated	MCFL01000337.1	782	2429	+	632.3	435	https://v12-1.orthodb.org/?query=93432at4751	Ribosome biogenesis protein
+93468at4751	Complete	MCFL01000049.1	86650	88795	+	561.9	575	https://v12-1.orthodb.org/?query=93468at4751	spindle pole body component
+93506at4751	Complete	MCFL01000019.1	204908	205421	+	198.6	140	https://v12-1.orthodb.org/?query=93506at4751	acetyltransferase
+93740at4751	Complete	MCFL01000013.1	158839	158005	-	263.9	144	https://v12-1.orthodb.org/?query=93740at4751	ribosomal protein
+93745at4751	Missing
+93804at4751	Duplicated	MCFL01000004.1	923656	930285	+	232.1	248	https://v12-1.orthodb.org/?query=93804at4751	Geranylgeranyl transferase type-2 subunit alpha
+93804at4751	Duplicated	MCFL01000197.1	27964	29167	+	229.1	248	https://v12-1.orthodb.org/?query=93804at4751	Geranylgeranyl transferase type-2 subunit alpha
+93854at4751	Missing
+93865at4751	Missing
+93867at4751	Duplicated	MCFL01000191.1	41809	40968	-	193.9	111	https://v12-1.orthodb.org/?query=93867at4751	ribosomal protein
+93867at4751	Duplicated	MCFL01000034.1	78200	69205	-	178.0	109	https://v12-1.orthodb.org/?query=93867at4751	ribosomal protein
+93881at4751	Duplicated	MCFL01000104.1	19253	18442	-	189.8	159	https://v12-1.orthodb.org/?query=93881at4751	Csl4
+93881at4751	Duplicated	MCFL01000006.1	565035	564235	-	180.3	155	https://v12-1.orthodb.org/?query=93881at4751	Csl4
+93888at4751	Complete	MCFL01000006.1	121435	122788	+	570.6	404	https://v12-1.orthodb.org/?query=93888at4751	UDP-N-acetylglucosamine pyrophosphorylase
+93915at4751	Complete	MCFL01000013.1	245204	250117	+	381.0	333	https://v12-1.orthodb.org/?query=93915at4751	Oxidoreductin
+93938at4751	Duplicated	MCFL01000049.1	160069	158599	-	452.3	393	https://v12-1.orthodb.org/?query=93938at4751	Farnesyltransferase beta subunit
+93938at4751	Duplicated	MCFL01000014.1	505277	506747	+	452.0	393	https://v12-1.orthodb.org/?query=93938at4751	Farnesyltransferase beta subunit
+93943at4751	Duplicated	MCFL01000232.1	29388	28052	-	234.4	260	https://v12-1.orthodb.org/?query=93943at4751	checkpoint protein
+93943at4751	Duplicated	MCFL01000004.1	821414	817755	-	233.9	260	https://v12-1.orthodb.org/?query=93943at4751	checkpoint protein
+93993at4751	Duplicated	MCFL01000052.1	159692	160337	+	149.8	167	https://v12-1.orthodb.org/?query=93993at4751	UDP-N-acetylglucosamine transferase subunit alg13
+93993at4751	Duplicated	MCFL01000061.1	68561	67916	-	148.8	167	https://v12-1.orthodb.org/?query=93993at4751	UDP-N-acetylglucosamine transferase subunit alg13
+94016at4751	Complete	MCFL01000045.1	110359	111194	+	439.2	228	https://v12-1.orthodb.org/?query=94016at4751	translation initiation factor
+94035at4751	Complete	MCFL01000002.1	181956	178180	-	972.0	579	https://v12-1.orthodb.org/?query=94035at4751	Oligosaccharyl transferase subunit STT3
+94086at4751	Missing
+94226at4751	Complete	MCFL01000057.1	78392	79192	+	270.5	185	https://v12-1.orthodb.org/?query=94226at4751	Protein rer1
+94241at4751	Duplicated	MCFL01000182.1	26995	25817	-	428.3	299	https://v12-1.orthodb.org/?query=94241at4751	26s proteasome regulatory subunit
+94241at4751	Duplicated	MCFL01000037.1	84714	83536	-	428.2	299	https://v12-1.orthodb.org/?query=94241at4751	26s proteasome regulatory subunit
+94310at4751	Complete	MCFL01000033.1	124388	125918	+	868.7	432	https://v12-1.orthodb.org/?query=94310at4751	Adenosylhomocysteinase
+94330at4751	Complete	MCFL01000012.1	270163	271412	+	506.0	287	https://v12-1.orthodb.org/?query=94330at4751	60s ribosomal protein l5
+94367at4751	Complete	MCFL01000003.1	339777	340708	+	236.4	190	https://v12-1.orthodb.org/?query=94367at4751	DNA-directed RNA polymerase
+94405at4751	Duplicated	MCFL01000111.1	68241	64222	-	307.2	382	https://v12-1.orthodb.org/?query=94405at4751	Transcription factor
+94405at4751	Duplicated	MCFL01000021.1	326751	322747	-	306.5	382	https://v12-1.orthodb.org/?query=94405at4751	Transcription factor
+94518at4751	Complete	MCFL01000033.1	129867	129332	-	129.4	92	https://v12-1.orthodb.org/?query=94518at4751	ribosomal protein
+94528at4751	Duplicated	MCFL01000086.1	83924	83007	-	345.8	221	https://v12-1.orthodb.org/?query=94528at4751	CCR4-NOT transcription complex subunit
+94528at4751	Duplicated	MCFL01000294.1	17510	16594	-	345.8	221	https://v12-1.orthodb.org/?query=94528at4751	CCR4-NOT transcription complex subunit
+94533at4751	Missing
+94591at4751	Complete	MCFL01000001.1	1241492	1240595	-	206.3	170	https://v12-1.orthodb.org/?query=94591at4751	DNA repair protein
+94628at4751	Missing
+94695at4751	Duplicated	MCFL01000150.1	19088	17223	-	707.2	454	https://v12-1.orthodb.org/?query=94695at4751	T-complex protein 1 subunit theta
+94695at4751	Duplicated	MCFL01000128.1	21853	20001	-	706.6	454	https://v12-1.orthodb.org/?query=94695at4751	T-complex protein 1 subunit theta
+94744at4751	Duplicated	MCFL01000270.1	12794	21527	+	512.2	435	https://v12-1.orthodb.org/?query=94744at4751	atp-dependent rrna helicase
+94744at4751	Duplicated	MCFL01000036.1	234666	238808	+	504.2	435	https://v12-1.orthodb.org/?query=94744at4751	atp-dependent rrna helicase
+94750at4751	Complete	MCFL01000020.1	70835	69146	-	342.8	279	https://v12-1.orthodb.org/?query=94750at4751	Cytosolic Fe-S cluster assembly factor
+94760at4751	Duplicated	MCFL01000214.1	286	1462	+	515.8	334	https://v12-1.orthodb.org/?query=94760at4751	tyrosyl-tRNA synthetase
+94760at4751	Duplicated	MCFL01000013.1	87501	88675	+	506.8	334	https://v12-1.orthodb.org/?query=94760at4751	tyrosyl-tRNA synthetase
+94795at4751	Complete	MCFL01000007.1	213483	215236	+	228.8	325	https://v12-1.orthodb.org/?query=94795at4751	CDC37
+94833at4751	Complete	MCFL01000023.1	364764	360291	-	661.0	389	https://v12-1.orthodb.org/?query=94833at4751	endonuclease
+94835at4751	Complete	MCFL01000001.1	19484	22784	+	1662.4	996	https://v12-1.orthodb.org/?query=94835at4751	isoleucyl-trna synthetase
+94866at4751	Complete	MCFL01000001.1	291937	290995	-	312.6	233	https://v12-1.orthodb.org/?query=94866at4751	Rrp4
+94908at4751	Complete	MCFL01000019.1	251488	244685	-	445.3	551	https://v12-1.orthodb.org/?query=94908at4751	ribonuclease P/MRP protein subunit
+95013at4751	Missing
+95035at4751	Fragmented	MCFL01000122.1	26451	20763	-	320.2	318	https://v12-1.orthodb.org/?query=95035at4751	Condensin complex subunit
+95078at4751	Missing
+95130at4751	Duplicated	MCFL01000196.1	10868	8030	-	352.9	286	https://v12-1.orthodb.org/?query=95130at4751	translation initiation factor
+95130at4751	Duplicated	MCFL01000005.1	725815	717559	-	328.2	262	https://v12-1.orthodb.org/?query=95130at4751	translation initiation factor
+95193at4751	Complete	MCFL01000054.1	43130	42674	-	180.0	102	https://v12-1.orthodb.org/?query=95193at4751	40S ribosomal protein
+95287at4751	Complete	MCFL01000006.1	126990	126282	-	229.1	207	https://v12-1.orthodb.org/?query=95287at4751	endoplasmic reticulum vesicle protein
+95315at4751	Complete	MCFL01000014.1	414023	412869	-	197.5	259	https://v12-1.orthodb.org/?query=95315at4751	Cyclin
+95394at4751	Missing
+95397at4751	Complete	MCFL01000013.1	35709	39300	+	102.4	160	https://v12-1.orthodb.org/?query=95397at4751	Enhancer of polycomb-like protein
+95497at4751	Complete	MCFL01000073.1	63708	58977	-	324.7	194	https://v12-1.orthodb.org/?query=95497at4751	pre-rrna-processing protein pno1
+95581at4751	Complete	MCFL01000032.1	295911	289520	-	448.4	647	https://v12-1.orthodb.org/?query=95581at4751	chromosome transmission fidelity protein 18
+95599at4751	Complete	MCFL01000009.1	445081	442573	-	974.4	734	https://v12-1.orthodb.org/?query=95599at4751	Periodic tryptophan protein
+95609at4751	Duplicated	MCFL01000003.1	1062269	1063144	+	179.8	212	https://v12-1.orthodb.org/?query=95609at4751	Protein AF-9
+95609at4751	Duplicated	MCFL01000138.1	31386	32196	+	176.6	203	https://v12-1.orthodb.org/?query=95609at4751	Protein AF-9
+95689at4751	Duplicated	MCFL01000372.1	1852	2922	+	456.2	319	https://v12-1.orthodb.org/?query=95689at4751	Very-long-chain 3-oxoacyl-CoA reductase
+95689at4751	Duplicated	MCFL01000005.1	63835	64911	+	456.0	319	https://v12-1.orthodb.org/?query=95689at4751	Very-long-chain 3-oxoacyl-CoA reductase
+95898at4751	Duplicated	MCFL01000060.1	27572	28661	+	428.1	249	https://v12-1.orthodb.org/?query=95898at4751	dimethyladenosine transferase
+95898at4751	Duplicated	MCFL01000346.1	8496	9585	+	428.1	249	https://v12-1.orthodb.org/?query=95898at4751	dimethyladenosine transferase
+95969at4751	Duplicated	MCFL01000174.1	23193	24966	+	425.3	397	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95969at4751	Duplicated	MCFL01000003.1	494353	496121	+	409.4	397	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95982at4751	Missing
+96168at4751	Complete	MCFL01000020.1	32388	31555	-	371.2	204	https://v12-1.orthodb.org/?query=96168at4751	Ribosomal protein S3
+96178at4751	Complete	MCFL01000002.1	987965	977453	-	280.2	198	https://v12-1.orthodb.org/?query=96178at4751	Yip1
+96208at4751	Complete	MCFL01000045.1	7140	15017	+	373.0	302	https://v12-1.orthodb.org/?query=96208at4751	Vacuolar protein sorting-associated protein
+96260at4751	Complete	MCFL01000162.1	22231	23650	+	763.8	386	https://v12-1.orthodb.org/?query=96260at4751	CBF5
+96321at4751	Duplicated	MCFL01000060.1	24375	21336	-	1171.9	888	https://v12-1.orthodb.org/?query=96321at4751	coatomer, beta subunit
+96321at4751	Duplicated	MCFL01000346.1	5270	2231	-	1172.0	882	https://v12-1.orthodb.org/?query=96321at4751	coatomer, beta subunit
+96424at4751	Missing
+96451at4751	Missing
+96457at4751	Complete	MCFL01000031.1	127986	128751	+	331.4	231	https://v12-1.orthodb.org/?query=96457at4751	ribosome maturation protein
+96471at4751	Duplicated	MCFL01000136.1	63016	63443	+	187.9	108	https://v12-1.orthodb.org/?query=96471at4751	2Fe-2S iron-sulfur cluster binding protein domain protein
+96471at4751	Duplicated	MCFL01000025.1	280663	280164	-	187.2	108	https://v12-1.orthodb.org/?query=96471at4751	2Fe-2S iron-sulfur cluster binding protein domain protein
+96471at4751	Duplicated	MCFL01000206.1	18521	18022	-	187.2	108	https://v12-1.orthodb.org/?query=96471at4751	2Fe-2S iron-sulfur cluster binding protein domain protein
+96522at4751	Duplicated	MCFL01000138.1	57879	56208	-	391.9	383	https://v12-1.orthodb.org/?query=96522at4751	V-ATPase subunit H
+96522at4751	Duplicated	MCFL01000003.1	1088827	1087139	-	390.2	383	https://v12-1.orthodb.org/?query=96522at4751	V-ATPase subunit H
+96545at4751	Duplicated	MCFL01000443.1	8295	12185	+	272.7	256	https://v12-1.orthodb.org/?query=96545at4751	SPT3
+96545at4751	Duplicated	MCFL01000049.1	110730	114621	+	275.7	254	https://v12-1.orthodb.org/?query=96545at4751	SPT3
+96616at4751	Duplicated	MCFL01000013.1	261735	260516	-	332.3	263	https://v12-1.orthodb.org/?query=96616at4751	vacuolar sorting protein
+96616at4751	Duplicated	MCFL01000288.1	13356	12093	-	332.1	263	https://v12-1.orthodb.org/?query=96616at4751	vacuolar sorting protein
+96622at4751	Duplicated	MCFL01000435.1	7468	4346	-	411.7	336	https://v12-1.orthodb.org/?query=96622at4751	SUA5
+96622at4751	Duplicated	MCFL01000275.1	23624	20514	-	411.0	336	https://v12-1.orthodb.org/?query=96622at4751	SUA5
+96632at4751	Complete	MCFL01000023.1	298455	299151	+	130.5	105	https://v12-1.orthodb.org/?query=96632at4751	Transcription initiation factor
+96817at4751	Duplicated	MCFL01000003.1	301249	290571	-	1016.2	675	https://v12-1.orthodb.org/?query=96817at4751	dna replication licensing factor
+96817at4751	Duplicated	MCFL01000223.1	10849	3040	-	1013.0	646	https://v12-1.orthodb.org/?query=96817at4751	dna replication licensing factor
+96853at4751	Complete	MCFL01000003.1	593302	594342	+	324.6	216	https://v12-1.orthodb.org/?query=96853at4751	proteasome
+97070at4751	Complete	MCFL01000065.1	20762	20171	-	221.5	115	https://v12-1.orthodb.org/?query=97070at4751	ribosomal protein
+97101at4751	Missing
+97160at4751	Duplicated	MCFL01000005.1	877850	879209	+	290.6	147	https://v12-1.orthodb.org/?query=97160at4751	ribosomal protein
+97160at4751	Duplicated	MCFL01000053.1	143293	141930	-	290.6	147	https://v12-1.orthodb.org/?query=97160at4751	ribosomal protein
+97226at4751	Complete	MCFL01000015.1	382706	384906	+	564.5	586	https://v12-1.orthodb.org/?query=97226at4751	translocation protein
+97428at4751	Complete	MCFL01000033.1	220348	218775	-	605.4	390	https://v12-1.orthodb.org/?query=97428at4751	Signal recognition particle
+97437at4751	Duplicated	MCFL01000328.1	23255	21986	-	141.4	179	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97437at4751	Duplicated	MCFL01000011.1	386772	385514	-	141.1	179	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97448at4751	Duplicated	MCFL01000098.1	51211	61164	+	423.1	456	https://v12-1.orthodb.org/?query=97448at4751	WD repeat protein
+97448at4751	Duplicated	MCFL01000218.1	26172	27929	+	422.6	453	https://v12-1.orthodb.org/?query=97448at4751	WD repeat protein
+97451at4751	Complete	MCFL01000049.1	75489	76362	+	305.4	267	https://v12-1.orthodb.org/?query=97451at4751	exoribonuclease
+97532at4751	Complete	MCFL01000032.1	174628	169360	-	799.3	518	https://v12-1.orthodb.org/?query=97532at4751	phosphoacetylglucosamine Mutase
+97612at4751	Missing
+97690at4751	Duplicated	MCFL01000056.1	11148	11698	+	102.5	82	https://v12-1.orthodb.org/?query=97690at4751	translation machinery-associated protein
+97690at4751	Duplicated	MCFL01000185.1	4148	4697	+	102.5	82	https://v12-1.orthodb.org/?query=97690at4751	translation machinery-associated protein
+97882at4751	Complete	MCFL01000017.1	21720	20385	-	295.6	279	https://v12-1.orthodb.org/?query=97882at4751	translation initiation factor
+97987at4751	Missing
+97989at4751	Complete	MCFL01000014.1	108428	107764	-	279.2	175	https://v12-1.orthodb.org/?query=97989at4751	small nucleolar ribonucleoprotein U3
+98048at4751	Missing
+98082at4751	Complete	MCFL01000002.1	520945	521500	+	64.2	65	https://v12-1.orthodb.org/?query=98082at4751	U6 snRNA-associated Sm-like protein
+98098at4751	Duplicated	MCFL01000097.1	18896	17477	-	878.3	438	https://v12-1.orthodb.org/?query=98098at4751	Translation initiation factor
+98098at4751	Duplicated	MCFL01000314.1	751	2160	+	852.3	437	https://v12-1.orthodb.org/?query=98098at4751	Translation initiation factor
+98312at4751	Duplicated	MCFL01000018.1	205944	215257	+	277.6	171	https://v12-1.orthodb.org/?query=98312at4751	ribosomal protein
+98312at4751	Duplicated	MCFL01000208.1	4533	5530	+	274.2	168	https://v12-1.orthodb.org/?query=98312at4751	ribosomal protein
+98360at4751	Complete	MCFL01000002.1	720723	719736	-	300.1	267	https://v12-1.orthodb.org/?query=98360at4751	ATP-dependent(S)-NAD(P)H-hydrate dehydratase
+98366at4751	Duplicated	MCFL01000174.1	41380	43180	+	343.7	444	https://v12-1.orthodb.org/?query=98366at4751	Origin recognition complex subunit
+98366at4751	Duplicated	MCFL01000003.1	512655	514410	+	344.8	440	https://v12-1.orthodb.org/?query=98366at4751	Origin recognition complex subunit
+98448at4751	Complete	MCFL01000001.1	212626	214385	+	716.1	489	https://v12-1.orthodb.org/?query=98448at4751	Asparaginyl-tRNA synthetase
+98471at4751	Complete	MCFL01000012.1	64910	64333	-	200.5	120	https://v12-1.orthodb.org/?query=98471at4751	ribosomal protein
+98577at4751	Complete	MCFL01000039.1	155736	159585	+	1427.2	1154	https://v12-1.orthodb.org/?query=98577at4751	Pre-mRNA-splicing factor
+98581at4751	Complete	MCFL01000056.1	45474	44555	-	116.8	121	https://v12-1.orthodb.org/?query=98581at4751	Ribonuclease P
+98856at4751	Complete	MCFL01000223.1	32309	31445	-	208.5	226	https://v12-1.orthodb.org/?query=98856at4751	rRNA processing protein
+98863at4751	Duplicated	MCFL01000025.1	172826	173835	+	221.0	202	https://v12-1.orthodb.org/?query=98863at4751	YjeF
+98863at4751	Duplicated	MCFL01000118.1	50297	51293	+	207.5	202	https://v12-1.orthodb.org/?query=98863at4751	YjeF
+98899at4751	Duplicated	MCFL01000059.1	37030	35418	-	851.9	417	https://v12-1.orthodb.org/?query=98899at4751	proteasome regulatory subunit
+98899at4751	Duplicated	MCFL01000309.1	22064	20452	-	851.9	417	https://v12-1.orthodb.org/?query=98899at4751	proteasome regulatory subunit
+98953at4751	Complete	MCFL01000002.1	99187	98606	-	226.2	180	https://v12-1.orthodb.org/?query=98953at4751	thymidylate kinase
+98999at4751	Missing
+99007at4751	Complete	MCFL01000039.1	114819	113396	-	419.9	305	https://v12-1.orthodb.org/?query=99007at4751	Sof1
+99157at4751	Complete	MCFL01000029.1	181473	174697	-	1602.2	1059	https://v12-1.orthodb.org/?query=99157at4751	N-acetyltransferase
+99281at4751	Duplicated	MCFL01000031.1	310008	309230	-	249.2	185	https://v12-1.orthodb.org/?query=99281at4751	YKT6
+99281at4751	Duplicated	MCFL01000073.1	18030	17254	-	249.2	185	https://v12-1.orthodb.org/?query=99281at4751	YKT6
+99310at4751	Complete	MCFL01000126.1	28059	27182	-	220.2	152	https://v12-1.orthodb.org/?query=99310at4751	40S ribosomal protein S
+99468at4751	Duplicated	MCFL01000025.1	232610	232140	-	250.3	129	https://v12-1.orthodb.org/?query=99468at4751	ribosomal protein
+99468at4751	Duplicated	MCFL01000369.1	2657	2187	-	250.3	129	https://v12-1.orthodb.org/?query=99468at4751	ribosomal protein
+99500at4751	Duplicated	MCFL01000027.1	216068	213326	-	893.7	594	https://v12-1.orthodb.org/?query=99500at4751	reductase
+99500at4751	Duplicated	MCFL01000236.1	17482	14728	-	893.0	592	https://v12-1.orthodb.org/?query=99500at4751	reductase
+99503at4751	Duplicated	MCFL01000024.1	284192	290166	+	411.5	349	https://v12-1.orthodb.org/?query=99503at4751	tRNA methyltransferase
+99503at4751	Duplicated	MCFL01000120.1	54321	61517	+	409.6	345	https://v12-1.orthodb.org/?query=99503at4751	tRNA methyltransferase
+99515at4751	Fragmented	MCFL01000063.1	117702	119460	+	150.9	373	https://v12-1.orthodb.org/?query=99515at4751	Anaphase-promoting complex subunit 1
+99525at4751	Missing
+99660at4751	Complete	MCFL01000001.1	1038733	1037636	-	323.8	283	https://v12-1.orthodb.org/?query=99660at4751	OTU-like cysteine protease
+99773at4751	Duplicated	MCFL01000025.1	281417	282516	+	286.4	252	https://v12-1.orthodb.org/?query=99773at4751	protein kti12
+99773at4751	Duplicated	MCFL01000136.1	62193	61094	-	286.4	252	https://v12-1.orthodb.org/?query=99773at4751	protein kti12
+99773at4751	Duplicated	MCFL01000206.1	19295	20391	+	285.8	252	https://v12-1.orthodb.org/?query=99773at4751	protein kti12
+99816at4751	Duplicated	MCFL01000381.1	9869	10932	+	296.1	145	https://v12-1.orthodb.org/?query=99816at4751	ribosomal protein
+99816at4751	Duplicated	MCFL01000419.1	6910	7966	+	296.1	145	https://v12-1.orthodb.org/?query=99816at4751	ribosomal protein
+99840at4751	Complete	MCFL01000047.1	158284	155444	-	181.9	171	https://v12-1.orthodb.org/?query=99840at4751	GINS complex
+99964at4751	Missing
+99992at4751	Duplicated	MCFL01000041.1	21332	18855	-	829.1	627	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+99992at4751	Duplicated	MCFL01000362.1	6218	3740	-	828.8	627	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+100036at4751	Complete	MCFL01000003.1	382488	383549	+	386.7	314	https://v12-1.orthodb.org/?query=100036at4751	eukaryotic translation initiation factor 3
+100051at4751	Complete	MCFL01000072.1	96466	98408	+	522.5	487	https://v12-1.orthodb.org/?query=100051at4751	Transcription initiation factor TFIID subunit
+100149at4751	Duplicated	MCFL01000063.1	63793	65886	+	309.1	235	https://v12-1.orthodb.org/?query=100149at4751	dephospho-CoA kinase
+100149at4751	Duplicated	MCFL01000011.1	193933	196494	+	307.3	233	https://v12-1.orthodb.org/?query=100149at4751	dephospho-CoA kinase
+100166at4751	Duplicated	MCFL01000005.1	445062	439200	-	1221.6	1437	https://v12-1.orthodb.org/?query=100166at4751	Ccr4-Not transcription complex subunit
+100166at4751	Duplicated	MCFL01000209.1	37393	31532	-	1220.3	1437	https://v12-1.orthodb.org/?query=100166at4751	Ccr4-Not transcription complex subunit
+100177at4751	Complete	MCFL01000086.1	66727	68067	+	171.3	162	https://v12-1.orthodb.org/?query=100177at4751	E3 ubiquitin-protein ligase
+100207at4751	Duplicated	MCFL01000070.1	62528	61574	-	494.7	282	https://v12-1.orthodb.org/?query=100207at4751	Krr1
+100207at4751	Duplicated	MCFL01000021.1	176678	175724	-	493.7	282	https://v12-1.orthodb.org/?query=100207at4751	Krr1
+100249at4751	Missing
+100341at4751	Duplicated	MCFL01000168.1	47084	48338	+	561.1	345	https://v12-1.orthodb.org/?query=100341at4751	Diphthamide biosynthesis protein
+100341at4751	Duplicated	MCFL01000001.1	835188	841592	+	560.0	345	https://v12-1.orthodb.org/?query=100341at4751	Diphthamide biosynthesis protein
+100378at4751	Duplicated	MCFL01000313.1	22975	12295	-	2271.5	1711	https://v12-1.orthodb.org/?query=100378at4751	dna polymerase
+100378at4751	Duplicated	MCFL01000022.1	50474	40697	-	2268.6	1710	https://v12-1.orthodb.org/?query=100378at4751	dna polymerase
+100402at4751	Duplicated	MCFL01000002.1	212015	212733	+	129.1	137	https://v12-1.orthodb.org/?query=100402at4751	DNA-directed RNA polymerase
+100402at4751	Duplicated	MCFL01000331.1	9444	10162	+	129.1	137	https://v12-1.orthodb.org/?query=100402at4751	DNA-directed RNA polymerase
+100533at4751	Complete	MCFL01000010.1	343054	342668	-	115.2	89	https://v12-1.orthodb.org/?query=100533at4751	mitochondrial import inner membrane translocase, subunit
+100536at4751	Complete	MCFL01000151.1	56287	54412	-	303.4	405	https://v12-1.orthodb.org/?query=100536at4751	u3 small nucleolar ribonucleoprotein
+100557at4751	Duplicated	MCFL01000027.1	135560	137309	+	458.1	400	https://v12-1.orthodb.org/?query=100557at4751	translation initiation factor
+100557at4751	Duplicated	MCFL01000173.1	17823	19572	+	458.1	400	https://v12-1.orthodb.org/?query=100557at4751	translation initiation factor
+100615at4751	Complete	MCFL01000049.1	50653	42904	-	606.5	372	https://v12-1.orthodb.org/?query=100615at4751	proteasome regulatory subunit
+100624at4751	Complete	MCFL01000054.1	89889	90874	+	360.5	255	https://v12-1.orthodb.org/?query=100624at4751	Deoxyhypusine hydroxylase
+100644at4751	Duplicated	MCFL01000118.1	40763	34435	-	746.0	453	https://v12-1.orthodb.org/?query=100644at4751	polyadenylate-binding protein
+100644at4751	Duplicated	MCFL01000025.1	163260	161113	-	744.2	452	https://v12-1.orthodb.org/?query=100644at4751	polyadenylate-binding protein
+100673at4751	Complete	MCFL01000029.1	255244	256552	+	447.8	328	https://v12-1.orthodb.org/?query=100673at4751	pelota
+100702at4751	Complete	MCFL01000013.1	87144	85797	-	374.9	310	https://v12-1.orthodb.org/?query=100702at4751	ribosome biogenesis protein
+100726at4751	Complete	MCFL01000017.1	263814	267105	+	1484.0	987	https://v12-1.orthodb.org/?query=100726at4751	leucyl-tRNA synthetase
+100763at4751	Duplicated	MCFL01000289.1	19736	21216	+	428.7	345	https://v12-1.orthodb.org/?query=100763at4751	rrb1
+100763at4751	Duplicated	MCFL01000030.1	315658	317205	+	425.8	345	https://v12-1.orthodb.org/?query=100763at4751	rrb1
+100768at4751	Complete	MCFL01000007.1	404787	405752	+	223.6	205	https://v12-1.orthodb.org/?query=100768at4751	Rrp40
+100805at4751	Complete	MCFL01000035.1	115707	117815	+	501.4	599	https://v12-1.orthodb.org/?query=100805at4751	Sly1 protein
+100832at4751	Complete	MCFL01000001.1	1258108	1256854	-	206.7	184	https://v12-1.orthodb.org/?query=100832at4751	U3 small nucleolar RNA-associated protein
+100833at4751	Complete	MCFL01000015.1	12889	14655	+	700.0	442	https://v12-1.orthodb.org/?query=100833at4751	histidine--tRNA
+100836at4751	Complete	MCFL01000005.1	559944	560788	+	154.6	160	https://v12-1.orthodb.org/?query=100836at4751	GINS complex
+100851at4751	Duplicated	MCFL01000135.1	28470	32829	+	660.0	576	https://v12-1.orthodb.org/?query=100851at4751	Ribosome biogenesis protein
+100851at4751	Duplicated	MCFL01000083.1	59431	66753	+	658.2	576	https://v12-1.orthodb.org/?query=100851at4751	Ribosome biogenesis protein
+100952at4751	Duplicated	MCFL01000042.1	139034	140025	+	295.2	211	https://v12-1.orthodb.org/?query=100952at4751	Ribulose-phosphate 3-epimerase
+100952at4751	Duplicated	MCFL01000390.1	2161	3152	+	295.2	211	https://v12-1.orthodb.org/?query=100952at4751	Ribulose-phosphate 3-epimerase
+100964at4751	Complete	MCFL01000005.1	624890	623404	-	494.0	334	https://v12-1.orthodb.org/?query=100964at4751	proteasome regulatory
+100968at4751	Complete	MCFL01000009.1	66634	77421	+	284.8	247	https://v12-1.orthodb.org/?query=100968at4751	phosphatidylserine decarboxylase
+101005at4751	Complete	MCFL01000005.1	549080	550608	+	342.9	340	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101010at4751	Complete	MCFL01000055.1	52822	53680	+	278.2	219	https://v12-1.orthodb.org/?query=101010at4751	V-type ATPase subunit E
+101055at4751	Duplicated	MCFL01000047.1	172681	171673	-	410.4	302	https://v12-1.orthodb.org/?query=101055at4751	transporter
+101055at4751	Duplicated	MCFL01000386.1	5129	4025	-	409.4	302	https://v12-1.orthodb.org/?query=101055at4751	transporter
+101165at4751	Complete	MCFL01000017.1	169128	158594	-	293.0	236	https://v12-1.orthodb.org/?query=101165at4751	Pseudouridine synthase
+101258at4751	Complete	MCFL01000001.1	415182	413167	-	473.6	493	https://v12-1.orthodb.org/?query=101258at4751	Noc2
+101381at4751	Complete	MCFL01000003.1	243095	243844	+	102.4	106	https://v12-1.orthodb.org/?query=101381at4751	nascent polypeptide-associated complex
+101388at4751	Complete	MCFL01000074.1	11441	11066	-	141.3	114	https://v12-1.orthodb.org/?query=101388at4751	ribosomal protein
+101409at4751	Complete	MCFL01000008.1	157462	156744	-	163.6	191	https://v12-1.orthodb.org/?query=101409at4751	Translocation protein
+101411at4751	Complete	MCFL01000053.1	44823	46426	+	477.7	395	https://v12-1.orthodb.org/?query=101411at4751	DNA primase
+101429at4751	Complete	MCFL01000086.1	16162	15634	-	219.0	138	https://v12-1.orthodb.org/?query=101429at4751	RAN-specific GTPase-activating protein
+101548at4751	Duplicated	MCFL01000141.1	44047	47528	+	1038.7	697	https://v12-1.orthodb.org/?query=101548at4751	phosphofructokinase
+101548at4751	Duplicated	MCFL01000024.1	363740	374261	+	1038.5	697	https://v12-1.orthodb.org/?query=101548at4751	phosphofructokinase
+101697at4751	Duplicated	MCFL01000096.1	16096	17134	+	403.9	259	https://v12-1.orthodb.org/?query=101697at4751	ATP binding protein
+101697at4751	Duplicated	MCFL01000036.1	178875	177853	-	402.6	259	https://v12-1.orthodb.org/?query=101697at4751	ATP binding protein
+101728at4751	Missing
+101742at4751	Duplicated	MCFL01000003.1	721211	720275	-	425.4	267	https://v12-1.orthodb.org/?query=101742at4751	U3 small nucleolar ribonucleoprotein
+101742at4751	Duplicated	MCFL01000082.1	86543	85607	-	425.4	267	https://v12-1.orthodb.org/?query=101742at4751	U3 small nucleolar ribonucleoprotein
+101812at4751	Duplicated	MCFL01000022.1	292782	300721	+	148.3	89	https://v12-1.orthodb.org/?query=101812at4751	Ribosomal protein
+101812at4751	Duplicated	MCFL01000239.1	4940	7984	+	147.8	87	https://v12-1.orthodb.org/?query=101812at4751	Ribosomal protein
+101857at4751	Complete	MCFL01000006.1	501397	502803	+	427.3	365	https://v12-1.orthodb.org/?query=101857at4751	proteasome regulatory
+101969at4751	Complete	MCFL01000004.1	49666	28496	-	444.9	393	https://v12-1.orthodb.org/?query=101969at4751	DNA cross-link repair protein
+101996at4751	Complete	MCFL01000018.1	129624	130742	+	198.9	268	https://v12-1.orthodb.org/?query=101996at4751	Co-chaperone
+102095at4751	Duplicated	MCFL01000022.1	119332	118844	-	145.8	119	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102095at4751	Duplicated	MCFL01000149.1	11500	11012	-	145.8	119	https://v12-1.orthodb.org/?query=102095at4751	cofilin
+102137at4751	Complete	MCFL01000022.1	280392	290302	+	811.7	545	https://v12-1.orthodb.org/?query=102137at4751	phenylalanyl-tRNA synthetase
+102142at4751	Complete	MCFL01000010.1	356673	357316	+	172.1	123	https://v12-1.orthodb.org/?query=102142at4751	Transcription factor
+102215at4751	Missing
+102296at4751	Complete	MCFL01000045.1	57604	55259	-	507.8	478	https://v12-1.orthodb.org/?query=102296at4751	Multiple RNA-binding domain-containing protein 1
+102400at4751	Duplicated	MCFL01000001.1	1081707	1083581	+	566.0	496	https://v12-1.orthodb.org/?query=102400at4751	prolyl 3,4-dihydroxylase
+102400at4751	Duplicated	MCFL01000088.1	26539	28406	+	542.7	496	https://v12-1.orthodb.org/?query=102400at4751	prolyl 3,4-dihydroxylase
+102558at4751	Complete	MCFL01000030.1	186795	185906	-	132.2	152	https://v12-1.orthodb.org/?query=102558at4751	rRNA biogenesis protein
+102599at4751	Duplicated	MCFL01000053.1	10259	12247	+	532.2	390	https://v12-1.orthodb.org/?query=102599at4751	Rio1
+102599at4751	Duplicated	MCFL01000032.1	302886	308089	+	546.5	389	https://v12-1.orthodb.org/?query=102599at4751	Rio1
+102613at4751	Complete	MCFL01000023.1	394114	396059	+	542.5	452	https://v12-1.orthodb.org/?query=102613at4751	Pescadillo
+102623at4751	Complete	MCFL01000006.1	211555	204736	-	901.0	662	https://v12-1.orthodb.org/?query=102623at4751	DNA replication licensing factor
+102705at4751	Complete	MCFL01000028.1	4605	3383	-	238.0	253	https://v12-1.orthodb.org/?query=102705at4751	tRNA
+102743at4751	Complete	MCFL01000034.1	180184	178753	-	193.1	155	https://v12-1.orthodb.org/?query=102743at4751	sad1 unc
+103013at4751	Complete	MCFL01000202.1	1405	5230	+	335.6	261	https://v12-1.orthodb.org/?query=103013at4751	transport protein
+103087at4751	Complete	MCFL01000093.1	61023	62127	+	160.9	220	https://v12-1.orthodb.org/?query=103087at4751	MRNA capping
+103106at4751	Missing
+103191at4751	Complete	MCFL01000061.1	30947	27473	-	1250.2	1023	https://v12-1.orthodb.org/?query=103191at4751	Elongation factor
+103293at4751	Complete	MCFL01000035.1	97662	94539	-	1068.5	822	https://v12-1.orthodb.org/?query=103293at4751	phosphatidylinositol 3-kinase
+103358at4751	Duplicated	MCFL01000115.1	56495	57824	+	349.2	285	https://v12-1.orthodb.org/?query=103358at4751	asparagine synthetase
+103358at4751	Duplicated	MCFL01000062.1	64045	65374	+	348.6	285	https://v12-1.orthodb.org/?query=103358at4751	asparagine synthetase
+103371at4751	Complete	MCFL01000015.1	288417	300401	+	2927.3	2196	https://v12-1.orthodb.org/?query=103371at4751	acetyl-CoA carboxylase
+103409at4751	Missing
+103485at4751	Complete	MCFL01000067.1	94005	86421	-	467.4	391	https://v12-1.orthodb.org/?query=103485at4751	Transferase
+103504at4751	Missing
+114799at4751	Duplicated	MCFL01000342.1	11367	10105	-	463.1	275	https://v12-1.orthodb.org/?query=114799at4751	Vacuolar Protein
+114799at4751	Duplicated	MCFL01000003.1	367135	365853	-	460.1	275	https://v12-1.orthodb.org/?query=114799at4751	Vacuolar Protein
+115495at4751	Complete	MCFL01000027.1	309393	309937	+	258.1	144	https://v12-1.orthodb.org/?query=115495at4751	ribosomal protein
+124445at4751	Duplicated	MCFL01000025.1	149574	148710	-	367.8	273	https://v12-1.orthodb.org/?query=124445at4751	mitochondrial outer membrane protein porin
+124445at4751	Duplicated	MCFL01000118.1	27077	26213	-	367.8	273	https://v12-1.orthodb.org/?query=124445at4751	mitochondrial outer membrane protein porin
+137057at4751	Duplicated	MCFL01000018.1	255709	255277	-	154.1	116	https://v12-1.orthodb.org/?query=137057at4751	glycine cleavage system protein H
+137057at4751	Duplicated	MCFL01000208.1	40335	39892	-	154.0	116	https://v12-1.orthodb.org/?query=137057at4751	glycine cleavage system protein H
+138857at4751	Complete	MCFL01000036.1	83264	79945	-	829.7	815	https://v12-1.orthodb.org/?query=138857at4751	importin
+139368at4751	Complete	MCFL01000023.1	181978	182500	+	252.9	168	https://v12-1.orthodb.org/?query=139368at4751	adenine phosphoribosyltransferase
+148787at4751	Duplicated	MCFL01000001.1	813787	815232	+	530.2	354	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+148787at4751	Duplicated	MCFL01000168.1	25946	27245	+	516.7	354	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+150157at4751	Missing
+155561at4751	Duplicated	MCFL01000225.1	13846	1641	-	394.2	545	https://v12-1.orthodb.org/?query=155561at4751	inositol phosphatase
+155561at4751	Duplicated	MCFL01000004.1	456198	449219	-	385.7	534	https://v12-1.orthodb.org/?query=155561at4751	inositol phosphatase
+157325at4751	Complete	MCFL01000089.1	60488	56696	-	790.5	1048	https://v12-1.orthodb.org/?query=157325at4751	condensin
+158207at4751	Complete	MCFL01000001.1	924519	926672	+	433.7	327	https://v12-1.orthodb.org/?query=158207at4751	kinase
+159616at4751	Complete	MCFL01000030.1	247183	247839	+	360.7	197	https://v12-1.orthodb.org/?query=159616at4751	40S ribosomal protein S
+161810at4751	Duplicated	MCFL01000128.1	52518	54249	+	353.2	303	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+161810at4751	Duplicated	MCFL01000150.1	39829	50400	+	353.5	302	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+163740at4751	Complete	MCFL01000041.1	201975	197729	-	399.8	413	https://v12-1.orthodb.org/?query=163740at4751	phosphatase
+164920at4751	Complete	MCFL01000034.1	86187	84096	-	875.8	633	https://v12-1.orthodb.org/?query=164920at4751	Dynamin
+169550at4751	Missing
+171050at4751	Duplicated	MCFL01000112.1	51762	53336	+	386.4	358	https://v12-1.orthodb.org/?query=171050at4751	WD repeat containing protein
+171050at4751	Duplicated	MCFL01000051.1	70188	71873	+	386.0	358	https://v12-1.orthodb.org/?query=171050at4751	WD repeat containing protein
+172560at4751	Complete	MCFL01000007.1	164325	165401	+	253.8	283	https://v12-1.orthodb.org/?query=172560at4751	Peroxisome membrane protein, Pex16
+178524at4751	Missing
+185029at4751	Complete	MCFL01000005.1	397059	397920	+	240.5	188	https://v12-1.orthodb.org/?query=185029at4751	Vacuolar membrane protein
+187606at4751	Duplicated	MCFL01000012.1	257866	257224	-	136.2	151	https://v12-1.orthodb.org/?query=187606at4751	Ribosome biogenesis protein
+187606at4751	Duplicated	MCFL01000193.1	40922	40280	-	136.2	151	https://v12-1.orthodb.org/?query=187606at4751	Ribosome biogenesis protein
+189355at4751	Complete	MCFL01000006.1	654443	653933	-	168.1	88	https://v12-1.orthodb.org/?query=189355at4751	H/ACA ribonucleoprotein complex subunit
+190952at4751	Duplicated	MCFL01000027.1	114305	109223	-	631.5	1117	https://v12-1.orthodb.org/?query=190952at4751	Fmp27
+190952at4751	Duplicated	MCFL01000180.1	47881	42811	-	606.3	1110	https://v12-1.orthodb.org/?query=190952at4751	Fmp27
+191347at4751	Fragmented	MCFL01000021.1	394401	386229	-	511.4	450	https://v12-1.orthodb.org/?query=191347at4751	splicing factor
+192267at4751	Duplicated	MCFL01000018.1	468368	469439	+	236.1	289	https://v12-1.orthodb.org/?query=192267at4751	Peroxisomal membrane protein
+192267at4751	Duplicated	MCFL01000024.1	19992	21063	+	233.2	289	https://v12-1.orthodb.org/?query=192267at4751	Peroxisomal membrane protein
+193235at4751	Missing
+193792at4751	Missing
+194092at4751	Duplicated	MCFL01000091.1	78869	92488	+	449.0	432	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+194092at4751	Duplicated	MCFL01000029.1	109186	102249	-	445.1	430	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+221883at4751	Missing
+227016at4751	Complete	MCFL01000020.1	129967	139541	+	345.3	492	https://v12-1.orthodb.org/?query=227016at4751	nuclear transport factor 2
+227470at4751	Duplicated	MCFL01000036.1	248121	245857	-	206.3	185	https://v12-1.orthodb.org/?query=227470at4751	ribosomal protein
+227470at4751	Duplicated	MCFL01000270.1	24891	24081	-	204.8	185	https://v12-1.orthodb.org/?query=227470at4751	ribosomal protein
+230516at4751	Complete	MCFL01000011.1	564063	563454	-	167.8	174	https://v12-1.orthodb.org/?query=230516at4751	GINS complex
+231478at4751	Complete	MCFL01000007.1	288013	289027	+	284.6	268	https://v12-1.orthodb.org/?query=231478at4751	mitochondrial import receptor subunit
+234965at4751	Duplicated	MCFL01000342.1	2406	1481	-	150.9	160	https://v12-1.orthodb.org/?query=234965at4751	ER membrane protein complex subunit 2-A
+234965at4751	Duplicated	MCFL01000003.1	358157	357233	-	143.2	153	https://v12-1.orthodb.org/?query=234965at4751	ER membrane protein complex subunit 2-A
+237470at4751	Duplicated	MCFL01000017.1	89233	85758	-	1401.0	977	https://v12-1.orthodb.org/?query=237470at4751	exportin
+237470at4751	Duplicated	MCFL01000170.1	7416	10896	+	1400.3	977	https://v12-1.orthodb.org/?query=237470at4751	exportin
+239481at4751	Duplicated	MCFL01000030.1	56162	55643	-	128.8	100	https://v12-1.orthodb.org/?query=239481at4751	Mitochondrial ribosomal protein
+239481at4751	Duplicated	MCFL01000176.1	8953	8435	-	128.8	100	https://v12-1.orthodb.org/?query=239481at4751	Mitochondrial ribosomal protein
+248548at4751	Duplicated	MCFL01000007.1	178175	179132	+	209.8	212	https://v12-1.orthodb.org/?query=248548at4751	exosome complex
+248548at4751	Duplicated	MCFL01000269.1	10251	11210	+	209.8	212	https://v12-1.orthodb.org/?query=248548at4751	exosome complex
+259316at4751	Duplicated	MCFL01000143.1	41132	39107	-	521.3	590	https://v12-1.orthodb.org/?query=259316at4751	vacuolar sorting-associated protein
+259316at4751	Duplicated	MCFL01000004.1	321173	319118	-	512.5	569	https://v12-1.orthodb.org/?query=259316at4751	vacuolar sorting-associated protein
+260149at4751	Duplicated	MCFL01000032.1	4231	5510	+	539.0	323	https://v12-1.orthodb.org/?query=260149at4751	V-type proton ATpase subunit
+260149at4751	Duplicated	MCFL01000034.1	296808	298087	+	539.0	323	https://v12-1.orthodb.org/?query=260149at4751	V-type proton ATpase subunit
+262474at4751	Duplicated	MCFL01000070.1	21754	19918	-	354.8	384	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+262474at4751	Duplicated	MCFL01000021.1	145087	143251	-	354.3	383	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+271859at4751	Complete	MCFL01000049.1	91373	90739	-	238.9	149	https://v12-1.orthodb.org/?query=271859at4751	Ubiquitin-conjugating enzyme, E2
+272843at4751	Complete	MCFL01000025.1	41767	42849	+	193.6	254	https://v12-1.orthodb.org/?query=272843at4751	Get4
+282650at4751	Duplicated	MCFL01000094.1	42814	40131	-	296.9	240	https://v12-1.orthodb.org/?query=282650at4751	syntaxin
+282650at4751	Duplicated	MCFL01000014.1	334987	332286	-	290.4	240	https://v12-1.orthodb.org/?query=282650at4751	syntaxin
+284647at4751	Complete	MCFL01000037.1	262546	263387	+	165.4	169	https://v12-1.orthodb.org/?query=284647at4751	mitochondrial acidic protein
+286697at4751	Duplicated	MCFL01000066.1	125373	124735	-	204.7	138	https://v12-1.orthodb.org/?query=286697at4751	ribosomal protein
+286697at4751	Duplicated	MCFL01000435.1	11702	12340	+	204.7	138	https://v12-1.orthodb.org/?query=286697at4751	ribosomal protein
+286697at4751	Duplicated	MCFL01000275.1	27867	28487	+	202.8	138	https://v12-1.orthodb.org/?query=286697at4751	ribosomal protein
+297047at4751	Duplicated	MCFL01000024.1	42007	43577	+	665.2	374	https://v12-1.orthodb.org/?query=297047at4751	actin
+297047at4751	Duplicated	MCFL01000338.1	7377	8944	+	665.2	374	https://v12-1.orthodb.org/?query=297047at4751	actin
+298966at4751	Duplicated	MCFL01000032.1	20226	27612	+	362.1	182	https://v12-1.orthodb.org/?query=298966at4751	ribosomal protein
+298966at4751	Duplicated	MCFL01000321.1	9473	16829	+	362.1	182	https://v12-1.orthodb.org/?query=298966at4751	ribosomal protein
+303465at4751	Missing
+304803at4751	Complete	MCFL01000028.1	29678	30551	+	289.0	216	https://v12-1.orthodb.org/?query=304803at4751	Mitochondrial ribosomal protein
+306250at4751	Missing
+307815at4751	Complete	MCFL01000006.1	697259	698620	+	306.4	265	https://v12-1.orthodb.org/?query=307815at4751	splicing factor
+309626at4751	Duplicated	MCFL01000032.1	134220	144683	+	523.2	394	https://v12-1.orthodb.org/?query=309626at4751	cytochrome oxidase assembly
+309626at4751	Duplicated	MCFL01000181.1	21015	22534	+	521.4	394	https://v12-1.orthodb.org/?query=309626at4751	cytochrome oxidase assembly
+313431at4751	Complete	MCFL01000038.1	67117	66037	-	326.5	259	https://v12-1.orthodb.org/?query=313431at4751	DnaJ
+315349at4751	Missing
+317046at4751	Complete	MCFL01000024.1	180992	187990	+	1501.1	962	https://v12-1.orthodb.org/?query=317046at4751	p-type atpase
+318834at4751	Complete	MCFL01000007.1	217486	215678	-	896.4	551	https://v12-1.orthodb.org/?query=318834at4751	cTP synthase
+320939at4751	Duplicated	MCFL01000015.1	254871	253675	-	431.5	333	https://v12-1.orthodb.org/?query=320939at4751	Aminomethyltransferase
+320939at4751	Duplicated	MCFL01000282.1	13838	12643	-	431.5	333	https://v12-1.orthodb.org/?query=320939at4751	Aminomethyltransferase
+321694at4751	Complete	MCFL01000002.1	402705	403425	+	313.9	217	https://v12-1.orthodb.org/?query=321694at4751	SEC22
+322151at4751	Duplicated	MCFL01000192.1	21871	11458	-	415.0	260	https://v12-1.orthodb.org/?query=322151at4751	60S ribosomal protein
+322151at4751	Duplicated	MCFL01000046.1	187239	183997	-	413.7	258	https://v12-1.orthodb.org/?query=322151at4751	60S ribosomal protein
+326183at4751	Missing
+326283at4751	Complete	MCFL01000004.1	43257	39522	-	460.2	382	https://v12-1.orthodb.org/?query=326283at4751	phosphatase
+328321at4751	Complete	MCFL01000007.1	563736	564522	+	330.2	255	https://v12-1.orthodb.org/?query=328321at4751	BAR protein
+331349at4751	Complete	MCFL01000027.1	189046	188287	-	152.8	124	https://v12-1.orthodb.org/?query=331349at4751	ATP synthase
+333279at4751	Duplicated	MCFL01000291.1	21394	22282	+	234.7	172	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+333279at4751	Duplicated	MCFL01000073.1	47084	47972	+	234.6	172	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+335360at4751	Complete	MCFL01000064.1	106688	107948	+	305.6	298	https://v12-1.orthodb.org/?query=335360at4751	exonuclease I
+336364at4751	Complete	MCFL01000064.1	59299	60861	+	316.0	369	https://v12-1.orthodb.org/?query=336364at4751	dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+337912at4751	Complete	MCFL01000008.1	92659	93889	+	145.5	158	https://v12-1.orthodb.org/?query=337912at4751	vesicle-associated membrane protein-associated protein
+340314at4751	Missing
+341078at4751	Complete	MCFL01000012.1	20722	22943	+	573.5	475	https://v12-1.orthodb.org/?query=341078at4751	Translation initiation factor
+341645at4751	Missing
+344406at4751	Fragmented	MCFL01000016.1	474261	473793	-	102.6	110	https://v12-1.orthodb.org/?query=344406at4751	ph domain-containing protein
+346437at4751	Complete	MCFL01000018.1	437440	442518	+	664.7	421	https://v12-1.orthodb.org/?query=346437at4751	pre-mRNA-splicing ATP-dependent RNA helicase
+347670at4751	Complete	MCFL01000044.1	65569	66453	+	294.6	190	https://v12-1.orthodb.org/?query=347670at4751	charged multivesicular body protein 2a
+349071at4751	Complete	MCFL01000006.1	30677	28503	-	370.1	242	https://v12-1.orthodb.org/?query=349071at4751	TRIOSEphosphate isomerase
+351421at4751	Complete	MCFL01000039.1	115072	116399	+	378.5	315	https://v12-1.orthodb.org/?query=351421at4751	adenylyltransferase
+353091at4751	Missing
+353560at4751	Complete	MCFL01000017.1	212663	213641	+	221.4	259	https://v12-1.orthodb.org/?query=353560at4751	eukaryotic translation initiation factor 3 subunit
+354972at4751	Complete	MCFL01000039.1	146397	145401	-	401.3	293	https://v12-1.orthodb.org/?query=354972at4751	coproporphyrinogen III oxidase
+355762at4751	Complete	MCFL01000013.1	444853	443839	-	308.2	217	https://v12-1.orthodb.org/?query=355762at4751	Zinc finger protein
+356743at4751	Missing
+405441at4751	Complete	MCFL01000003.1	1015910	1017306	+	331.8	329	https://v12-1.orthodb.org/?query=405441at4751	diphthamide biosynthesis protein
+406100at4751	Complete	MCFL01000001.1	188320	189493	+	277.1	290	https://v12-1.orthodb.org/?query=406100at4751	Phosphoserine aminotransferase
+406590at4751	Complete	MCFL01000034.1	168476	169849	+	804.5	411	https://v12-1.orthodb.org/?query=406590at4751	proteasome regulatory subunit
+407231at4751	Complete	MCFL01000016.1	220185	212618	-	312.5	306	https://v12-1.orthodb.org/?query=407231at4751	VID27
+407726at4751	Missing
+408156at4751	Missing
+409811at4751	Missing
+411361at4751	Missing
+411442at4751	Complete	MCFL01000001.1	1242353	1243142	+	185.5	224	https://v12-1.orthodb.org/?query=411442at4751	exoribonuclease
+413314at4751	Missing
+414307at4751	Complete	MCFL01000075.1	49958	65925	+	253.0	306	https://v12-1.orthodb.org/?query=414307at4751	mpe1
+431987at4751	Complete	MCFL01000048.1	5050	6115	+	352.9	321	https://v12-1.orthodb.org/?query=431987at4751	homoserine dehydrogenase
+431989at4751	Duplicated	MCFL01000007.1	3173	5402	+	262.8	220	https://v12-1.orthodb.org/?query=431989at4751	transporter
+431989at4751	Duplicated	MCFL01000056.1	142458	144700	+	262.6	220	https://v12-1.orthodb.org/?query=431989at4751	transporter
+433171at4751	Missing
+436263at4751	Duplicated	MCFL01000211.1	24892	23140	-	257.9	417	https://v12-1.orthodb.org/?query=436263at4751	wd repeat-containing protein
+436263at4751	Duplicated	MCFL01000085.1	20338	18591	-	256.3	415	https://v12-1.orthodb.org/?query=436263at4751	wd repeat-containing protein
+436840at4751	Complete	MCFL01000011.1	313657	312224	-	246.4	345	https://v12-1.orthodb.org/?query=436840at4751	vacuolar fusion protein
+440150at4751	Duplicated	MCFL01000003.1	479637	481137	+	716.3	374	https://v12-1.orthodb.org/?query=440150at4751	S-adenosylmethionine
+440150at4751	Duplicated	MCFL01000174.1	8125	9643	+	716.3	374	https://v12-1.orthodb.org/?query=440150at4751	S-adenosylmethionine
+441366at4751	Fragmented	MCFL01000030.1	98250	97212	-	79.5	109	https://v12-1.orthodb.org/?query=441366at4751	calcineurin A
+441458at4751	Missing
+441952at4751	Complete	MCFL01000105.1	61063	60356	-	197.9	191	https://v12-1.orthodb.org/?query=441952at4751	methyltransferase
+442600at4751	Complete	MCFL01000016.1	69297	67078	-	534.6	632	https://v12-1.orthodb.org/?query=442600at4751	exocyst complex component
+442624at4751	Complete	MCFL01000011.1	429031	430428	+	239.9	162	https://v12-1.orthodb.org/?query=442624at4751	GTP-binding protein
+443745at4751	Missing
+444173at4751	Duplicated	MCFL01000073.1	7156	7831	+	151.0	218	https://v12-1.orthodb.org/?query=444173at4751	nop16
+444173at4751	Duplicated	MCFL01000031.1	299095	299773	+	150.7	218	https://v12-1.orthodb.org/?query=444173at4751	nop16
+444859at4751	Duplicated	MCFL01000221.1	16628	17390	+	171.4	232	https://v12-1.orthodb.org/?query=444859at4751	Ribosomal RNA-processing protein
+444859at4751	Duplicated	MCFL01000089.1	39524	40292	+	167.9	232	https://v12-1.orthodb.org/?query=444859at4751	Ribosomal RNA-processing protein
+449711at4751	Duplicated	MCFL01000003.1	800195	804455	+	531.1	322	https://v12-1.orthodb.org/?query=449711at4751	Transaldolase
+449711at4751	Duplicated	MCFL01000147.1	1908	2941	+	525.7	320	https://v12-1.orthodb.org/?query=449711at4751	Transaldolase
+453021at4751	Missing
+459586at4751	Complete	MCFL01000045.1	33074	31878	-	321.7	297	https://v12-1.orthodb.org/?query=459586at4751	Inner membrane protein
+466700at4751	Missing
+469464at4751	Missing
+481151at4751	Complete	MCFL01000001.1	472254	473115	+	345.4	230	https://v12-1.orthodb.org/?query=481151at4751	electron transfer flavoprotein, beta subunit
+482390at4751	Complete	MCFL01000022.1	53450	52668	-	138.2	160	https://v12-1.orthodb.org/?query=482390at4751	Atp11
+487848at4751	Complete	MCFL01000011.1	392741	391762	-	351.9	259	https://v12-1.orthodb.org/?query=487848at4751	ATP synthase
+493069at4751	Fragmented	MCFL01000018.1	273667	272529	-	134.2	157	https://v12-1.orthodb.org/?query=493069at4751	Engulfment and cell motility protein
+496172at4751	Missing
+497341at4751	Missing
+498872at4751	Complete	MCFL01000015.1	235375	245667	+	260.5	209	https://v12-1.orthodb.org/?query=498872at4751	Vacuolar protein
+500018at4751	Missing
+502208at4751	Duplicated	MCFL01000053.1	146373	142109	-	374.3	351	https://v12-1.orthodb.org/?query=502208at4751	Mannosyltransferase
+502208at4751	Duplicated	MCFL01000005.1	874734	876176	+	374.3	351	https://v12-1.orthodb.org/?query=502208at4751	Mannosyltransferase
+502374at4751	Complete	MCFL01000024.1	183452	183101	-	101.6	87	https://v12-1.orthodb.org/?query=502374at4751	fcf2
+520361at4751	Complete	MCFL01000003.1	11054	7532	-	1603.7	835	https://v12-1.orthodb.org/?query=520361at4751	splicing factor 3b, subunit 1
+534622at4751	Complete	MCFL01000010.1	539113	546374	+	225.5	163	https://v12-1.orthodb.org/?query=534622at4751	actin-related protein 2/3 complex subunit 3
+573219at4751	Complete	MCFL01000037.1	98364	107636	+	640.4	915	https://v12-1.orthodb.org/?query=573219at4751	transcription elongation factor
+593658at4751	Complete	MCFL01000013.1	442796	446338	+	256.2	235	https://v12-1.orthodb.org/?query=593658at4751	ubx domain-containing protein
+598541at4751	Missing
+702861at4751	Duplicated	MCFL01000018.1	240618	241599	+	265.3	277	https://v12-1.orthodb.org/?query=702861at4751	arginine n-methyltransferase
+702861at4751	Duplicated	MCFL01000208.1	24674	25676	+	262.6	277	https://v12-1.orthodb.org/?query=702861at4751	arginine n-methyltransferase
+703385at4751	Duplicated	MCFL01000001.1	1103502	1104283	+	365.5	208	https://v12-1.orthodb.org/?query=703385at4751	Ribosomal RNA small subunit methyltransferase
+703385at4751	Duplicated	MCFL01000088.1	41011	41792	+	365.0	207	https://v12-1.orthodb.org/?query=703385at4751	Ribosomal RNA small subunit methyltransferase
+751442at4751	Complete	MCFL01000007.1	245747	239374	-	1706.5	1376	https://v12-1.orthodb.org/?query=751442at4751	Vacuolar protein
+789403at4751	Duplicated	MCFL01000037.1	80027	78516	-	806.9	437	https://v12-1.orthodb.org/?query=789403at4751	Gamma tubulin
+789403at4751	Duplicated	MCFL01000182.1	22300	20790	-	797.3	437	https://v12-1.orthodb.org/?query=789403at4751	Gamma tubulin
+893739at4751	Complete	MCFL01000014.1	181112	182637	+	262.0	307	https://v12-1.orthodb.org/?query=893739at4751	Rai1
+898954at4751	Complete	MCFL01000028.1	134503	132940	-	970.5	498	https://v12-1.orthodb.org/?query=898954at4751	ATP synthase
+913506at4751	Complete	MCFL01000001.1	1271501	1270237	-	607.0	341	https://v12-1.orthodb.org/?query=913506at4751	Ketol-acid reductoisomerase
+918933at4751	Duplicated	MCFL01000190.1	19656	20864	+	417.1	276	https://v12-1.orthodb.org/?query=918933at4751	Geranylgeranyltransferase
+918933at4751	Duplicated	MCFL01000004.1	672352	673560	+	416.2	276	https://v12-1.orthodb.org/?query=918933at4751	Geranylgeranyltransferase
+922728at4751	Missing
+945448at4751	Complete	MCFL01000109.1	55150	54285	-	206.3	236	https://v12-1.orthodb.org/?query=945448at4751	t SNARE
+953269at4751	Complete	MCFL01000076.1	30024	33734	+	344.7	651	https://v12-1.orthodb.org/?query=953269at4751	RNA polymerase III transcription factor
+972763at4751	Duplicated	MCFL01000014.1	319987	321565	+	790.2	437	https://v12-1.orthodb.org/?query=972763at4751	myo-inositol-1-phosphate synthase
+972763at4751	Duplicated	MCFL01000094.1	27991	29569	+	790.2	437	https://v12-1.orthodb.org/?query=972763at4751	myo-inositol-1-phosphate synthase
+1099829at4751	Duplicated	MCFL01000060.1	112264	110655	-	603.4	344	https://v12-1.orthodb.org/?query=1099829at4751	Dehydrogenase
+1099829at4751	Duplicated	MCFL01000125.1	45969	44355	-	602.9	344	https://v12-1.orthodb.org/?query=1099829at4751	Dehydrogenase
+1103887at4751	Missing
+1119526at4751	Complete	MCFL01000015.1	240426	242256	+	889.4	523	https://v12-1.orthodb.org/?query=1119526at4751	Glucose-6-phosphate isomerase
+1129104at4751	Complete	MCFL01000030.1	40372	38710	-	656.1	477	https://v12-1.orthodb.org/?query=1129104at4751	serine palmitoyltransferase
+1130672at4751	Missing
+1132616at4751	Complete	MCFL01000080.1	25503	18657	-	2852.7	1911	https://v12-1.orthodb.org/?query=1132616at4751	Glutamate synthase 
+1133255at4751	Duplicated	MCFL01000005.1	711921	710811	-	533.1	308	https://v12-1.orthodb.org/?query=1133255at4751	Pre-mRNA-splicing factor
+1133255at4751	Duplicated	MCFL01000196.1	2510	1357	-	532.9	308	https://v12-1.orthodb.org/?query=1133255at4751	Pre-mRNA-splicing factor
+1143282at4751	Missing
+1152967at4751	Fragmented	MCFL01000004.1	577158	572444	-	930.0	937	https://v12-1.orthodb.org/?query=1152967at4751	kinase
+1153609at4751	Missing
+1158371at4751	Complete	MCFL01000031.1	59604	73191	+	817.4	634	https://v12-1.orthodb.org/?query=1158371at4751	Pre-mRNA-splicing factor
+1159075at4751	Duplicated	MCFL01000198.1	26125	22782	-	731.0	539	https://v12-1.orthodb.org/?query=1159075at4751	peptidyl-prolyl cis-trans isomerase
+1159075at4751	Duplicated	MCFL01000003.1	205569	215688	+	729.9	539	https://v12-1.orthodb.org/?query=1159075at4751	peptidyl-prolyl cis-trans isomerase
+1163812at4751	Complete	MCFL01000013.1	140770	142259	+	467.4	360	https://v12-1.orthodb.org/?query=1163812at4751	glycylpeptide N-tetradecanoyltransferase
+1164712at4751	Complete	MCFL01000032.1	184855	181273	-	552.1	438	https://v12-1.orthodb.org/?query=1164712at4751	tRNA methyltransferase
+1168888at4751	Fragmented	MCFL01000044.1	123466	131833	+	295.8	458	https://v12-1.orthodb.org/?query=1168888at4751	SMK-1 domain-containing protein
+1169007at4751	Duplicated	MCFL01000307.1	7182	11831	+	573.7	553	https://v12-1.orthodb.org/?query=1169007at4751	Splicing factor
+1169007at4751	Duplicated	MCFL01000097.1	42823	45240	+	572.6	549	https://v12-1.orthodb.org/?query=1169007at4751	Splicing factor
+1171168at4751	Complete	MCFL01000072.1	51514	59990	+	1082.8	867	https://v12-1.orthodb.org/?query=1171168at4751	chromodomain helicase
+1172110at4751	Complete	MCFL01000011.1	328609	326229	-	814.0	725	https://v12-1.orthodb.org/?query=1172110at4751	SDA1
+1174443at4751	Complete	MCFL01000051.1	132890	131328	-	686.2	426	https://v12-1.orthodb.org/?query=1174443at4751	Phospho-2-dehydro-3-deoxyheptonate aldolase
+1177164at4751	Missing
+1240058at4751	Duplicated	MCFL01000028.1	11777	11118	-	135.9	149	https://v12-1.orthodb.org/?query=1240058at4751	ESCRT-II complex
+1240058at4751	Duplicated	MCFL01000352.1	17834	17155	-	127.6	149	https://v12-1.orthodb.org/?query=1240058at4751	ESCRT-II complex
+1241248at4751	Missing
+1247677at4751	Duplicated	MCFL01000015.1	524818	526325	+	761.0	417	https://v12-1.orthodb.org/?query=1247677at4751	protein
+1247677at4751	Duplicated	MCFL01000073.1	92002	90495	-	757.7	417	https://v12-1.orthodb.org/?query=1247677at4751	protein
+1250659at4751	Duplicated	MCFL01000011.1	481542	479311	-	482.4	460	https://v12-1.orthodb.org/?query=1250659at4751	UPF0061 protein
+1250659at4751	Duplicated	MCFL01000271.1	18894	16663	-	480.3	460	https://v12-1.orthodb.org/?query=1250659at4751	UPF0061 protein
+1253034at4751	Complete	MCFL01000010.1	576611	575857	-	238.9	153	https://v12-1.orthodb.org/?query=1253034at4751	Orm1
+1254235at4751	Complete	MCFL01000035.1	284429	282809	-	408.7	262	https://v12-1.orthodb.org/?query=1254235at4751	diphthine synthase
+1259573at4751	Complete	MCFL01000005.1	389512	399392	+	230.8	168	https://v12-1.orthodb.org/?query=1259573at4751	transport protein
+1260483at4751	Duplicated	MCFL01000070.1	88146	89250	+	344.1	308	https://v12-1.orthodb.org/?query=1260483at4751	autophagy-related protein 3
+1260483at4751	Duplicated	MCFL01000021.1	200525	201629	+	340.7	283	https://v12-1.orthodb.org/?query=1260483at4751	autophagy-related protein 3
+1261320at4751	Missing
+1261761at4751	Missing
+1262438at4751	Complete	MCFL01000005.1	262215	265570	+	345.5	705	https://v12-1.orthodb.org/?query=1262438at4751	Tetratricopeptide
+1263198at4751	Complete	MCFL01000049.1	89170	90524	+	374.3	308	https://v12-1.orthodb.org/?query=1263198at4751	Signalosome subunit 4
+1263883at4751	Duplicated	MCFL01000053.1	157983	157039	-	257.4	203	https://v12-1.orthodb.org/?query=1263883at4751	37S ribosomal protein
+1263883at4751	Duplicated	MCFL01000005.1	863171	864082	+	256.6	203	https://v12-1.orthodb.org/?query=1263883at4751	37S ribosomal protein
+1263883at4751	Duplicated	MCFL01000380.1	10488	11397	+	242.9	202	https://v12-1.orthodb.org/?query=1263883at4751	37S ribosomal protein
+1264007at4751	Missing
+1264454at4751	Duplicated	MCFL01000271.1	8164	11333	+	853.3	694	https://v12-1.orthodb.org/?query=1264454at4751	Vacuolar protein sorting-associated protein
+1264454at4751	Duplicated	MCFL01000011.1	467585	470798	+	852.6	694	https://v12-1.orthodb.org/?query=1264454at4751	Vacuolar protein sorting-associated protein
+1265983at4751	Missing
+1266389at4751	Missing
+1266672at4751	Complete	MCFL01000400.1	3801	2104	-	452.9	374	https://v12-1.orthodb.org/?query=1266672at4751	ATP-dependent RNA helicase
+1266968at4751	Complete	MCFL01000007.1	588773	580983	-	601.7	598	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1267085at4751	Complete	MCFL01000004.1	704592	705737	+	130.1	189	https://v12-1.orthodb.org/?query=1267085at4751	Gle1
+1267959at4751	Complete	MCFL01000018.1	411517	412758	+	271.7	226	https://v12-1.orthodb.org/?query=1267959at4751	Chorismate mutase
+1268219at4751	Missing
+1268837at4751	Complete	MCFL01000041.1	144238	143462	-	185.8	141	https://v12-1.orthodb.org/?query=1268837at4751	trafficking protein particle complex subunit
+1268916at4751	Complete	MCFL01000016.1	274543	273009	-	287.2	376	https://v12-1.orthodb.org/?query=1268916at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+1269018at4751	Complete	MCFL01000006.1	628034	627368	-	133.2	147	https://v12-1.orthodb.org/?query=1269018at4751	nucleotide exchange factor
+1269268at4751	Missing
+1269344at4751	Complete	MCFL01000001.1	595532	596267	+	153.8	169	https://v12-1.orthodb.org/?query=1269344at4751	RNA polymerase
+1269412at4751	Duplicated	MCFL01000036.1	240972	239235	-	943.8	518	https://v12-1.orthodb.org/?query=1269412at4751	Heat shock protein
+1269412at4751	Duplicated	MCFL01000270.1	17103	15366	-	943.6	518	https://v12-1.orthodb.org/?query=1269412at4751	Heat shock protein
+1269531at4751	Missing
+1269780at4751	Duplicated	MCFL01000030.1	65439	66042	+	152.6	134	https://v12-1.orthodb.org/?query=1269780at4751	ap-3 complex subunit sigma
+1269780at4751	Duplicated	MCFL01000176.1	21372	21972	+	152.6	134	https://v12-1.orthodb.org/?query=1269780at4751	ap-3 complex subunit sigma
+1271323at4751	Duplicated	MCFL01000004.1	246023	245343	-	165.2	174	https://v12-1.orthodb.org/?query=1271323at4751	ribosomal protein
+1271323at4751	Duplicated	MCFL01000102.1	64208	63523	-	164.2	174	https://v12-1.orthodb.org/?query=1271323at4751	ribosomal protein
+1271631at4751	Duplicated	MCFL01000018.1	330164	330695	+	103.0	102	https://v12-1.orthodb.org/?query=1271631at4751	trafficking protein particle complex subunit
+1271631at4751	Duplicated	MCFL01000119.1	4146	4686	+	100.3	102	https://v12-1.orthodb.org/?query=1271631at4751	trafficking protein particle complex subunit
+1272216at4751	Missing
+1273107at4751	Missing
+1344104at4751	Missing
+1357856at4751	Duplicated	MCFL01000012.1	170462	181512	+	2628.1	3118	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1357856at4751	Duplicated	MCFL01000244.1	5718	16760	+	2573.9	3090	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1469914at4751	Complete	MCFL01000006.1	670193	670944	+	323.7	188	https://v12-1.orthodb.org/?query=1469914at4751	rRNA-processing protein
+1576396at4751	Complete	MCFL01000156.1	33964	31671	-	845.9	535	https://v12-1.orthodb.org/?query=1576396at4751	Glutamine-dependent NAD(+) synthetase
+1596671at4751	Missing
+1767704at4751	Missing
+1831536at4751	Duplicated	MCFL01000010.1	275959	274426	-	407.7	290	https://v12-1.orthodb.org/?query=1831536at4751	Peroxisomal adenine nucleotide transporter
+1831536at4751	Duplicated	MCFL01000329.1	7979	6842	-	407.9	289	https://v12-1.orthodb.org/?query=1831536at4751	Peroxisomal adenine nucleotide transporter
+1851816at4751	Complete	MCFL01000001.1	149117	147302	-	612.5	555	https://v12-1.orthodb.org/?query=1851816at4751	signal recognition particle
+1877613at4751	Duplicated	MCFL01000003.1	168311	169463	+	560.1	371	https://v12-1.orthodb.org/?query=1877613at4751	Aminotransferase
+1877613at4751	Duplicated	MCFL01000109.1	69579	70731	+	560.1	371	https://v12-1.orthodb.org/?query=1877613at4751	Aminotransferase
+1897791at4751	Duplicated	MCFL01000052.1	151671	149468	-	223.9	257	https://v12-1.orthodb.org/?query=1897791at4751	Signalosome subunit 6
+1897791at4751	Duplicated	MCFL01000061.1	136373	139634	+	221.4	257	https://v12-1.orthodb.org/?query=1897791at4751	Signalosome subunit 6
+1911984at4751	Duplicated	MCFL01000006.1	413098	412532	-	187.5	127	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1911984at4751	Duplicated	MCFL01000310.1	22632	22066	-	187.5	127	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1959048at4751	Duplicated	MCFL01000080.1	12983	24538	+	444.3	391	https://v12-1.orthodb.org/?query=1959048at4751	mitochondrial distribution and morphology protein
+1959048at4751	Duplicated	MCFL01000164.1	33209	50813	+	453.0	390	https://v12-1.orthodb.org/?query=1959048at4751	mitochondrial distribution and morphology protein
+1962405at4751	Duplicated	MCFL01000288.1	23314	21605	-	833.5	480	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+1962405at4751	Duplicated	MCFL01000013.1	272091	270382	-	833.5	472	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+2065606at4751	Missing
+2186098at4751	Duplicated	MCFL01000218.1	21631	21265	-	231.0	122	https://v12-1.orthodb.org/?query=2186098at4751	ribosomal protein
+2186098at4751	Duplicated	MCFL01000098.1	46709	46343	-	228.5	122	https://v12-1.orthodb.org/?query=2186098at4751	ribosomal protein
+2188879at4751	Duplicated	MCFL01000051.1	24782	23168	-	691.9	502	https://v12-1.orthodb.org/?query=2188879at4751	sphingosine-1-phosphate lyase
+2188879at4751	Duplicated	MCFL01000112.1	7534	5920	-	691.3	502	https://v12-1.orthodb.org/?query=2188879at4751	sphingosine-1-phosphate lyase
+2307142at4751	Complete	MCFL01000023.1	114286	113457	-	323.5	223	https://v12-1.orthodb.org/?query=2307142at4751	Proteasome
+2311317at4751	Duplicated	MCFL01000024.1	372512	371280	-	436.2	295	https://v12-1.orthodb.org/?query=2311317at4751	Farnesyl pyrophosphate
+2311317at4751	Duplicated	MCFL01000141.1	52776	51545	-	425.6	295	https://v12-1.orthodb.org/?query=2311317at4751	Farnesyl pyrophosphate
+2340282at4751	Complete	MCFL01000007.1	665022	666156	+	355.6	308	https://v12-1.orthodb.org/?query=2340282at4751	kynurenine 3-monooxygenase
+2355374at4751	Complete	MCFL01000033.1	52670	54767	+	1062.2	642	https://v12-1.orthodb.org/?query=2355374at4751	tryptophan synthase
+2370670at4751	Duplicated	MCFL01000004.1	868335	867301	-	178.3	290	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2370670at4751	Duplicated	MCFL01000351.1	8888	7872	-	179.5	287	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2384917at4751	Complete	MCFL01000001.1	208043	197804	-	363.2	281	https://v12-1.orthodb.org/?query=2384917at4751	phosphopantothenate--cysteine ligase
+2396193at4751	Complete	MCFL01000007.1	356767	357168	+	154.5	100	https://v12-1.orthodb.org/?query=2396193at4751	10 kDa heat shock protein: mitochondrial
+2601396at4751	Missing
+2669412at4751	Complete	MCFL01000012.1	2806	2485	-	147.8	82	https://v12-1.orthodb.org/?query=2669412at4751	eukaryotic translation initiation factor
+2708734at4751	Complete	MCFL01000002.1	743114	753027	+	750.1	460	https://v12-1.orthodb.org/?query=2708734at4751	cys-Gly metallodipeptidase
+2934341at4751	Duplicated	MCFL01000005.1	146852	141237	-	1258.1	919	https://v12-1.orthodb.org/?query=2934341at4751	lysophospholipase
+2934341at4751	Duplicated	MCFL01000155.1	45101	39495	-	1257.7	919	https://v12-1.orthodb.org/?query=2934341at4751	lysophospholipase
+3031289at4751	Duplicated	MCFL01000397.1	1569	3237	+	392.1	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3031289at4751	Duplicated	MCFL01000056.1	120623	127804	+	391.6	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3055655at4751	Duplicated	MCFL01000095.1	61971	63943	+	389.1	502	https://v12-1.orthodb.org/?query=3055655at4751	autophagy protein
+3055655at4751	Duplicated	MCFL01000052.1	78430	80287	+	355.2	461	https://v12-1.orthodb.org/?query=3055655at4751	autophagy protein
+3060192at4751	Duplicated	MCFL01000009.1	530242	532138	+	895.3	576	https://v12-1.orthodb.org/?query=3060192at4751	GTP-binding protein
+3060192at4751	Duplicated	MCFL01000129.1	14608	16504	+	895.3	576	https://v12-1.orthodb.org/?query=3060192at4751	GTP-binding protein
+3151657at4751	Complete	MCFL01000011.1	304588	306656	+	286.5	356	https://v12-1.orthodb.org/?query=3151657at4751	U2 snRNP-associated SURP motif-containing protein
+3180526at4751	Duplicated	MCFL01000088.1	35859	36636	+	388.3	242	https://v12-1.orthodb.org/?query=3180526at4751	1-(5-phosphoribosyl)-5-((5- phosphoribosylamino)methylideneamino) imidazole-4-carboxamide isomerase
+3180526at4751	Duplicated	MCFL01000001.1	1091021	1091798	+	387.3	242	https://v12-1.orthodb.org/?query=3180526at4751	1-(5-phosphoribosyl)-5-((5- phosphoribosylamino)methylideneamino) imidazole-4-carboxamide isomerase
+3214015at4751	Duplicated	MCFL01000012.1	107767	106222	-	695.3	452	https://v12-1.orthodb.org/?query=3214015at4751	anthranilate synthase
+3214015at4751	Duplicated	MCFL01000153.1	38230	36685	-	695.2	452	https://v12-1.orthodb.org/?query=3214015at4751	anthranilate synthase
+3217053at4751	Complete	MCFL01000032.1	52596	58601	+	356.8	247	https://v12-1.orthodb.org/?query=3217053at4751	Protohem IX farnesyltransferase
+3217553at4751	Complete	MCFL01000035.1	104875	106234	+	439.4	321	https://v12-1.orthodb.org/?query=3217553at4751	hexaprenyl pyrophosphate synthetase
+3223301at4751	Missing
+3224024at4751	Complete	MCFL01000004.1	951156	949814	-	154.0	280	https://v12-1.orthodb.org/?query=3224024at4751	Inositol-pentakisphosphate 2-kinase
+3224462at4751	Complete	MCFL01000006.1	123628	126050	+	396.9	480	https://v12-1.orthodb.org/?query=3224462at4751	Striatin
+3230058at4751	Complete	MCFL01000003.1	281910	280383	-	722.0	473	https://v12-1.orthodb.org/?query=3230058at4751	nonsense-mediated mrna decay protein
+3239693at4751	Complete	MCFL01000001.1	1332333	1332843	+	62.9	71	https://v12-1.orthodb.org/?query=3239693at4751	protein phosphatase inhibitor 2
+3243217at4751	Complete	MCFL01000024.1	376129	375605	-	111.4	107	https://v12-1.orthodb.org/?query=3243217at4751	mitochondrial import inner membrane translocase subunit
+3243858at4751	Complete	MCFL01000025.1	24236	32321	+	122.3	230	https://v12-1.orthodb.org/?query=3243858at4751	thump domain-containing protein
+3250959at4751	Complete	MCFL01000003.1	596086	595693	-	107.6	96	https://v12-1.orthodb.org/?query=3250959at4751	transcription initiation factor IIA
+3253197at4751	Complete	MCFL01000007.1	40378	39346	-	335.7	190	https://v12-1.orthodb.org/?query=3253197at4751	proteasome
+3253955at4751	Complete	MCFL01000001.1	1011461	1022790	+	1051.5	717	https://v12-1.orthodb.org/?query=3253955at4751	DNA replication licensing factor
+3255389at4751	Complete	MCFL01000071.1	42564	47916	+	367.4	594	https://v12-1.orthodb.org/?query=3255389at4751	U3 small nucleolar RNA-associated protein
+3257351at4751	Complete	MCFL01000012.1	212307	213416	+	283.1	238	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257697at4751	Missing
+3258289at4751	Duplicated	MCFL01000227.1	28654	26474	-	142.6	196	https://v12-1.orthodb.org/?query=3258289at4751	stress activated MAP kinase interacting
+3258289at4751	Duplicated	MCFL01000046.1	82679	80706	-	140.2	193	https://v12-1.orthodb.org/?query=3258289at4751	stress activated MAP kinase interacting
+3259047at4751	Complete	MCFL01000048.1	159328	164386	+	2842.2	1634	https://v12-1.orthodb.org/?query=3259047at4751	clathrin, heavy chain
+3263165at4751	Duplicated	MCFL01000070.1	119994	116692	-	294.7	242	https://v12-1.orthodb.org/?query=3263165at4751	Dolichyl-phosphate beta-glucosyltransferase
+3263165at4751	Duplicated	MCFL01000021.1	243636	240726	-	292.2	242	https://v12-1.orthodb.org/?query=3263165at4751	Dolichyl-phosphate beta-glucosyltransferase
+3264080at4751	Duplicated	MCFL01000054.1	145902	144319	-	152.8	144	https://v12-1.orthodb.org/?query=3264080at4751	vacuolar protein sorting-associated protein
+3264080at4751	Duplicated	MCFL01000448.1	9137	8020	-	151.7	143	https://v12-1.orthodb.org/?query=3264080at4751	vacuolar protein sorting-associated protein
+3264560at4751	Complete	MCFL01000009.1	510029	509087	-	468.6	280	https://v12-1.orthodb.org/?query=3264560at4751	subunit alpha of translation initiation factor 2
+3269138at4751	Complete	MCFL01000075.1	14271	12350	-	1087.9	566	https://v12-1.orthodb.org/?query=3269138at4751	v-type atpase
+3271347at4751	Missing
+3277635at4751	Duplicated	MCFL01000314.1	6406	16298	+	369.7	197	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3277635at4751	Duplicated	MCFL01000395.1	12808	13555	+	370.9	195	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3277635at4751	Duplicated	MCFL01000004.1	998621	997709	-	351.5	195	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3278604at4751	Complete	MCFL01000075.1	77891	76803	-	276.0	231	https://v12-1.orthodb.org/?query=3278604at4751	Ribosomal RNA-processing protein 8
+3283754at4751	Duplicated	MCFL01000138.1	36375	42660	+	363.6	269	https://v12-1.orthodb.org/?query=3283754at4751	Ubiquitin-protein ligase
+3283754at4751	Duplicated	MCFL01000003.1	1067460	1068657	+	361.3	269	https://v12-1.orthodb.org/?query=3283754at4751	Ubiquitin-protein ligase
+3285959at4751	Duplicated	MCFL01000194.1	14036	12469	-	337.0	299	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3285959at4751	Duplicated	MCFL01000471.1	2188	3543	+	334.3	296	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3285959at4751	Duplicated	MCFL01000038.1	209818	210910	+	320.6	269	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3287824at4751	Complete	MCFL01000035.1	258326	259077	+	268.0	168	https://v12-1.orthodb.org/?query=3287824at4751	ribosome biogenesis protein
+3288086at4751	Fragmented	MCFL01000023.1	259063	259748	+	126.3	107	https://v12-1.orthodb.org/?query=3288086at4751	RRP46
+3290613at4751	Missing
+3293092at4751	Complete	MCFL01000006.1	669597	665554	-	1878.6	1346	https://v12-1.orthodb.org/?query=3293092at4751	Phosphoribosylformylglycinamidine synthase
+3298196at4751	Complete	MCFL01000014.1	90400	91264	+	282.5	186	https://v12-1.orthodb.org/?query=3298196at4751	proteolipid subunit
+3299670at4751	Missing
+3310525at4751	Complete	MCFL01000028.1	267855	267067	-	200.6	201	https://v12-1.orthodb.org/?query=3310525at4751	inhibitor Bax
+3316917at4751	Complete	MCFL01000027.1	60243	55198	-	430.3	455	https://v12-1.orthodb.org/?query=3316917at4751	Helicase
+3317172at4751	Duplicated	MCFL01000441.1	3035	11429	+	1342.7	843	https://v12-1.orthodb.org/?query=3317172at4751	DNA replication licensing factor
+3317172at4751	Duplicated	MCFL01000011.1	50783	59176	+	1342.6	843	https://v12-1.orthodb.org/?query=3317172at4751	DNA replication licensing factor
+3322527at4751	Complete	MCFL01000001.1	142268	132253	-	694.9	777	https://v12-1.orthodb.org/?query=3322527at4751	Glucosidase I
+3323237at4751	Complete	MCFL01000023.1	61138	58991	-	283.1	365	https://v12-1.orthodb.org/?query=3323237at4751	Sulfite reductase
+3324068at4751	Complete	MCFL01000003.1	483460	470164	-	988.3	697	https://v12-1.orthodb.org/?query=3324068at4751	Homoaconitase
+3324678at4751	Complete	MCFL01000032.1	116487	122415	+	272.1	188	https://v12-1.orthodb.org/?query=3324678at4751	Vacuolar protein sorting-associated
+3329036at4751	Complete	MCFL01000069.1	93030	85522	-	409.8	412	https://v12-1.orthodb.org/?query=3329036at4751	cyclase-associated protein
+3331732at4751	Complete	MCFL01000017.1	392604	398352	+	1009.3	955	https://v12-1.orthodb.org/?query=3331732at4751	WD repeat protein
+3333647at4751	Complete	MCFL01000025.1	251979	250848	-	277.2	153	https://v12-1.orthodb.org/?query=3333647at4751	splicing factor 3b, subunit 4
+3334094at4751	Complete	MCFL01000075.1	81214	82189	+	232.6	252	https://v12-1.orthodb.org/?query=3334094at4751	exoribonuclease
+3337487at4751	Complete	MCFL01000028.1	257591	255731	-	82.9	145	https://v12-1.orthodb.org/?query=3337487at4751	Upf3
+3337834at4751	Duplicated	MCFL01000031.1	146542	150686	+	1006.8	763	https://v12-1.orthodb.org/?query=3337834at4751	Inositol hexakisphosphate
+3337834at4751	Duplicated	MCFL01000142.1	19409	22332	+	1006.6	763	https://v12-1.orthodb.org/?query=3337834at4751	Inositol hexakisphosphate
+3418189at4751	Complete	MCFL01000024.1	16718	22813	+	430.7	233	https://v12-1.orthodb.org/?query=3418189at4751	Succinate dehydrogenase 
+3418883at4751	Complete	MCFL01000001.1	290153	290702	+	203.5	139	https://v12-1.orthodb.org/?query=3418883at4751	cytochrome c oxidase assembly protein
+3419196at4751	Duplicated	MCFL01000099.1	41060	42080	+	320.9	271	https://v12-1.orthodb.org/?query=3419196at4751	UPF0160 protein
+3419196at4751	Duplicated	MCFL01000001.1	545714	546734	+	319.9	271	https://v12-1.orthodb.org/?query=3419196at4751	UPF0160 protein
+3419473at4751	Complete	MCFL01000019.1	346841	346083	-	189.7	152	https://v12-1.orthodb.org/?query=3419473at4751	MOB kinase activator-like
+3421374at4751	Complete	MCFL01000002.1	415246	413993	-	335.8	263	https://v12-1.orthodb.org/?query=3421374at4751	GTP-binding protein
+3421455at4751	Duplicated	MCFL01000082.1	53361	52083	-	399.5	275	https://v12-1.orthodb.org/?query=3421455at4751	methyltransferase
+3421455at4751	Duplicated	MCFL01000003.1	685924	684562	-	397.6	275	https://v12-1.orthodb.org/?query=3421455at4751	methyltransferase
+3422015at4751	Complete	MCFL01000010.1	23873	25367	+	529.6	303	https://v12-1.orthodb.org/?query=3422015at4751	Guanine nucleotide-binding subunit beta protein
+3422635at4751	Complete	MCFL01000038.1	52080	51303	-	233.8	163	https://v12-1.orthodb.org/?query=3422635at4751	trafficking protein particle complex subunit
+3422812at4751	Duplicated	MCFL01000065.1	102873	103978	+	380.3	247	https://v12-1.orthodb.org/?query=3422812at4751	F actin capping protein beta subunit
+3422812at4751	Duplicated	MCFL01000373.1	17880	18984	+	380.3	247	https://v12-1.orthodb.org/?query=3422812at4751	F actin capping protein beta subunit
+3423259at4751	Missing
+3423694at4751	Duplicated	MCFL01000083.1	67317	65981	-	667.4	373	https://v12-1.orthodb.org/?query=3423694at4751	chorismate synthase
+3423694at4751	Duplicated	MCFL01000135.1	36391	35053	-	664.2	373	https://v12-1.orthodb.org/?query=3423694at4751	chorismate synthase
+3423845at4751	Missing
+3423848at4751	Duplicated	MCFL01000031.1	224201	223016	-	768.0	382	https://v12-1.orthodb.org/?query=3423848at4751	NADH:ubiquinone oxidoreductase
+3423848at4751	Duplicated	MCFL01000201.1	29395	28210	-	768.0	382	https://v12-1.orthodb.org/?query=3423848at4751	NADH:ubiquinone oxidoreductase
+3424733at4751	Duplicated	MCFL01000001.1	1075529	1076607	+	256.5	180	https://v12-1.orthodb.org/?query=3424733at4751	Rho GDP dissociation inhibitor
+3424733at4751	Duplicated	MCFL01000088.1	20363	21401	+	254.2	177	https://v12-1.orthodb.org/?query=3424733at4751	Rho GDP dissociation inhibitor
+3424971at4751	Fragmented	MCFL01000008.1	178279	179803	+	133.7	129	https://v12-1.orthodb.org/?query=3424971at4751	5'-AMP-activated protein kinase subunit beta
+3425713at4751	Duplicated	MCFL01000009.1	522702	522018	-	289.5	195	https://v12-1.orthodb.org/?query=3425713at4751	splicing factor 3a, subunit 2
+3425713at4751	Duplicated	MCFL01000129.1	7008	6324	-	289.3	195	https://v12-1.orthodb.org/?query=3425713at4751	splicing factor 3a, subunit 2
+3425867at4751	Missing
+3426020at4751	Complete	MCFL01000048.1	81415	80380	-	453.1	241	https://v12-1.orthodb.org/?query=3426020at4751	proteasome
+3427053at4751	Duplicated	MCFL01000004.1	606003	605357	-	250.9	152	https://v12-1.orthodb.org/?query=3427053at4751	mitochondrial genome maintenance protein
+3427053at4751	Duplicated	MCFL01000178.1	27218	26572	-	250.9	152	https://v12-1.orthodb.org/?query=3427053at4751	mitochondrial genome maintenance protein
+3427121at4751	Missing
+3427601at4751	Fragmented	MCFL01000251.1	6892	7180	+	133.8	82	https://v12-1.orthodb.org/?query=3427601at4751	Ribosomal protein
+3427739at4751	Complete	MCFL01000348.1	17832	16714	-	357.7	292	https://v12-1.orthodb.org/?query=3427739at4751	ARP2/3 complex
+3427916at4751	Duplicated	MCFL01000018.1	184346	183720	-	192.1	120	https://v12-1.orthodb.org/?query=3427916at4751	FeS_assembly_P domain-containing protein
+3427916at4751	Duplicated	MCFL01000215.1	18857	18231	-	192.1	120	https://v12-1.orthodb.org/?query=3427916at4751	FeS_assembly_P domain-containing protein
+3427966at4751	Complete	MCFL01000012.1	343429	341874	-	502.3	328	https://v12-1.orthodb.org/?query=3427966at4751	Conidiophore development protein hymA
+3428153at4751	Complete	MCFL01000009.1	81559	80958	-	220.8	126	https://v12-1.orthodb.org/?query=3428153at4751	60S ribosomal protein
+3429162at4751	Missing
+3429366at4751	Complete	MCFL01000040.1	19671	20912	+	493.5	285	https://v12-1.orthodb.org/?query=3429366at4751	KAE1
+3430381at4751	Duplicated	MCFL01000064.1	91919	92312	+	234.1	113	https://v12-1.orthodb.org/?query=3430381at4751	Ribosomal protein
+3430381at4751	Duplicated	MCFL01000219.1	27654	28047	+	232.3	113	https://v12-1.orthodb.org/?query=3430381at4751	Ribosomal protein
+3431125at4751	Complete	MCFL01000066.1	9196	10143	+	217.7	259	https://v12-1.orthodb.org/?query=3431125at4751	Leucine carboxyl methyltransferase
+3431880at4751	Missing
+3432715at4751	Missing
+3433055at4751	Complete	MCFL01000202.1	32277	40743	+	515.8	456	https://v12-1.orthodb.org/?query=3433055at4751	CDP diacylglycerol glycerol 3 phosphate 3 phosphatidyltransferase
+3433125at4751	Duplicated	MCFL01000207.1	27129	25200	-	267.5	293	https://v12-1.orthodb.org/?query=3433125at4751	PER1
+3433125at4751	Duplicated	MCFL01000212.1	25880	23951	-	266.4	290	https://v12-1.orthodb.org/?query=3433125at4751	PER1
+3433562at4751	Missing
+3433607at4751	Duplicated	MCFL01000003.1	519464	510070	-	120.7	95	https://v12-1.orthodb.org/?query=3433607at4751	ER membrane
+3433607at4751	Duplicated	MCFL01000174.1	48228	38854	-	120.7	95	https://v12-1.orthodb.org/?query=3433607at4751	ER membrane
+3434331at4751	Duplicated	MCFL01000003.1	511357	512225	+	91.3	140	https://v12-1.orthodb.org/?query=3434331at4751	SNARE protein
+3434331at4751	Duplicated	MCFL01000174.1	40106	40973	+	90.4	140	https://v12-1.orthodb.org/?query=3434331at4751	SNARE protein
+3434435at4751	Complete	MCFL01000037.1	60267	58881	-	123.5	193	https://v12-1.orthodb.org/?query=3434435at4751	nucleoporin
+3434483at4751	Duplicated	MCFL01000018.1	394053	395036	+	250.8	242	https://v12-1.orthodb.org/?query=3434483at4751	histidinol phosphatase
+3434483at4751	Duplicated	MCFL01000119.1	67702	68686	+	250.0	242	https://v12-1.orthodb.org/?query=3434483at4751	histidinol phosphatase
+3435197at4751	Missing
+3435729at4751	Complete	MCFL01000005.1	797532	802488	+	431.1	337	https://v12-1.orthodb.org/?query=3435729at4751	Phenylalanyl-tRNA synthetase
+3436108at4751	Complete	MCFL01000038.1	132812	136032	+	579.8	544	https://v12-1.orthodb.org/?query=3436108at4751	Npl4
+3436212at4751	Duplicated	MCFL01000156.1	41810	40733	-	375.5	301	https://v12-1.orthodb.org/?query=3436212at4751	ornithine carbamoyltransferase
+3436212at4751	Duplicated	MCFL01000394.1	5591	4514	-	375.4	301	https://v12-1.orthodb.org/?query=3436212at4751	ornithine carbamoyltransferase
+3436264at4751	Missing
+3436356at4751	Complete	MCFL01000076.1	59802	56256	-	472.2	316	https://v12-1.orthodb.org/?query=3436356at4751	Delta-aminolevulinic acid dehydratase
+3436829at4751	Duplicated	MCFL01000208.1	17971	20467	+	694.2	648	https://v12-1.orthodb.org/?query=3436829at4751	ChAPs (Chs5p-Arf1p-binding proteins)
+3436829at4751	Duplicated	MCFL01000018.1	233915	236414	+	692.9	648	https://v12-1.orthodb.org/?query=3436829at4751	ChAPs (Chs5p-Arf1p-binding proteins)
+3436906at4751	Duplicated	MCFL01000117.1	42310	37430	-	526.4	287	https://v12-1.orthodb.org/?query=3436906at4751	lipoyl synthase
+3436906at4751	Duplicated	MCFL01000002.1	60099	48657	-	524.0	286	https://v12-1.orthodb.org/?query=3436906at4751	lipoyl synthase
+3438314at4751	Complete	MCFL01000016.1	105514	106245	+	258.9	206	https://v12-1.orthodb.org/?query=3438314at4751	mRNA turnover protein
+3438522at4751	Duplicated	MCFL01000006.1	484044	483474	-	91.1	101	https://v12-1.orthodb.org/?query=3438522at4751	pre rRNA processing protein
+3438522at4751	Duplicated	MCFL01000148.1	49776	49206	-	91.1	101	https://v12-1.orthodb.org/?query=3438522at4751	pre rRNA processing protein
+3438588at4751	Duplicated	MCFL01000001.1	809118	810594	+	157.2	149	https://v12-1.orthodb.org/?query=3438588at4751	arginine-tRNA-protein transferase
+3438588at4751	Duplicated	MCFL01000168.1	21216	22747	+	153.6	145	https://v12-1.orthodb.org/?query=3438588at4751	arginine-tRNA-protein transferase
+3439897at4751	Missing
+3439946at4751	Duplicated	MCFL01000059.1	33518	35051	+	439.1	363	https://v12-1.orthodb.org/?query=3439946at4751	methyltransferase
+3439946at4751	Duplicated	MCFL01000309.1	18547	20087	+	436.0	363	https://v12-1.orthodb.org/?query=3439946at4751	methyltransferase
+3440182at4751	Complete	MCFL01000001.1	484085	482893	-	459.7	289	https://v12-1.orthodb.org/?query=3440182at4751	Mitochondrial carrier
+3440381at4751	Complete	MCFL01000012.1	436317	436764	+	192.9	130	https://v12-1.orthodb.org/?query=3440381at4751	ribosomal protein
+3441678at4751	Complete	MCFL01000053.1	62858	64348	+	609.5	389	https://v12-1.orthodb.org/?query=3441678at4751	Argininosuccinate
+3441858at4751	Missing
+3442291at4751	Complete	MCFL01000012.1	433976	432993	-	255.6	274	https://v12-1.orthodb.org/?query=3442291at4751	porphobilinogen deaminase
+3442306at4751	Duplicated	MCFL01000034.1	67359	68734	+	620.2	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442306at4751	Duplicated	MCFL01000191.1	39175	40550	+	620.2	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442306at4751	Duplicated	MCFL01000010.1	172790	171396	-	586.4	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442373at4751	Duplicated	MCFL01000152.1	44650	46294	+	272.3	331	https://v12-1.orthodb.org/?query=3442373at4751	actin
+3442373at4751	Duplicated	MCFL01000046.1	159523	161185	+	269.4	326	https://v12-1.orthodb.org/?query=3442373at4751	actin
+3442488at4751	Complete	MCFL01000006.1	713227	716580	+	226.5	174	https://v12-1.orthodb.org/?query=3442488at4751	Kinase
+3442714at4751	Complete	MCFL01000005.1	408105	405152	-	200.9	158	https://v12-1.orthodb.org/?query=3442714at4751	pre-mRNA-splicing factor
+3443183at4751	Fragmented	MCFL01000099.1	38935	37864	-	268.3	287	https://v12-1.orthodb.org/?query=3443183at4751	nitrogen permease regulator
+3443896at4751	Duplicated	MCFL01000324.1	22198	24442	+	714.2	524	https://v12-1.orthodb.org/?query=3443896at4751	dihydrouridine synthase
+3443896at4751	Duplicated	MCFL01000026.1	21445	31412	+	709.0	524	https://v12-1.orthodb.org/?query=3443896at4751	dihydrouridine synthase
+3444009at4751	Complete	MCFL01000105.1	38527	39325	+	203.3	179	https://v12-1.orthodb.org/?query=3444009at4751	FAD synthase
+3444654at4751	Complete	MCFL01000025.1	314501	307537	-	430.6	1062	https://v12-1.orthodb.org/?query=3444654at4751	Rav1p_C domain-containing protein
+3444909at4751	Duplicated	MCFL01000141.1	14531	15618	+	384.6	277	https://v12-1.orthodb.org/?query=3444909at4751	carrier protein
+3444909at4751	Duplicated	MCFL01000024.1	334375	335414	+	384.4	277	https://v12-1.orthodb.org/?query=3444909at4751	carrier protein
+3445003at4751	Complete	MCFL01000022.1	235325	236648	+	254.7	303	https://v12-1.orthodb.org/?query=3445003at4751	histone acetyltransferase type b catalytic subunit
+3445007at4751	Missing
+3445447at4751	Complete	MCFL01000002.1	192561	193902	+	204.3	219	https://v12-1.orthodb.org/?query=3445447at4751	Oligosaccharyl transferase subunit
+3445454at4751	Duplicated	MCFL01000203.1	9912	5830	-	307.3	284	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3445454at4751	Duplicated	MCFL01000013.1	501748	500091	-	298.8	284	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3446109at4751	Duplicated	MCFL01000061.1	66190	71065	+	346.6	333	https://v12-1.orthodb.org/?query=3446109at4751	Phosphomevalonate kinase
+3446109at4751	Duplicated	MCFL01000052.1	162058	156148	-	340.1	333	https://v12-1.orthodb.org/?query=3446109at4751	Phosphomevalonate kinase
+3446158at4751	Complete	MCFL01000002.1	127878	125523	-	718.3	536	https://v12-1.orthodb.org/?query=3446158at4751	ubiquitin-like modifier-activating enzyme
+3446473at4751	Duplicated	MCFL01000006.1	555090	554014	-	118.1	202	https://v12-1.orthodb.org/?query=3446473at4751	FRG1
+3446473at4751	Duplicated	MCFL01000104.1	11436	4822	-	108.8	193	https://v12-1.orthodb.org/?query=3446473at4751	FRG1
+3446654at4751	Missing
+3447036at4751	Complete	MCFL01000005.1	548282	547679	-	329.5	179	https://v12-1.orthodb.org/?query=3447036at4751	Ubiquinol-cytochrome c reductase, iron-sulfur subunit
+3447994at4751	Missing
+3448007at4751	Duplicated	MCFL01000257.1	3277	13506	+	830.4	633	https://v12-1.orthodb.org/?query=3448007at4751	gtpase activating protein
+3448007at4751	Duplicated	MCFL01000003.1	530630	534448	+	794.6	629	https://v12-1.orthodb.org/?query=3448007at4751	gtpase activating protein
+3448036at4751	Duplicated	MCFL01000283.1	20241	21781	+	504.4	414	https://v12-1.orthodb.org/?query=3448036at4751	Folic acid synthesis protein
+3448036at4751	Duplicated	MCFL01000016.1	352812	362507	+	502.9	413	https://v12-1.orthodb.org/?query=3448036at4751	Folic acid synthesis protein
+3448058at4751	Complete	MCFL01000026.1	59749	60668	+	294.9	249	https://v12-1.orthodb.org/?query=3448058at4751	Pantoate-beta-alanine ligase
+3448533at4751	Complete	MCFL01000010.1	584548	569398	-	404.5	323	https://v12-1.orthodb.org/?query=3448533at4751	lariat debranching enzyme
+3448749at4751	Missing
+3448888at4751	Missing
+3449337at4751	Complete	MCFL01000371.1	7438	9301	+	241.9	377	https://v12-1.orthodb.org/?query=3449337at4751	GPI transamidase
+3449341at4751	Complete	MCFL01000032.1	63604	64358	+	131.6	148	https://v12-1.orthodb.org/?query=3449341at4751	mitochondrial ribosomal protein
+3449423at4751	Missing
+3449663at4751	Complete	MCFL01000043.1	23442	14081	-	334.0	488	https://v12-1.orthodb.org/?query=3449663at4751	Pseudouridine synthase
+3449898at4751	Complete	MCFL01000034.1	4607	2583	-	849.0	453	https://v12-1.orthodb.org/?query=3449898at4751	phosphatase 2a
+3449928at4751	Complete	MCFL01000026.1	232831	235831	+	268.2	327	https://v12-1.orthodb.org/?query=3449928at4751	wd repeat protein
+3449993at4751	Complete	MCFL01000004.1	404896	403961	-	480.8	257	https://v12-1.orthodb.org/?query=3449993at4751	ribosome biogenesis protein
+3450478at4751	Duplicated	MCFL01000007.1	55463	54923	-	229.8	141	https://v12-1.orthodb.org/?query=3450478at4751	Nuclear cap-binding protein subunit 2
+3450478at4751	Duplicated	MCFL01000262.1	13480	12940	-	229.8	141	https://v12-1.orthodb.org/?query=3450478at4751	Nuclear cap-binding protein subunit 2
+3450996at4751	Complete	MCFL01000003.1	334991	336314	+	463.6	323	https://v12-1.orthodb.org/?query=3450996at4751	Dehydrogenase
+3451209at4751	Complete	MCFL01000005.1	258565	257590	-	277.9	230	https://v12-1.orthodb.org/?query=3451209at4751	abc transporter
+3451477at4751	Missing
+3451854at4751	Duplicated	MCFL01000006.1	443771	444807	+	264.3	180	https://v12-1.orthodb.org/?query=3451854at4751	Vacuolar protein
+3451854at4751	Duplicated	MCFL01000148.1	16925	17965	+	264.3	180	https://v12-1.orthodb.org/?query=3451854at4751	Vacuolar protein
+3451918at4751	Missing
+3452134at4751	Duplicated	MCFL01000118.1	42561	41623	-	487.8	298	https://v12-1.orthodb.org/?query=3452134at4751	60s Acidic ribosomal protein
+3452134at4751	Duplicated	MCFL01000025.1	165011	164096	-	481.0	294	https://v12-1.orthodb.org/?query=3452134at4751	60s Acidic ribosomal protein
+3452526at4751	Duplicated	MCFL01000001.1	1072545	1072755	+	118.2	69	https://v12-1.orthodb.org/?query=3452526at4751	succinate dehydrogenase assembly factor
+3452526at4751	Duplicated	MCFL01000088.1	17354	17564	+	118.2	69	https://v12-1.orthodb.org/?query=3452526at4751	succinate dehydrogenase assembly factor
+3452589at4751	Complete	MCFL01000001.1	1334526	1333167	-	346.5	301	https://v12-1.orthodb.org/?query=3452589at4751	Translation initiation factor
+3452679at4751	Fragmented	MCFL01000036.1	106300	106462	+	48.1	44	https://v12-1.orthodb.org/?query=3452679at4751	cytochrome c oxidase
+3452739at4751	Duplicated	MCFL01000015.1	45356	46128	+	181.8	138	https://v12-1.orthodb.org/?query=3452739at4751	DNA repair protein
+3452739at4751	Duplicated	MCFL01000240.1	12080	12848	+	181.8	138	https://v12-1.orthodb.org/?query=3452739at4751	DNA repair protein
+3453377at4751	Fragmented	MCFL01000013.1	154869	156043	+	159.6	301	https://v12-1.orthodb.org/?query=3453377at4751	oligomeric golgi complex subunit 3
+3453453at4751	Complete	MCFL01000015.1	463665	463174	-	121.8	97	https://v12-1.orthodb.org/?query=3453453at4751	NADH-ubiquinone oxidoreductase
+3453803at4751	Duplicated	MCFL01000181.1	38232	34471	-	1257.5	1172	https://v12-1.orthodb.org/?query=3453803at4751	Smc2
+3453803at4751	Duplicated	MCFL01000032.1	160295	156555	-	1257.3	1170	https://v12-1.orthodb.org/?query=3453803at4751	Smc2
+3453897at4751	Duplicated	MCFL01000056.1	149646	151425	+	995.8	581	https://v12-1.orthodb.org/?query=3453897at4751	Bifunctional purine biosynthesis protein
+3453897at4751	Duplicated	MCFL01000007.1	10333	12097	+	994.2	578	https://v12-1.orthodb.org/?query=3453897at4751	Bifunctional purine biosynthesis protein
+3454445at4751	Complete	MCFL01000001.1	331028	331467	+	204.1	119	https://v12-1.orthodb.org/?query=3454445at4751	60s ribosomal protein
+3454496at4751	Missing
+3454592at4751	Complete	MCFL01000001.1	920771	918521	-	37.2	89	https://v12-1.orthodb.org/?query=3454592at4751	DUF833 domain-containing protein
+3454704at4751	Complete	MCFL01000023.1	319078	312978	-	594.9	1157	https://v12-1.orthodb.org/?query=3454704at4751	u3 small nucleolar rna-associated protein
+3455610at4751	Complete	MCFL01000202.1	7179	5493	-	419.7	324	https://v12-1.orthodb.org/?query=3455610at4751	V-ATPase subunit C
+3456028at4751	Complete	MCFL01000020.1	172635	172017	-	283.0	190	https://v12-1.orthodb.org/?query=3456028at4751	Imidazoleglycerol-phosphate deHydratase
+3456055at4751	Complete	MCFL01000105.1	5294	6896	+	868.6	509	https://v12-1.orthodb.org/?query=3456055at4751	GMP synthase 
+3456310at4751	Complete	MCFL01000004.1	577699	581232	+	1656.1	1030	https://v12-1.orthodb.org/?query=3456310at4751	DNA-directed RNA polymerase
+3456420at4751	Duplicated	MCFL01000071.1	100673	100195	-	128.8	84	https://v12-1.orthodb.org/?query=3456420at4751	RNA-binding protein
+3456420at4751	Duplicated	MCFL01000200.1	37526	37048	-	128.8	84	https://v12-1.orthodb.org/?query=3456420at4751	RNA-binding protein
+3456610at4751	Duplicated	MCFL01000060.1	97313	96552	-	227.4	143	https://v12-1.orthodb.org/?query=3456610at4751	HAM1
+3456610at4751	Duplicated	MCFL01000125.1	30724	29965	-	227.4	143	https://v12-1.orthodb.org/?query=3456610at4751	HAM1
+3456658at4751	Duplicated	MCFL01000014.1	421730	422259	+	206.5	160	https://v12-1.orthodb.org/?query=3456658at4751	6, 7-dimethyl-8-ribityllumazine synthase
+3456658at4751	Duplicated	MCFL01000237.1	4280	4809	+	206.5	160	https://v12-1.orthodb.org/?query=3456658at4751	6, 7-dimethyl-8-ribityllumazine synthase
+3457927at4751	Complete	MCFL01000041.1	127372	127855	+	115.4	108	https://v12-1.orthodb.org/?query=3457927at4751	V-type ATPase, G subunit
+3458008at4751	Duplicated	MCFL01000060.1	15971	15224	-	380.2	236	https://v12-1.orthodb.org/?query=3458008at4751	ATPase
+3458008at4751	Duplicated	MCFL01000061.1	3662	4409	+	380.2	236	https://v12-1.orthodb.org/?query=3458008at4751	ATPase
+3458075at4751	Complete	MCFL01000012.1	4607	3560	-	369.0	289	https://v12-1.orthodb.org/?query=3458075at4751	initiation factor
+3458254at4751	Complete	MCFL01000024.1	122393	120842	-	599.9	391	https://v12-1.orthodb.org/?query=3458254at4751	Homoserine O-acetyltransferase
+3458275at4751	Missing
+3458354at4751	Missing
+3458406at4751	Complete	MCFL01000004.1	75059	74276	-	215.4	216	https://v12-1.orthodb.org/?query=3458406at4751	ribosomal protein
+3458458at4751	Duplicated	MCFL01000025.1	26458	25583	-	154.5	144	https://v12-1.orthodb.org/?query=3458458at4751	kinase
+3458458at4751	Duplicated	MCFL01000389.1	13110	12235	-	154.5	144	https://v12-1.orthodb.org/?query=3458458at4751	kinase
+3458505at4751	Missing
+3458650at4751	Duplicated	MCFL01000128.1	15694	18019	+	319.6	447	https://v12-1.orthodb.org/?query=3458650at4751	Vacuolar protein
+3458650at4751	Duplicated	MCFL01000150.1	12861	15178	+	314.0	436	https://v12-1.orthodb.org/?query=3458650at4751	Vacuolar protein
+3458829at4751	Complete	MCFL01000001.1	425584	426457	+	436.0	276	https://v12-1.orthodb.org/?query=3458829at4751	ATP phosphoribosyltransferase
+3458896at4751	Complete	MCFL01000013.1	142692	144226	+	226.2	276	https://v12-1.orthodb.org/?query=3458896at4751	Beta subunit
+3458954at4751	Complete	MCFL01000033.1	52468	49372	-	465.7	340	https://v12-1.orthodb.org/?query=3458954at4751	Anthranilate phosphoribosyltransferase
+3459418at4751	Missing
+3459525at4751	Missing
+3459546at4751	Missing
+3459611at4751	Complete	MCFL01000019.1	68498	73683	+	679.0	532	https://v12-1.orthodb.org/?query=3459611at4751	U3 small nucleolar RNA-associated protein
+3459668at4751	Duplicated	MCFL01000272.1	17544	16731	-	185.2	185	https://v12-1.orthodb.org/?query=3459668at4751	u3 small nucleolar RNA-associated protein
+3459668at4751	Duplicated	MCFL01000022.1	264074	263261	-	184.8	185	https://v12-1.orthodb.org/?query=3459668at4751	u3 small nucleolar RNA-associated protein
+3459818at4751	Complete	MCFL01000204.1	10149	8964	-	630.8	337	https://v12-1.orthodb.org/?query=3459818at4751	PYRUVATE DEHYDROGENASE E1 COMPONENT BETA SUBUNIT
+3459831at4751	Duplicated	MCFL01000237.1	17605	25972	+	953.8	718	https://v12-1.orthodb.org/?query=3459831at4751	n-acetyl-gamma-glutamyl-phosphate reductase
+3459831at4751	Duplicated	MCFL01000014.1	437201	440172	+	949.7	713	https://v12-1.orthodb.org/?query=3459831at4751	n-acetyl-gamma-glutamyl-phosphate reductase
+3459834at4751	Missing
+3459837at4751	Complete	MCFL01000007.1	384441	397641	+	706.4	932	https://v12-1.orthodb.org/?query=3459837at4751	Structural maintenance of
+3460273at4751	Duplicated	MCFL01000156.1	50413	51506	+	471.0	275	https://v12-1.orthodb.org/?query=3460273at4751	Proteasome regulatory subunit
+3460273at4751	Duplicated	MCFL01000394.1	14178	15272	+	471.0	275	https://v12-1.orthodb.org/?query=3460273at4751	Proteasome regulatory subunit
+3460362at4751	Fragmented	MCFL01000044.1	76807	66987	-	729.2	1248	https://v12-1.orthodb.org/?query=3460362at4751	dopey
+3460547at4751	Missing
+3460564at4751	Complete	MCFL01000041.1	143101	142378	-	170.5	105	https://v12-1.orthodb.org/?query=3460564at4751	60s ribosomal protein
+3460578at4751	Duplicated	MCFL01000341.1	1485	2142	+	253.3	196	https://v12-1.orthodb.org/?query=3460578at4751	Phosphoribosyltransferase
+3460578at4751	Duplicated	MCFL01000031.1	75383	76040	+	249.1	196	https://v12-1.orthodb.org/?query=3460578at4751	Phosphoribosyltransferase
+3460748at4751	Duplicated	MCFL01000070.1	94766	88662	-	174.9	132	https://v12-1.orthodb.org/?query=3460748at4751	rRNA processing protein
+3460748at4751	Duplicated	MCFL01000021.1	212751	207085	-	174.6	132	https://v12-1.orthodb.org/?query=3460748at4751	rRNA processing protein
+3460852at4751	Missing
+3460874at4751	Complete	MCFL01000009.1	115293	114851	-	153.1	82	https://v12-1.orthodb.org/?query=3460874at4751	RNA polymerases I
+3460986at4751	Complete	MCFL01000022.1	66462	65903	-	120.3	100	https://v12-1.orthodb.org/?query=3460986at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+3461242at4751	Complete	MCFL01000001.1	128211	125142	-	563.7	651	https://v12-1.orthodb.org/?query=3461242at4751	F-box
+3461567at4751	Duplicated	MCFL01000021.1	387999	378826	-	556.0	436	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461567at4751	Duplicated	MCFL01000134.1	51731	42503	-	553.5	424	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461612at4751	Fragmented	MCFL01000044.1	58950	60375	+	339.9	555	https://v12-1.orthodb.org/?query=3461612at4751	ER membrane protein complex subunit 1
+3461633at4751	Duplicated	MCFL01000029.1	171054	169975	-	332.2	265	https://v12-1.orthodb.org/?query=3461633at4751	Methyltransferase
+3461633at4751	Duplicated	MCFL01000091.1	275	1333	+	311.2	265	https://v12-1.orthodb.org/?query=3461633at4751	Methyltransferase
+3461750at4751	Missing
+3461916at4751	Complete	MCFL01000005.1	192141	200554	+	958.6	1221	https://v12-1.orthodb.org/?query=3461916at4751	ribosomal RNA-processing protein
+3462240at4751	Complete	MCFL01000065.1	53627	52360	-	224.9	218	https://v12-1.orthodb.org/?query=3462240at4751	Nuclease
+3462595at4751	Complete	MCFL01000086.1	98001	95869	-	501.7	519	https://v12-1.orthodb.org/?query=3462595at4751	spindle pole body component
+3462735at4751	Missing
+3462868at4751	Missing
+3463135at4751	Complete	MCFL01000015.1	459425	460170	+	153.4	101	https://v12-1.orthodb.org/?query=3463135at4751	translation initiation factor
+3463185at4751	Complete	MCFL01000027.1	104328	96224	-	244.0	193	https://v12-1.orthodb.org/?query=3463185at4751	transporter
+3463964at4751	Duplicated	MCFL01000039.1	225849	225272	-	192.5	155	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3463964at4751	Duplicated	MCFL01000381.1	8941	16309	+	191.2	155	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3464052at4751	Fragmented	MCFL01000340.1	23810	19822	-	415.6	672	https://v12-1.orthodb.org/?query=3464052at4751	Trafficking protein particle complex subunit
+3464484at4751	Duplicated	MCFL01000115.1	55599	46309	-	598.5	518	https://v12-1.orthodb.org/?query=3464484at4751	exonuclease
+3464484at4751	Duplicated	MCFL01000062.1	63116	55685	-	593.7	508	https://v12-1.orthodb.org/?query=3464484at4751	exonuclease
+3464756at4751	Duplicated	MCFL01000004.1	907690	906448	-	230.8	279	https://v12-1.orthodb.org/?query=3464756at4751	TPR domain-containing protein
+3464756at4751	Duplicated	MCFL01000197.1	5205	3963	-	229.8	279	https://v12-1.orthodb.org/?query=3464756at4751	TPR domain-containing protein
+3464805at4751	Duplicated	MCFL01000112.1	51219	49207	-	775.8	497	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464805at4751	Duplicated	MCFL01000051.1	69756	67744	-	777.3	496	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464813at4751	Missing
+3465039at4751	Complete	MCFL01000001.1	442938	442108	-	224.4	182	https://v12-1.orthodb.org/?query=3465039at4751	Coiled-coil domain-containing protein
+3465065at4751	Fragmented	MCFL01000005.1	339015	338291	-	178.9	164	https://v12-1.orthodb.org/?query=3465065at4751	Pantetheine-phosphate adenylyltransferase
+3465142at4751	Complete	MCFL01000005.1	8695	7349	-	153.2	246	https://v12-1.orthodb.org/?query=3465142at4751	Ribosome biogenesis protein
+3465147at4751	Complete	MCFL01000030.1	227434	229769	+	285.2	488	https://v12-1.orthodb.org/?query=3465147at4751	SART-1 protein
+3465326at4751	Complete	MCFL01000024.1	243696	242005	-	274.8	350	https://v12-1.orthodb.org/?query=3465326at4751	DNA polymerase
+3465794at4751	Complete	MCFL01000045.1	25286	27580	+	157.7	344	https://v12-1.orthodb.org/?query=3465794at4751	RNA-binding
+3466011at4751	Complete	MCFL01000006.1	101681	103438	+	449.6	437	https://v12-1.orthodb.org/?query=3466011at4751	u3 small nucleolar rna-associated protein
+3466060at4751	Duplicated	MCFL01000111.1	45592	53664	+	555.0	622	https://v12-1.orthodb.org/?query=3466060at4751	MesA protein
+3466060at4751	Duplicated	MCFL01000021.1	305965	309278	+	555.8	609	https://v12-1.orthodb.org/?query=3466060at4751	MesA protein
+3466272at4751	Duplicated	MCFL01000221.1	20066	26896	+	743.7	640	https://v12-1.orthodb.org/?query=3466272at4751	Eukaryotic translation initiation factor
+3466272at4751	Duplicated	MCFL01000089.1	42973	49797	+	743.4	639	https://v12-1.orthodb.org/?query=3466272at4751	Eukaryotic translation initiation factor
+3466280at4751	Complete	MCFL01000016.1	465369	467136	+	533.5	394	https://v12-1.orthodb.org/?query=3466280at4751	Signalosome subunit 2
+3466340at4751	Duplicated	MCFL01000033.1	103820	104264	+	183.2	112	https://v12-1.orthodb.org/?query=3466340at4751	subunit F of V-type ATPase
+3466340at4751	Duplicated	MCFL01000429.1	7455	7899	+	183.2	112	https://v12-1.orthodb.org/?query=3466340at4751	subunit F of V-type ATPase
+3466372at4751	Missing
+3466538at4751	Complete	MCFL01000020.1	351578	352637	+	413.1	267	https://v12-1.orthodb.org/?query=3466538at4751	GPI transamidase
+3466615at4751	Complete	MCFL01000003.1	73036	72853	-	112.2	58	https://v12-1.orthodb.org/?query=3466615at4751	diphthamide biosynthesis protein
+3466637at4751	Complete	MCFL01000014.1	72192	72665	+	123.5	105	https://v12-1.orthodb.org/?query=3466637at4751	DNA-directed RNA polymerase I
+3466765at4751	Complete	MCFL01000003.1	189510	190508	+	258.5	218	https://v12-1.orthodb.org/?query=3466765at4751	protein phosphatase methylesterase
+3466794at4751	Missing
+3466916at4751	Missing
+3467000at4751	Missing
+3467231at4751	Complete	MCFL01000057.1	147452	141176	-	1569.9	904	https://v12-1.orthodb.org/?query=3467231at4751	tetrahydrofolate synthase
+3467243at4751	Duplicated	MCFL01000358.1	2067	3846	+	296.7	441	https://v12-1.orthodb.org/?query=3467243at4751	exocyst complex component
+3467243at4751	Duplicated	MCFL01000025.1	64869	66649	+	296.5	441	https://v12-1.orthodb.org/?query=3467243at4751	exocyst complex component
+3467445at4751	Missing
+3467459at4751	Missing
+3467514at4751	Missing
+3467582at4751	Complete	MCFL01000054.1	100472	99187	-	731.5	392	https://v12-1.orthodb.org/?query=3467582at4751	Elongation factor
+3467587at4751	Complete	MCFL01000007.1	519665	532851	+	457.8	501	https://v12-1.orthodb.org/?query=3467587at4751	acetyltransferase
+3467626at4751	Fragmented	MCFL01000039.1	169785	167694	-	564.4	631	https://v12-1.orthodb.org/?query=3467626at4751	AP-3 complex subunit delta
+3467923at4751	Missing
+3468237at4751	Missing
+3468362at4751	Duplicated	MCFL01000025.1	240330	246628	+	244.2	259	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468362at4751	Duplicated	MCFL01000369.1	10375	16684	+	244.0	259	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468493at4751	Missing
+3468662at4751	Complete	MCFL01000005.1	818034	810282	-	572.8	432	https://v12-1.orthodb.org/?query=3468662at4751	U4/U6.U5 tri-snRNP-associated protein
+3468692at4751	Duplicated	MCFL01000178.1	38546	24892	-	320.4	232	https://v12-1.orthodb.org/?query=3468692at4751	GDT1
+3468692at4751	Duplicated	MCFL01000004.1	604421	603710	-	321.5	231	https://v12-1.orthodb.org/?query=3468692at4751	GDT1
+3468770at4751	Complete	MCFL01000010.1	338213	337012	-	217.8	267	https://v12-1.orthodb.org/?query=3468770at4751	WD repeat-containing protein
+3468795at4751	Complete	MCFL01000058.1	99397	107040	+	598.6	689	https://v12-1.orthodb.org/?query=3468795at4751	vacuolar protein sorting-associated protein
+3468841at4751	Complete	MCFL01000077.1	79387	80234	+	278.2	197	https://v12-1.orthodb.org/?query=3468841at4751	atp synthase
+3468918at4751	Duplicated	MCFL01000011.1	104127	109739	+	378.6	323	https://v12-1.orthodb.org/?query=3468918at4751	Mitochondrial processing peptidase alpha subunit
+3468918at4751	Duplicated	MCFL01000139.1	49312	50774	+	378.4	323	https://v12-1.orthodb.org/?query=3468918at4751	Mitochondrial processing peptidase alpha subunit
+3469091at4751	Missing
+3469538at4751	Duplicated	MCFL01000114.1	69401	70934	+	560.9	433	https://v12-1.orthodb.org/?query=3469538at4751	wd repeat protein
+3469538at4751	Duplicated	MCFL01000008.1	600393	612300	+	559.0	433	https://v12-1.orthodb.org/?query=3469538at4751	wd repeat protein
+3469547at4751	Complete	MCFL01000023.1	388273	389224	+	336.2	245	https://v12-1.orthodb.org/?query=3469547at4751	3-methyl-2-oxobutanoate hydroxymethyltransferase
+3469778at4751	Missing
+3470025at4751	Duplicated	MCFL01000143.1	6118	11411	+	539.5	534	https://v12-1.orthodb.org/?query=3470025at4751	ribosome biogenesis protein
+3470025at4751	Duplicated	MCFL01000004.1	284314	289611	+	538.6	534	https://v12-1.orthodb.org/?query=3470025at4751	ribosome biogenesis protein
+3470094at4751	Duplicated	MCFL01000312.1	6060	4253	-	467.6	395	https://v12-1.orthodb.org/?query=3470094at4751	Coatomer subunit delta
+3470094at4751	Duplicated	MCFL01000004.1	713499	711690	-	466.8	395	https://v12-1.orthodb.org/?query=3470094at4751	Coatomer subunit delta
+3470174at4751	Complete	MCFL01000023.1	140503	141619	+	587.0	310	https://v12-1.orthodb.org/?query=3470174at4751	ATPase
+3470295at4751	Missing
+3470397at4751	Missing
+3470444at4751	Complete	MCFL01000031.1	242407	234800	-	794.9	686	https://v12-1.orthodb.org/?query=3470444at4751	Vac14
+3470484at4751	Duplicated	MCFL01000003.1	38973	35965	-	494.5	355	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470484at4751	Duplicated	MCFL01000268.1	10870	7309	-	485.1	354	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470561at4751	Complete	MCFL01000001.1	160951	154966	-	774.9	413	https://v12-1.orthodb.org/?query=3470561at4751	Eukaryotic release factor 1
+3470904at4751	Duplicated	MCFL01000061.1	74605	65048	-	155.5	213	https://v12-1.orthodb.org/?query=3470904at4751	ubiquitin-protein ligase E3
+3470904at4751	Duplicated	MCFL01000052.1	159696	163231	+	151.6	211	https://v12-1.orthodb.org/?query=3470904at4751	ubiquitin-protein ligase E3
+3471217at4751	Duplicated	MCFL01000003.1	699942	701615	+	576.8	467	https://v12-1.orthodb.org/?query=3471217at4751	u3 small nucleolar rna-associated protein
+3471217at4751	Duplicated	MCFL01000082.1	68301	69984	+	558.6	467	https://v12-1.orthodb.org/?query=3471217at4751	u3 small nucleolar rna-associated protein
+3471362at4751	Missing
+3471485at4751	Complete	MCFL01000054.1	15549	13919	-	509.0	445	https://v12-1.orthodb.org/?query=3471485at4751	ubiquitin
+3471660at4751	Duplicated	MCFL01000291.1	12249	9709	-	549.7	559	https://v12-1.orthodb.org/?query=3471660at4751	Ubiquitin carboxyl-terminal hydrolase
+3471660at4751	Duplicated	MCFL01000073.1	35885	33345	-	541.3	559	https://v12-1.orthodb.org/?query=3471660at4751	Ubiquitin carboxyl-terminal hydrolase
+3471771at4751	Fragmented	MCFL01000026.1	62892	65418	+	449.8	731	https://v12-1.orthodb.org/?query=3471771at4751	Guanine nucleotide exchange factor
+3471806at4751	Duplicated	MCFL01000051.1	109383	108857	-	173.5	131	https://v12-1.orthodb.org/?query=3471806at4751	Ubiquitin fusion degradation protein
+3471806at4751	Duplicated	MCFL01000333.1	2341	1811	-	173.5	131	https://v12-1.orthodb.org/?query=3471806at4751	Ubiquitin fusion degradation protein
+3471928at4751	Duplicated	MCFL01000024.1	12638	7324	-	274.3	254	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3471928at4751	Duplicated	MCFL01000432.1	2044	693	-	284.1	253	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3471928at4751	Duplicated	MCFL01000018.1	451656	450191	-	293.8	251	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3472063at4751	Missing
+3472301at4751	Missing
+3472378at4751	Duplicated	MCFL01000001.1	448979	460724	+	146.2	102	https://v12-1.orthodb.org/?query=3472378at4751	Mitochondrial intermembrane space import and assembly protein
+3472378at4751	Duplicated	MCFL01000245.1	20110	24785	+	145.0	99	https://v12-1.orthodb.org/?query=3472378at4751	Mitochondrial intermembrane space import and assembly protein
+3472390at4751	Duplicated	MCFL01000222.1	29498	30101	+	95.0	122	https://v12-1.orthodb.org/?query=3472390at4751	Mog1
+3472390at4751	Duplicated	MCFL01000072.1	92367	92985	+	94.8	120	https://v12-1.orthodb.org/?query=3472390at4751	Mog1
+3472520at4751	Complete	MCFL01000024.1	123634	116147	-	644.8	469	https://v12-1.orthodb.org/?query=3472520at4751	Prp4
+3472789at4751	Complete	MCFL01000009.1	366944	366429	-	146.8	83	https://v12-1.orthodb.org/?query=3472789at4751	ribosomal protein
+3472827at4751	Missing
+3472861at4751	Missing
+3472996at4751	Duplicated	MCFL01000011.1	99156	101753	+	333.3	322	https://v12-1.orthodb.org/?query=3472996at4751	transcription factor
+3472996at4751	Duplicated	MCFL01000139.1	44467	47090	+	332.7	321	https://v12-1.orthodb.org/?query=3472996at4751	transcription factor
+3473148at4751	Fragmented	MCFL01000007.1	556924	555394	-	190.0	243	https://v12-1.orthodb.org/?query=3473148at4751	AP-3 complex subunit mu
+3473290at4751	Duplicated	MCFL01000015.1	44016	43010	-	382.4	274	https://v12-1.orthodb.org/?query=3473290at4751	Methylthioadenosine phosphorylase
+3473290at4751	Duplicated	MCFL01000240.1	10742	9736	-	382.4	274	https://v12-1.orthodb.org/?query=3473290at4751	Methylthioadenosine phosphorylase
+3473385at4751	Duplicated	MCFL01000024.1	111931	108391	-	1418.8	1011	https://v12-1.orthodb.org/?query=3473385at4751	Ribosome biogenesis protein
+3473385at4751	Duplicated	MCFL01000292.1	26038	22493	-	1408.6	1011	https://v12-1.orthodb.org/?query=3473385at4751	Ribosome biogenesis protein
+3473690at4751	Duplicated	MCFL01000026.1	14822	15187	+	113.4	81	https://v12-1.orthodb.org/?query=3473690at4751	iron-sulfur cluster assembly protein
+3473690at4751	Duplicated	MCFL01000324.1	7815	8182	+	113.4	81	https://v12-1.orthodb.org/?query=3473690at4751	iron-sulfur cluster assembly protein
+3473728at4751	Complete	MCFL01000026.1	84788	97060	+	539.5	393	https://v12-1.orthodb.org/?query=3473728at4751	nuclear elongation and deformation 1 protein
+3473837at4751	Complete	MCFL01000048.1	105384	93403	-	225.2	263	https://v12-1.orthodb.org/?query=3473837at4751	splicing factor U2AF
+3473875at4751	Complete	MCFL01000019.1	81152	79757	-	281.8	272	https://v12-1.orthodb.org/?query=3473875at4751	UBX domain-containing protein
+3473906at4751	Complete	MCFL01000026.1	337289	339007	+	1034.7	520	https://v12-1.orthodb.org/?query=3473906at4751	elongator complex
+3474018at4751	Fragmented	MCFL01000010.1	513592	511685	-	277.6	412	https://v12-1.orthodb.org/?query=3474018at4751	histone transcription regulator
+3474276at4751	Fragmented	MCFL01000039.1	22341	20870	-	222.4	295	https://v12-1.orthodb.org/?query=3474276at4751	UBX domain-containing protein
+3474378at4751	Complete	MCFL01000049.1	55535	56007	+	84.1	91	https://v12-1.orthodb.org/?query=3474378at4751	tubulin-specific chaperone a
+3474582at4751	Complete	MCFL01000012.1	302070	300184	-	630.5	533	https://v12-1.orthodb.org/?query=3474582at4751	WD repeat-containing protein
+3474703at4751	Missing
+3474790at4751	Complete	MCFL01000011.1	465816	460518	-	334.9	309	https://v12-1.orthodb.org/?query=3474790at4751	protein
+3474889at4751	Complete	MCFL01000023.1	111499	111025	-	145.7	93	https://v12-1.orthodb.org/?query=3474889at4751	iron sulfur assembly protein
+3475024at4751	Complete	MCFL01000156.1	34839	35556	+	369.0	227	https://v12-1.orthodb.org/?query=3475024at4751	ribosomal protein
+3475190at4751	Fragmented	MCFL01000020.1	379698	375301	-	361.2	496	https://v12-1.orthodb.org/?query=3475190at4751	cohesin
+3475246at4751	Complete	MCFL01000065.1	26767	29699	+	499.6	541	https://v12-1.orthodb.org/?query=3475246at4751	transporter
+3475403at4751	Duplicated	MCFL01000014.1	526649	536047	+	611.9	735	https://v12-1.orthodb.org/?query=3475403at4751	BRO1
+3475403at4751	Duplicated	MCFL01000049.1	144012	134553	-	611.7	735	https://v12-1.orthodb.org/?query=3475403at4751	BRO1
+3475447at4751	Missing
+3475694at4751	Complete	MCFL01000016.1	464534	464158	-	88.7	68	https://v12-1.orthodb.org/?query=3475694at4751	programmed cell death protein
+3475862at4751	Duplicated	MCFL01000094.1	47992	51359	+	336.5	301	https://v12-1.orthodb.org/?query=3475862at4751	protein MEMO1
+3475862at4751	Duplicated	MCFL01000014.1	342279	343566	+	331.0	299	https://v12-1.orthodb.org/?query=3475862at4751	protein MEMO1
+3476081at4751	Complete	MCFL01000080.1	35076	43432	+	177.4	182	https://v12-1.orthodb.org/?query=3476081at4751	tryptophanyl-trna synthetase
+3476115at4751	Duplicated	MCFL01000265.1	30255	28152	-	290.2	380	https://v12-1.orthodb.org/?query=3476115at4751	Pig-U
+3476115at4751	Duplicated	MCFL01000062.1	122034	119940	-	287.3	380	https://v12-1.orthodb.org/?query=3476115at4751	Pig-U
+3476271at4751	Complete	MCFL01000059.1	13883	18404	+	900.9	1010	https://v12-1.orthodb.org/?query=3476271at4751	rapamycin-insensitive companion of mTOR
+3476375at4751	Complete	MCFL01000019.1	104559	108165	+	414.1	730	https://v12-1.orthodb.org/?query=3476375at4751	exportin
+3476380at4751	Duplicated	MCFL01000032.1	7170	6046	-	181.0	167	https://v12-1.orthodb.org/?query=3476380at4751	Nucleolar protein
+3476380at4751	Duplicated	MCFL01000034.1	299752	290425	-	180.0	167	https://v12-1.orthodb.org/?query=3476380at4751	Nucleolar protein
+3476409at4751	Duplicated	MCFL01000029.1	221160	226435	+	576.9	447	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476409at4751	Duplicated	MCFL01000188.1	29223	39104	+	575.4	447	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476442at4751	Missing
+3476456at4751	Missing
+3476513at4751	Fragmented	MCFL01000046.1	22898	25459	+	174.0	523	https://v12-1.orthodb.org/?query=3476513at4751	dna polymerase
+3476525at4751	Duplicated	MCFL01000272.1	525	2381	+	584.6	485	https://v12-1.orthodb.org/?query=3476525at4751	Protein arginine n-methyltransferase
+3476525at4751	Duplicated	MCFL01000022.1	246203	248055	+	584.4	484	https://v12-1.orthodb.org/?query=3476525at4751	Protein arginine n-methyltransferase
+3476863at4751	Duplicated	MCFL01000099.1	62937	62112	-	282.0	198	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3476863at4751	Duplicated	MCFL01000001.1	567116	565787	-	280.8	198	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3477111at4751	Complete	MCFL01000007.1	400392	403359	+	360.6	352	https://v12-1.orthodb.org/?query=3477111at4751	hormone-sensitive lipase
+3477244at4751	Complete	MCFL01000014.1	259145	258522	-	242.1	176	https://v12-1.orthodb.org/?query=3477244at4751	Yju2
+3477299at4751	Fragmented	MCFL01000031.1	226759	228630	+	111.8	148	https://v12-1.orthodb.org/?query=3477299at4751	Histone acetyltransferase
+3477334at4751	Complete	MCFL01000034.1	147302	146077	-	428.7	280	https://v12-1.orthodb.org/?query=3477334at4751	protein kinase
+3477501at4751	Missing
+3477552at4751	Duplicated	MCFL01000138.1	54360	49170	-	166.1	165	https://v12-1.orthodb.org/?query=3477552at4751	transporter
+3477552at4751	Duplicated	MCFL01000003.1	1085290	1080049	-	162.6	165	https://v12-1.orthodb.org/?query=3477552at4751	transporter
+3477629at4751	Duplicated	MCFL01000052.1	127104	139190	+	568.1	486	https://v12-1.orthodb.org/?query=3477629at4751	spindle pole body
+3477629at4751	Duplicated	MCFL01000061.1	106521	99414	-	545.0	485	https://v12-1.orthodb.org/?query=3477629at4751	spindle pole body
+3477896at4751	Missing
+3478401at4751	Complete	MCFL01000005.1	306004	302985	-	405.1	693	https://v12-1.orthodb.org/?query=3478401at4751	Exocyst complex component
+3478684at4751	Complete	MCFL01000022.1	280023	266393	-	382.5	327	https://v12-1.orthodb.org/?query=3478684at4751	GTPase activating protein
+3478817at4751	Complete	MCFL01000023.1	112036	117455	+	333.7	303	https://v12-1.orthodb.org/?query=3478817at4751	transferase
+3478826at4751	Duplicated	MCFL01000317.1	14544	8090	-	256.4	144	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478826at4751	Duplicated	MCFL01000047.1	129361	121998	-	256.9	143	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478836at4751	Duplicated	MCFL01000031.1	310481	311503	+	223.0	162	https://v12-1.orthodb.org/?query=3478836at4751	Charged multivesicular body protein
+3478836at4751	Duplicated	MCFL01000073.1	18496	19512	+	223.0	162	https://v12-1.orthodb.org/?query=3478836at4751	Charged multivesicular body protein
+3478881at4751	Complete	MCFL01000009.1	187664	189558	+	377.8	343	https://v12-1.orthodb.org/?query=3478881at4751	tRNA (adenine-n -)-methyltransferase non-catalytic subunit
+3478907at4751	Missing
+3479070at4751	Duplicated	MCFL01000003.1	650855	649953	-	304.5	163	https://v12-1.orthodb.org/?query=3479070at4751	60S ribosomal protein
+3479070at4751	Duplicated	MCFL01000082.1	24406	23508	-	294.4	163	https://v12-1.orthodb.org/?query=3479070at4751	60S ribosomal protein
+3479086at4751	Missing
+3479150at4751	Duplicated	MCFL01000031.1	301513	297882	-	126.7	107	https://v12-1.orthodb.org/?query=3479150at4751	acyl carrier protein
+3479150at4751	Duplicated	MCFL01000073.1	14789	6127	-	137.3	105	https://v12-1.orthodb.org/?query=3479150at4751	acyl carrier protein
+3479210at4751	Complete	MCFL01000028.1	251710	254072	+	394.0	560	https://v12-1.orthodb.org/?query=3479210at4751	Actin-related protein
+3479320at4751	Complete	MCFL01000010.1	585114	587885	+	744.2	498	https://v12-1.orthodb.org/?query=3479320at4751	Glutaminyl-tRNA synthetase
+3479467at4751	Complete	MCFL01000002.1	1060044	1060758	+	112.1	97	https://v12-1.orthodb.org/?query=3479467at4751	Prefoldin
+3479511at4751	Duplicated	MCFL01000007.1	193430	190693	-	800.3	449	https://v12-1.orthodb.org/?query=3479511at4751	Adenylosuccinate lyase
+3479511at4751	Duplicated	MCFL01000269.1	24156	22719	-	800.0	449	https://v12-1.orthodb.org/?query=3479511at4751	Adenylosuccinate lyase
+3479683at4751	Complete	MCFL01000016.1	56361	53106	-	379.9	495	https://v12-1.orthodb.org/?query=3479683at4751	DNA repair protein
+3479709at4751	Complete	MCFL01000015.1	23181	23985	+	229.5	185	https://v12-1.orthodb.org/?query=3479709at4751	Mitochondrial distribution and morphology 34 protein
+3479765at4751	Missing
+3479777at4751	Missing
+3479875at4751	Duplicated	MCFL01000039.1	68915	68303	-	156.2	144	https://v12-1.orthodb.org/?query=3479875at4751	Vid24
+3479875at4751	Duplicated	MCFL01000189.1	13058	12447	-	156.2	144	https://v12-1.orthodb.org/?query=3479875at4751	Vid24
+3479918at4751	Missing
+3480167at4751	Complete	MCFL01000014.1	492136	486047	-	1088.6	603	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480195at4751	Missing
+3480240at4751	Missing
+3480381at4751	Duplicated	MCFL01000005.1	833290	832390	-	246.9	200	https://v12-1.orthodb.org/?query=3480381at4751	RNA polymerase
+3480381at4751	Duplicated	MCFL01000285.1	4562	3661	-	246.9	200	https://v12-1.orthodb.org/?query=3480381at4751	RNA polymerase
+3480392at4751	Duplicated	MCFL01000022.1	270035	267950	-	140.4	298	https://v12-1.orthodb.org/?query=3480392at4751	sas10
+3480392at4751	Duplicated	MCFL01000272.1	26247	21423	-	142.9	278	https://v12-1.orthodb.org/?query=3480392at4751	sas10
+3480423at4751	Duplicated	MCFL01000030.1	262653	261430	-	330.4	331	https://v12-1.orthodb.org/?query=3480423at4751	RNA 3'-terminal phosphate cyclase
+3480423at4751	Duplicated	MCFL01000445.1	7388	6145	-	329.5	331	https://v12-1.orthodb.org/?query=3480423at4751	RNA 3'-terminal phosphate cyclase
+3480460at4751	Complete	MCFL01000113.1	21737	20621	-	460.3	319	https://v12-1.orthodb.org/?query=3480460at4751	dihydroorotase
+3480490at4751	Complete	MCFL01000065.1	49872	55810	+	355.9	395	https://v12-1.orthodb.org/?query=3480490at4751	kinase
+3480586at4751	Complete	MCFL01000010.1	579541	577175	-	96.9	86	https://v12-1.orthodb.org/?query=3480586at4751	Dre2
+3480636at4751	Complete	MCFL01000025.1	30461	32933	+	490.6	651	https://v12-1.orthodb.org/?query=3480636at4751	trna ligase
+3480641at4751	Missing
+3480722at4751	Complete	MCFL01000053.1	36446	41813	+	1525.6	918	https://v12-1.orthodb.org/?query=3480722at4751	Glutamate dehydrogenase
+3480730at4751	Duplicated	MCFL01000183.1	29213	25403	-	1397.7	974	https://v12-1.orthodb.org/?query=3480730at4751	Translation Initiation Factor
+3480730at4751	Duplicated	MCFL01000021.1	84824	81241	-	1399.2	972	https://v12-1.orthodb.org/?query=3480730at4751	Translation Initiation Factor
+3480760at4751	Complete	MCFL01000004.1	769484	770126	+	383.9	208	https://v12-1.orthodb.org/?query=3480760at4751	ribosomal protein
+3480833at4751	Complete	MCFL01000016.1	331001	329507	-	208.7	259	https://v12-1.orthodb.org/?query=3480833at4751	Protein hgh1
+3480968at4751	Duplicated	MCFL01000010.1	41657	43488	+	417.9	442	https://v12-1.orthodb.org/?query=3480968at4751	nucleolar complex protein
+3480968at4751	Duplicated	MCFL01000402.1	8060	9891	+	417.8	442	https://v12-1.orthodb.org/?query=3480968at4751	nucleolar complex protein
+3481039at4751	Missing
+3481237at4751	Duplicated	MCFL01000022.1	311382	312519	+	84.4	99	https://v12-1.orthodb.org/?query=3481237at4751	clathrin light chain
+3481237at4751	Duplicated	MCFL01000239.1	17225	18363	+	84.0	99	https://v12-1.orthodb.org/?query=3481237at4751	clathrin light chain
+3481452at4751	Missing
+3481518at4751	Complete	MCFL01000092.1	16072	24346	+	461.2	496	https://v12-1.orthodb.org/?query=3481518at4751	Prp31
+3481556at4751	Duplicated	MCFL01000003.1	284939	285966	+	147.8	194	https://v12-1.orthodb.org/?query=3481556at4751	splicing factor
+3481556at4751	Duplicated	MCFL01000223.1	3062	4077	+	147.8	194	https://v12-1.orthodb.org/?query=3481556at4751	splicing factor
+3481680at4751	Complete	MCFL01000031.1	265495	264442	-	214.6	236	https://v12-1.orthodb.org/?query=3481680at4751	DnaJ
+3481859at4751	Duplicated	MCFL01000230.1	22456	23717	+	368.0	272	https://v12-1.orthodb.org/?query=3481859at4751	kinase
+3481859at4751	Duplicated	MCFL01000131.1	41192	42453	+	367.4	272	https://v12-1.orthodb.org/?query=3481859at4751	kinase
+3481928at4751	Missing
+3482040at4751	Fragmented	MCFL01000375.1	2484	471	-	251.4	292	https://v12-1.orthodb.org/?query=3482040at4751	G patch domain-containing protein
+3482177at4751	Duplicated	MCFL01000013.1	353273	353918	+	222.3	179	https://v12-1.orthodb.org/?query=3482177at4751	phosphoribosylglycinamide formyltransferase
+3482177at4751	Duplicated	MCFL01000093.1	81820	82465	+	220.6	179	https://v12-1.orthodb.org/?query=3482177at4751	phosphoribosylglycinamide formyltransferase
+3482369at4751	Complete	MCFL01000004.1	536236	530591	-	340.8	455	https://v12-1.orthodb.org/?query=3482369at4751	Trs85
+3482403at4751	Complete	MCFL01000002.1	192188	190689	-	216.7	388	https://v12-1.orthodb.org/?query=3482403at4751	origin recognition complex subunit
+3482729at4751	Duplicated	MCFL01000372.1	14082	6001	-	1442.9	2155	https://v12-1.orthodb.org/?query=3482729at4751	U3 small nucleolar RNA-associated protein
+3482729at4751	Duplicated	MCFL01000005.1	76064	67970	-	1457.3	2152	https://v12-1.orthodb.org/?query=3482729at4751	U3 small nucleolar RNA-associated protein
+3482757at4751	Complete	MCFL01000035.1	101912	101501	-	156.1	107	https://v12-1.orthodb.org/?query=3482757at4751	RNA-binding protein s
+3483030at4751	Missing
+3483123at4751	Missing
+3483269at4751	Duplicated	MCFL01000005.1	412136	412579	+	134.5	116	https://v12-1.orthodb.org/?query=3483269at4751	ribosomal protein
+3483269at4751	Duplicated	MCFL01000209.1	5172	5615	+	134.5	116	https://v12-1.orthodb.org/?query=3483269at4751	ribosomal protein
+3483326at4751	Duplicated	MCFL01000004.1	487824	488949	+	512.1	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483326at4751	Duplicated	MCFL01000225.1	36481	38530	+	488.7	304	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483333at4751	Missing
+3483416at4751	Complete	MCFL01000011.1	549808	547112	-	1141.0	752	https://v12-1.orthodb.org/?query=3483416at4751	regulatory subunit of 26S proteasome
+3483628at4751	Duplicated	MCFL01000024.1	238165	237223	-	216.4	273	https://v12-1.orthodb.org/?query=3483628at4751	Replication termination factor
+3483628at4751	Duplicated	MCFL01000120.1	8242	7300	-	215.5	273	https://v12-1.orthodb.org/?query=3483628at4751	Replication termination factor
+3483742at4751	Duplicated	MCFL01000279.1	22313	23681	+	371.6	424	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483742at4751	Duplicated	MCFL01000045.1	159254	167577	+	372.2	382	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483742at4751	Duplicated	MCFL01000254.1	11219	12377	+	351.7	367	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483742at4751	Duplicated	MCFL01000008.1	122417	123568	+	351.4	365	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483811at4751	Duplicated	MCFL01000009.1	548269	544331	-	584.5	421	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483811at4751	Duplicated	MCFL01000129.1	32192	30675	-	583.4	421	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483942at4751	Complete	MCFL01000006.1	193894	194347	+	191.0	134	https://v12-1.orthodb.org/?query=3483942at4751	Peptidyl-prolyl cis-trans isomerase
+3484061at4751	Fragmented	MCFL01000014.1	155032	158468	+	372.4	754	https://v12-1.orthodb.org/?query=3484061at4751	sister chromatid cohesion
+3484075at4751	Missing
+3484124at4751	Complete	MCFL01000031.1	70093	71283	+	131.2	217	https://v12-1.orthodb.org/?query=3484124at4751	GPALPP motifs-containing protein
+3484127at4751	Duplicated	MCFL01000002.1	64267	73666	+	496.7	568	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484127at4751	Duplicated	MCFL01000117.1	52755	55143	+	500.3	565	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484129at4751	Complete	MCFL01000011.1	324798	326094	+	427.7	444	https://v12-1.orthodb.org/?query=3484129at4751	GTP-binding protein
+3484401at4751	Complete	MCFL01000074.1	32254	30829	-	670.1	487	https://v12-1.orthodb.org/?query=3484401at4751	Coronin
+3484492at4751	Duplicated	MCFL01000342.1	14624	15724	+	355.0	257	https://v12-1.orthodb.org/?query=3484492at4751	ubiquitin carboxyl-terminal hydrolase
+3484492at4751	Duplicated	MCFL01000003.1	370275	371496	+	344.0	257	https://v12-1.orthodb.org/?query=3484492at4751	ubiquitin carboxyl-terminal hydrolase
+3484501at4751	Complete	MCFL01000156.1	30609	31554	+	123.9	174	https://v12-1.orthodb.org/?query=3484501at4751	Splicing factor
+3484576at4751	Missing
+3484897at4751	Missing
+3485422at4751	Complete	MCFL01000019.1	252074	252542	+	140.9	104	https://v12-1.orthodb.org/?query=3485422at4751	ribosomal protein
+3485658at4751	Complete	MCFL01000151.1	53908	48606	-	267.9	193	https://v12-1.orthodb.org/?query=3485658at4751	cleavage and polyadenylation specificity factor
+3485782at4751	Duplicated	MCFL01000027.1	311124	310339	-	287.9	193	https://v12-1.orthodb.org/?query=3485782at4751	synthase
+3485782at4751	Duplicated	MCFL01000025.1	373026	374012	+	280.5	193	https://v12-1.orthodb.org/?query=3485782at4751	synthase
+3485823at4751	Fragmented	MCFL01000023.1	252172	254864	+	442.1	520	https://v12-1.orthodb.org/?query=3485823at4751	rna polymerase ii elongator
+3486446at4751	Complete	MCFL01000033.1	90734	88567	-	462.8	345	https://v12-1.orthodb.org/?query=3486446at4751	bystin
+3486526at4751	Duplicated	MCFL01000036.1	160281	172349	+	778.7	790	https://v12-1.orthodb.org/?query=3486526at4751	pre-mRNA-splicing factor
+3486526at4751	Duplicated	MCFL01000096.1	34721	22674	-	787.9	786	https://v12-1.orthodb.org/?query=3486526at4751	pre-mRNA-splicing factor
+3486676at4751	Complete	MCFL01000019.1	244056	242706	-	233.3	230	https://v12-1.orthodb.org/?query=3486676at4751	kinase
+3486889at4751	Complete	MCFL01000026.1	264424	267013	+	472.0	546	https://v12-1.orthodb.org/?query=3486889at4751	heat shock protein
+3486891at4751	Missing
+3486904at4751	Missing
+3487068at4751	Complete	MCFL01000005.1	664065	665044	+	296.2	257	https://v12-1.orthodb.org/?query=3487068at4751	Delta
+3487130at4751	Missing
+3487241at4751	Complete	MCFL01000088.1	93899	94879	+	299.4	256	https://v12-1.orthodb.org/?query=3487241at4751	RRP45
+3487433at4751	Missing
+3487559at4751	Duplicated	MCFL01000290.1	9422	16713	+	512.8	324	https://v12-1.orthodb.org/?query=3487559at4751	Diphosphomevalonate decarboxylase
+3487559at4751	Duplicated	MCFL01000067.1	44656	51890	+	511.5	324	https://v12-1.orthodb.org/?query=3487559at4751	Diphosphomevalonate decarboxylase
+3487715at4751	Duplicated	MCFL01000181.1	7456	6644	-	175.9	136	https://v12-1.orthodb.org/?query=3487715at4751	RNA-binding protein
+3487715at4751	Duplicated	MCFL01000032.1	129667	129091	-	183.2	135	https://v12-1.orthodb.org/?query=3487715at4751	RNA-binding protein
+3487743at4751	Duplicated	MCFL01000031.1	160095	159444	-	148.6	120	https://v12-1.orthodb.org/?query=3487743at4751	phosphatase
+3487743at4751	Duplicated	MCFL01000142.1	31356	30726	-	148.2	120	https://v12-1.orthodb.org/?query=3487743at4751	phosphatase
+3487796at4751	Complete	MCFL01000006.1	188271	186833	-	397.6	323	https://v12-1.orthodb.org/?query=3487796at4751	ceramide glucosyltransferase
+3487821at4751	Duplicated	MCFL01000035.1	166649	167711	+	100.8	101	https://v12-1.orthodb.org/?query=3487821at4751	coiled-coil domain-containing protein
+3487821at4751	Duplicated	MCFL01000159.1	23256	24318	+	100.8	101	https://v12-1.orthodb.org/?query=3487821at4751	coiled-coil domain-containing protein
+3487871at4751	Complete	MCFL01000020.1	296577	297316	+	153.1	164	https://v12-1.orthodb.org/?query=3487871at4751	methyltransferase
+3488032at4751	Duplicated	MCFL01000012.1	538852	538184	-	256.0	131	https://v12-1.orthodb.org/?query=3488032at4751	NADH-ubiquinone oxidoreductase 23 kda subunit
+3488032at4751	Duplicated	MCFL01000062.1	17550	16884	-	256.0	131	https://v12-1.orthodb.org/?query=3488032at4751	NADH-ubiquinone oxidoreductase 23 kda subunit
+3488283at4751	Missing
+3488325at4751	Complete	MCFL01000004.1	988314	981732	-	252.6	350	https://v12-1.orthodb.org/?query=3488325at4751	ENTH domain-containing protein
+3488361at4751	Complete	MCFL01000055.1	36895	39745	+	110.4	147	https://v12-1.orthodb.org/?query=3488361at4751	endoplasmic reticulum
+3488449at4751	Duplicated	MCFL01000088.1	51350	62398	+	1036.7	831	https://v12-1.orthodb.org/?query=3488449at4751	coatomer gamma subunit
+3488449at4751	Duplicated	MCFL01000001.1	1113852	1127527	+	1050.6	830	https://v12-1.orthodb.org/?query=3488449at4751	coatomer gamma subunit
+3488874at4751	Complete	MCFL01000020.1	207211	205645	-	689.0	456	https://v12-1.orthodb.org/?query=3488874at4751	d-lactate dehydrogenase
+3488946at4751	Complete	MCFL01000002.1	607056	613025	+	727.0	390	https://v12-1.orthodb.org/?query=3488946at4751	Tryptophanyl-tRNA synthetase
+3489288at4751	Complete	MCFL01000019.1	388399	391150	+	824.9	876	https://v12-1.orthodb.org/?query=3489288at4751	nuclease
+3489309at4751	Missing
+3489365at4751	Complete	MCFL01000016.1	52370	52601	+	70.3	55	https://v12-1.orthodb.org/?query=3489365at4751	mRNA stability protein
+3489407at4751	Complete	MCFL01000026.1	172482	173445	+	391.2	298	https://v12-1.orthodb.org/?query=3489407at4751	Electron transfer flavoprotein alpha subunit
+3489410at4751	Complete	MCFL01000001.1	10511	11585	+	553.8	289	https://v12-1.orthodb.org/?query=3489410at4751	pyridoxal 5'-phosphate synthase
+3489538at4751	Complete	MCFL01000034.1	104066	107777	+	362.8	431	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489554at4751	Complete	MCFL01000001.1	476524	473745	-	429.8	379	https://v12-1.orthodb.org/?query=3489554at4751	ccr4-Not transcription complex
+3489670at4751	Complete	MCFL01000005.1	6319	7167	+	237.8	232	https://v12-1.orthodb.org/?query=3489670at4751	pre-mRNA-splicing factor
+3489725at4751	Complete	MCFL01000033.1	187299	197059	+	264.2	416	https://v12-1.orthodb.org/?query=3489725at4751	Subunit of the origin recognition complex
+3489767at4751	Duplicated	MCFL01000033.1	136040	137855	+	779.3	513	https://v12-1.orthodb.org/?query=3489767at4751	Phosphoglucomutase
+3489767at4751	Duplicated	MCFL01000103.1	4343	6158	+	777.9	513	https://v12-1.orthodb.org/?query=3489767at4751	Phosphoglucomutase
+3490018at4751	Complete	MCFL01000004.1	440345	442803	+	1072.2	731	https://v12-1.orthodb.org/?query=3490018at4751	5-methyltetrahydropteroyltriglutamate- homocysteine methyltransferase
+3490082at4751	Missing
+3490480at4751	Missing
+3490578at4751	Complete	MCFL01000038.1	52615	54558	+	539.9	391	https://v12-1.orthodb.org/?query=3490578at4751	polymerase
+3490695at4751	Fragmented	MCFL01000062.1	46357	50806	+	429.1	211	https://v12-1.orthodb.org/?query=3490695at4751	proteasome
+3490807at4751	Complete	MCFL01000003.1	329861	333531	+	137.2	126	https://v12-1.orthodb.org/?query=3490807at4751	PRKR-interacting protein
+3491142at4751	Complete	MCFL01000004.1	639163	635358	-	444.4	874	https://v12-1.orthodb.org/?query=3491142at4751	Damaged DNA binding protein
+3491618at4751	Fragmented	MCFL01000014.1	349590	349200	-	182.2	108	https://v12-1.orthodb.org/?query=3491618at4751	zinc finger protein
+3491623at4751	Duplicated	MCFL01000004.1	795766	794777	-	301.3	259	https://v12-1.orthodb.org/?query=3491623at4751	lectin
+3491623at4751	Duplicated	MCFL01000232.1	3219	2230	-	300.7	259	https://v12-1.orthodb.org/?query=3491623at4751	lectin
+3491700at4751	Missing
+3491756at4751	Missing
+3491918at4751	Complete	MCFL01000049.1	68134	66829	-	329.7	311	https://v12-1.orthodb.org/?query=3491918at4751	signal peptide peptidase
+3491922at4751	Duplicated	MCFL01000005.1	587789	588598	+	384.3	226	https://v12-1.orthodb.org/?query=3491922at4751	methyltransferase
+3491922at4751	Duplicated	MCFL01000287.1	19734	20547	+	384.3	226	https://v12-1.orthodb.org/?query=3491922at4751	methyltransferase
+3491959at4751	Duplicated	MCFL01000051.1	120314	118957	-	313.5	280	https://v12-1.orthodb.org/?query=3491959at4751	Membrane protein
+3491959at4751	Duplicated	MCFL01000333.1	14600	13243	-	313.5	280	https://v12-1.orthodb.org/?query=3491959at4751	Membrane protein
+3492060at4751	Complete	MCFL01000053.1	44423	43106	-	346.5	435	https://v12-1.orthodb.org/?query=3492060at4751	peroxin
+3492265at4751	Duplicated	MCFL01000004.1	881474	877685	-	115.0	98	https://v12-1.orthodb.org/?query=3492265at4751	Transcription factor
+3492265at4751	Duplicated	MCFL01000351.1	22026	21488	-	115.6	97	https://v12-1.orthodb.org/?query=3492265at4751	Transcription factor
+3492390at4751	Fragmented	MCFL01000104.1	16861	11201	-	142.8	338	https://v12-1.orthodb.org/?query=3492390at4751	cue domain-containing protein
+3492583at4751	Complete	MCFL01000012.1	296106	294570	-	365.7	390	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492698at4751	Missing
+3492826at4751	Missing
+3492936at4751	Duplicated	MCFL01000172.1	21943	16404	-	477.0	458	https://v12-1.orthodb.org/?query=3492936at4751	replication
+3492936at4751	Duplicated	MCFL01000066.1	101812	107360	+	474.2	458	https://v12-1.orthodb.org/?query=3492936at4751	replication
+3493048at4751	Complete	MCFL01000012.1	211515	215514	+	371.3	301	https://v12-1.orthodb.org/?query=3493048at4751	cactin
+3493070at4751	Duplicated	MCFL01000093.1	79866	68372	-	280.8	388	https://v12-1.orthodb.org/?query=3493070at4751	Amino-acid acetyltransferase
+3493070at4751	Duplicated	MCFL01000013.1	351312	342191	-	278.4	388	https://v12-1.orthodb.org/?query=3493070at4751	Amino-acid acetyltransferase
+3493161at4751	Complete	MCFL01000003.1	751960	750671	-	362.3	261	https://v12-1.orthodb.org/?query=3493161at4751	3-oxo-5-alpha-steroid 4-dehydrogenase
+3493351at4751	Complete	MCFL01000012.1	418170	415795	-	580.8	569	https://v12-1.orthodb.org/?query=3493351at4751	tpr repeat-containing protein
+3493366at4751	Duplicated	MCFL01000047.1	80654	80018	-	85.7	96	https://v12-1.orthodb.org/?query=3493366at4751	Ribosomal protein
+3493366at4751	Duplicated	MCFL01000322.1	6275	5609	-	85.5	96	https://v12-1.orthodb.org/?query=3493366at4751	Ribosomal protein
+3493367at4751	Duplicated	MCFL01000123.1	7666	22910	+	810.9	917	https://v12-1.orthodb.org/?query=3493367at4751	elongator complex protein
+3493367at4751	Duplicated	MCFL01000071.1	21022	11367	-	804.6	900	https://v12-1.orthodb.org/?query=3493367at4751	elongator complex protein
+3493420at4751	Duplicated	MCFL01000024.1	108077	107245	-	86.4	97	https://v12-1.orthodb.org/?query=3493420at4751	ribosomal RNA-processing protein
+3493420at4751	Duplicated	MCFL01000292.1	22014	21359	-	87.2	96	https://v12-1.orthodb.org/?query=3493420at4751	ribosomal RNA-processing protein
+3493480at4751	Complete	MCFL01000013.1	475477	473529	-	268.3	286	https://v12-1.orthodb.org/?query=3493480at4751	Splicing factor U2AF-associated protein 2
+3493583at4751	Complete	MCFL01000012.1	211597	209731	-	246.1	396	https://v12-1.orthodb.org/?query=3493583at4751	mitochondrial inner membrane protein
+3493623at4751	Duplicated	MCFL01000002.1	1182207	1182642	+	155.6	123	https://v12-1.orthodb.org/?query=3493623at4751	succinate dehydrogenase 
+3493623at4751	Duplicated	MCFL01000163.1	18389	18893	+	155.0	123	https://v12-1.orthodb.org/?query=3493623at4751	succinate dehydrogenase 
+3493659at4751	Complete	MCFL01000004.1	786526	784725	-	313.7	361	https://v12-1.orthodb.org/?query=3493659at4751	Transcription factor
+3493789at4751	Complete	MCFL01000009.1	155702	157386	+	560.3	306	https://v12-1.orthodb.org/?query=3493789at4751	Cytoplasmic tRNA 2-thiolation protein
+3493796at4751	Complete	MCFL01000298.1	4060	5212	+	67.0	70	https://v12-1.orthodb.org/?query=3493796at4751	syntaxin
+3494268at4751	Missing
+3494367at4751	Missing
+3494389at4751	Missing
+3494394at4751	Duplicated	MCFL01000018.1	7334	8782	+	312.4	318	https://v12-1.orthodb.org/?query=3494394at4751	Transcription factor
+3494394at4751	Duplicated	MCFL01000132.1	22790	21342	-	312.4	318	https://v12-1.orthodb.org/?query=3494394at4751	Transcription factor
+3494718at4751	Complete	MCFL01000023.1	11532	12836	+	202.9	288	https://v12-1.orthodb.org/?query=3494718at4751	SHNi-TPR domain-containing protein
+3494745at4751	Complete	MCFL01000010.1	536907	535605	-	378.0	244	https://v12-1.orthodb.org/?query=3494745at4751	peptidyl-prolyl cis-trans isomerase
+3494913at4751	Duplicated	MCFL01000143.1	5650	2785	-	1217.5	831	https://v12-1.orthodb.org/?query=3494913at4751	26s proteasome regulatory subunit
+3494913at4751	Duplicated	MCFL01000004.1	283844	280976	-	1217.1	831	https://v12-1.orthodb.org/?query=3494913at4751	26s proteasome regulatory subunit
+3495122at4751	Missing
+3495123at4751	Duplicated	MCFL01000451.1	1996	3719	+	142.8	227	https://v12-1.orthodb.org/?query=3495123at4751	transcription initiation factor tfiid subunit
+3495123at4751	Duplicated	MCFL01000028.1	145414	147137	+	129.9	227	https://v12-1.orthodb.org/?query=3495123at4751	transcription initiation factor tfiid subunit
+3495142at4751	Complete	MCFL01000003.1	1103239	1094762	-	377.8	565	https://v12-1.orthodb.org/?query=3495142at4751	topoisomerase 1-associated factor 1
+3495263at4751	Complete	MCFL01000014.1	252392	258395	+	1042.5	924	https://v12-1.orthodb.org/?query=3495263at4751	WD repeat-containing protein
+3495298at4751	Complete	MCFL01000098.1	25887	26746	+	179.6	162	https://v12-1.orthodb.org/?query=3495298at4751	lipoate-protein ligase
+3495337at4751	Complete	MCFL01000053.1	76062	81449	+	1688.7	1225	https://v12-1.orthodb.org/?query=3495337at4751	RNA polymerase A
+3495370at4751	Complete	MCFL01000084.1	60865	49401	-	291.7	314	https://v12-1.orthodb.org/?query=3495370at4751	RING finger protein
+3495462at4751	Complete	MCFL01000034.1	242572	240876	-	515.1	501	https://v12-1.orthodb.org/?query=3495462at4751	splicing factor
+3495530at4751	Duplicated	MCFL01000010.1	423923	426132	+	130.7	90	https://v12-1.orthodb.org/?query=3495530at4751	Prefoldin
+3495530at4751	Duplicated	MCFL01000177.1	21459	21933	+	129.5	90	https://v12-1.orthodb.org/?query=3495530at4751	Prefoldin
+3495654at4751	Complete	MCFL01000009.1	481047	492969	+	514.3	640	https://v12-1.orthodb.org/?query=3495654at4751	Pre-rRNA-processing protein
+3495706at4751	Missing
+3495753at4751	Missing
+3495765at4751	Complete	MCFL01000011.1	559377	562826	+	1053.9	858	https://v12-1.orthodb.org/?query=3495765at4751	DNA polymerase
+3495833at4751	Complete	MCFL01000005.1	92122	90285	-	162.5	226	https://v12-1.orthodb.org/?query=3495833at4751	RNA polymerase-associated protein
+3495973at4751	Complete	MCFL01000003.1	248138	252537	+	848.2	904	https://v12-1.orthodb.org/?query=3495973at4751	Ubiquitin conjugation factor E4 A
+3495990at4751	Complete	MCFL01000131.1	20671	7998	-	1825.5	1450	https://v12-1.orthodb.org/?query=3495990at4751	glycogen debranching enzyme
+3496043at4751	Complete	MCFL01000085.1	84699	83857	-	201.0	210	https://v12-1.orthodb.org/?query=3496043at4751	Protein transport protein
+3496297at4751	Complete	MCFL01000022.1	168306	178314	+	399.0	381	https://v12-1.orthodb.org/?query=3496297at4751	Glucosyltransferase
+3496401at4751	Duplicated	MCFL01000033.1	99609	98740	-	435.0	220	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496401at4751	Duplicated	MCFL01000429.1	3222	2355	-	435.0	220	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496557at4751	Complete	MCFL01000001.1	165482	164111	-	126.8	111	https://v12-1.orthodb.org/?query=3496557at4751	PWI
+3496622at4751	Duplicated	MCFL01000011.1	149955	144638	-	281.9	375	https://v12-1.orthodb.org/?query=3496622at4751	MAK11 protein
+3496622at4751	Duplicated	MCFL01000063.1	15812	8717	-	281.2	369	https://v12-1.orthodb.org/?query=3496622at4751	MAK11 protein
+3496677at4751	Duplicated	MCFL01000056.1	138222	135304	-	478.9	708	https://v12-1.orthodb.org/?query=3496677at4751	vacuolar sorting-associated protein
+3496677at4751	Duplicated	MCFL01000397.1	13684	10766	-	478.9	708	https://v12-1.orthodb.org/?query=3496677at4751	vacuolar sorting-associated protein
+3496935at4751	Complete	MCFL01000049.1	167576	166634	-	248.3	200	https://v12-1.orthodb.org/?query=3496935at4751	transmembrane emp24 domain-containing protein
+3497069at4751	Duplicated	MCFL01000007.1	68782	71958	+	753.7	845	https://v12-1.orthodb.org/?query=3497069at4751	eukaryotic translation initiation factor 3
+3497069at4751	Duplicated	MCFL01000262.1	26773	29952	+	752.7	845	https://v12-1.orthodb.org/?query=3497069at4751	eukaryotic translation initiation factor 3
+3497073at4751	Complete	MCFL01000032.1	212791	214412	+	592.6	470	https://v12-1.orthodb.org/?query=3497073at4751	Helicase
+3497176at4751	Complete	MCFL01000033.1	250424	247442	-	595.2	932	https://v12-1.orthodb.org/?query=3497176at4751	MMS19 nucleotide excision repair protein
+3497207at4751	Complete	MCFL01000008.1	625976	619577	-	345.8	289	https://v12-1.orthodb.org/?query=3497207at4751	DNA damage-responsive transcriptional repressor
+3497432at4751	Complete	MCFL01000122.1	10085	8309	-	229.6	338	https://v12-1.orthodb.org/?query=3497432at4751	PAT1
+3497547at4751	Missing
+3497552at4751	Missing
+3497571at4751	Missing
+3497650at4751	Complete	MCFL01000010.1	548852	554043	+	257.0	200	https://v12-1.orthodb.org/?query=3497650at4751	Mitochondrial inner membrane protease
+3498649at4751	Complete	MCFL01000108.1	41146	43482	+	971.4	669	https://v12-1.orthodb.org/?query=3498649at4751	ATPase
+3498732at4751	Complete	MCFL01000027.1	195721	197995	+	302.5	400	https://v12-1.orthodb.org/?query=3498732at4751	u3 small nucleolar RNA-associated protein
+3498802at4751	Fragmented	MCFL01000251.1	22452	17041	-	1278.6	1611	https://v12-1.orthodb.org/?query=3498802at4751	translational activator
+3498832at4751	Complete	MCFL01000023.1	385401	385948	+	123.7	117	https://v12-1.orthodb.org/?query=3498832at4751	Prefoldin
+3498907at4751	Complete	MCFL01000016.1	232884	235800	+	909.8	901	https://v12-1.orthodb.org/?query=3498907at4751	importin subunit beta-2
+3499067at4751	Complete	MCFL01000108.1	19996	18373	-	462.1	401	https://v12-1.orthodb.org/?query=3499067at4751	protein
+3499139at4751	Complete	MCFL01000013.1	476777	476203	-	264.2	138	https://v12-1.orthodb.org/?query=3499139at4751	Ubiquitin-conjugating enzyme
+3499362at4751	Missing
+3499376at4751	Complete	MCFL01000055.1	29341	30227	+	216.5	213	https://v12-1.orthodb.org/?query=3499376at4751	palmitoyl protein
+3499431at4751	Missing
+3499443at4751	Duplicated	MCFL01000046.1	153553	152421	-	186.6	188	https://v12-1.orthodb.org/?query=3499443at4751	transcription factor
+3499443at4751	Duplicated	MCFL01000152.1	38733	37587	-	186.5	188	https://v12-1.orthodb.org/?query=3499443at4751	transcription factor
+3499514at4751	Duplicated	MCFL01000411.1	11957	10631	-	336.9	328	https://v12-1.orthodb.org/?query=3499514at4751	Mitochondrial import inner membrane translocase subunit
+3499514at4751	Duplicated	MCFL01000003.1	401585	393185	-	340.0	323	https://v12-1.orthodb.org/?query=3499514at4751	Mitochondrial import inner membrane translocase subunit
+3499566at4751	Complete	MCFL01000009.1	413067	414084	+	295.3	197	https://v12-1.orthodb.org/?query=3499566at4751	Methyltransferase
+3499598at4751	Missing
+3499811at4751	Missing
+3499965at4751	Complete	MCFL01000019.1	122966	122348	-	247.8	164	https://v12-1.orthodb.org/?query=3499965at4751	adenylate kinase
+3500081at4751	Complete	MCFL01000033.1	226064	225318	-	272.2	200	https://v12-1.orthodb.org/?query=3500081at4751	Vacuolar sorting protein
+3500106at4751	Complete	MCFL01000005.1	19719	18415	-	671.4	364	https://v12-1.orthodb.org/?query=3500106at4751	cysteine desulfurase
+3500119at4751	Complete	MCFL01000032.1	175468	177183	+	673.0	460	https://v12-1.orthodb.org/?query=3500119at4751	protein phosphatase T
+3500205at4751	Complete	MCFL01000016.1	94074	93200	-	238.7	197	https://v12-1.orthodb.org/?query=3500205at4751	Phosducin
+3500291at4751	Missing
+3500369at4751	Complete	MCFL01000003.1	454109	456676	+	870.8	682	https://v12-1.orthodb.org/?query=3500369at4751	methyltransferase
+3500492at4751	Complete	MCFL01000023.1	27075	30006	+	175.9	169	https://v12-1.orthodb.org/?query=3500492at4751	methyltransferase
+3500568at4751	Complete	MCFL01000005.1	5943	3215	-	691.4	611	https://v12-1.orthodb.org/?query=3500568at4751	U3 small nucleolar RNA-associated protein
+3500572at4751	Duplicated	MCFL01000015.1	220745	220122	-	104.0	108	https://v12-1.orthodb.org/?query=3500572at4751	co-chaperone
+3500572at4751	Duplicated	MCFL01000166.1	41916	41293	-	104.0	108	https://v12-1.orthodb.org/?query=3500572at4751	co-chaperone
+3500645at4751	Complete	MCFL01000040.1	41465	48885	+	468.4	526	https://v12-1.orthodb.org/?query=3500645at4751	kinase
+3500795at4751	Complete	MCFL01000012.1	424298	424915	+	110.3	106	https://v12-1.orthodb.org/?query=3500795at4751	ribosomal protein
+3500935at4751	Duplicated	MCFL01000017.1	133580	140201	+	401.6	514	https://v12-1.orthodb.org/?query=3500935at4751	Eukaryotic translation initiation factor 3 subunit
+3500935at4751	Duplicated	MCFL01000170.1	50365	52861	+	382.4	514	https://v12-1.orthodb.org/?query=3500935at4751	Eukaryotic translation initiation factor 3 subunit
+3500954at4751	Complete	MCFL01000098.1	3462	4920	+	343.9	397	https://v12-1.orthodb.org/?query=3500954at4751	outer membrane
+3501198at4751	Fragmented	MCFL01000208.1	24258	20839	-	861.0	939	https://v12-1.orthodb.org/?query=3501198at4751	Rrp5
+3501267at4751	Complete	MCFL01000044.1	61662	60616	-	200.3	231	https://v12-1.orthodb.org/?query=3501267at4751	GTPase
+3501350at4751	Complete	MCFL01000001.1	469661	477977	+	157.8	124	https://v12-1.orthodb.org/?query=3501350at4751	ribosomal protein
+3501417at4751	Duplicated	MCFL01000095.1	27035	22984	-	483.1	696	https://v12-1.orthodb.org/?query=3501417at4751	Exocyst complex component
+3501417at4751	Duplicated	MCFL01000052.1	42443	38295	-	506.5	694	https://v12-1.orthodb.org/?query=3501417at4751	Exocyst complex component
+3501433at4751	Fragmented	MCFL01000009.1	587713	587072	-	135.8	136	https://v12-1.orthodb.org/?query=3501433at4751	Cop9 signalosome
+3501512at4751	Missing
+3501609at4751	Missing
+3501610at4751	Complete	MCFL01000156.1	52103	56890	+	680.5	1409	https://v12-1.orthodb.org/?query=3501610at4751	Mon2
+3501625at4751	Duplicated	MCFL01000002.1	66552	68795	+	524.0	405	https://v12-1.orthodb.org/?query=3501625at4751	Mannosyltransferase
+3501625at4751	Duplicated	MCFL01000117.1	48806	51053	+	523.8	405	https://v12-1.orthodb.org/?query=3501625at4751	Mannosyltransferase
+3501639at4751	Duplicated	MCFL01000268.1	8710	7787	-	143.7	122	https://v12-1.orthodb.org/?query=3501639at4751	DNA glycosylase
+3501639at4751	Duplicated	MCFL01000003.1	36766	35871	-	143.5	122	https://v12-1.orthodb.org/?query=3501639at4751	DNA glycosylase
+3501738at4751	Duplicated	MCFL01000155.1	9789	15323	+	450.0	496	https://v12-1.orthodb.org/?query=3501738at4751	GPI transamidase
+3501738at4751	Duplicated	MCFL01000005.1	111290	117144	+	446.7	494	https://v12-1.orthodb.org/?query=3501738at4751	GPI transamidase
+3501928at4751	Complete	MCFL01000347.1	4401	1090	-	413.8	703	https://v12-1.orthodb.org/?query=3501928at4751	U3 small nucleolar RNA-associated protein
+3502273at4751	Complete	MCFL01000048.1	72207	73436	+	237.8	194	https://v12-1.orthodb.org/?query=3502273at4751	pre-rRNA-processing protein
+3502504at4751	Complete	MCFL01000131.1	64595	62683	-	350.1	381	https://v12-1.orthodb.org/?query=3502504at4751	Pan3
+3502536at4751	Complete	MCFL01000027.1	199700	200890	+	206.3	281	https://v12-1.orthodb.org/?query=3502536at4751	coiled-coil domain-containing 55 protein
+3502554at4751	Complete	MCFL01000038.1	110834	109587	-	506.7	375	https://v12-1.orthodb.org/?query=3502554at4751	Glutamate 5-kinase
+3502568at4751	Duplicated	MCFL01000342.1	9602	8816	-	230.6	190	https://v12-1.orthodb.org/?query=3502568at4751	ribosomal protein
+3502568at4751	Duplicated	MCFL01000003.1	365372	364586	-	230.5	190	https://v12-1.orthodb.org/?query=3502568at4751	ribosomal protein
+3502608at4751	Missing
+3502621at4751	Duplicated	MCFL01000024.1	344415	341489	-	991.4	810	https://v12-1.orthodb.org/?query=3502621at4751	Splicing factor
+3502621at4751	Duplicated	MCFL01000141.1	24622	21697	-	990.5	810	https://v12-1.orthodb.org/?query=3502621at4751	Splicing factor
+3502638at4751	Complete	MCFL01000051.1	90759	96279	+	824.4	944	https://v12-1.orthodb.org/?query=3502638at4751	vacuolar membrane-associated protein
+3502763at4751	Complete	MCFL01000274.1	15979	18046	+	1075.8	669	https://v12-1.orthodb.org/?query=3502763at4751	branching enzyme
+3502909at4751	Missing
+3503060at4751	Complete	MCFL01000008.1	134426	145080	+	364.7	413	https://v12-1.orthodb.org/?query=3503060at4751	atp-dependent rna helicase
+3503086at4751	Complete	MCFL01000055.1	124968	117536	-	228.5	319	https://v12-1.orthodb.org/?query=3503086at4751	dihydrofolate synthetase
+3503144at4751	Duplicated	MCFL01000239.1	33904	36119	+	872.3	572	https://v12-1.orthodb.org/?query=3503144at4751	Topoisomerase
+3503144at4751	Duplicated	MCFL01000022.1	324150	326002	+	870.4	572	https://v12-1.orthodb.org/?query=3503144at4751	Topoisomerase
+3503424at4751	Duplicated	MCFL01000093.1	58045	57148	-	231.0	182	https://v12-1.orthodb.org/?query=3503424at4751	u1 small nuclear ribonucleoprotein
+3503424at4751	Duplicated	MCFL01000013.1	331670	330230	-	206.2	182	https://v12-1.orthodb.org/?query=3503424at4751	u1 small nuclear ribonucleoprotein
+3503495at4751	Missing
+3503500at4751	Missing
+3503696at4751	Complete	MCFL01000006.1	358365	365361	+	523.1	324	https://v12-1.orthodb.org/?query=3503696at4751	dihydrolipoyllysine-residue succinyltransferase
+3503881at4751	Duplicated	MCFL01000211.1	32625	34566	+	372.4	371	https://v12-1.orthodb.org/?query=3503881at4751	Ubiquitin carboxyl-terminal hydrolase
+3503881at4751	Duplicated	MCFL01000085.1	27187	37674	+	366.1	371	https://v12-1.orthodb.org/?query=3503881at4751	Ubiquitin carboxyl-terminal hydrolase
+3503942at4751	Missing
+3504080at4751	Complete	MCFL01000002.1	1153597	1154096	+	118.0	85	https://v12-1.orthodb.org/?query=3504080at4751	small nuclear ribonucleoprotein
+3504170at4751	Duplicated	MCFL01000089.1	49817	47932	-	348.4	490	https://v12-1.orthodb.org/?query=3504170at4751	GAA1
+3504170at4751	Duplicated	MCFL01000221.1	26916	25031	-	350.5	485	https://v12-1.orthodb.org/?query=3504170at4751	GAA1
+3504244at4751	Missing
+3504510at4751	Missing
+3504516at4751	Complete	MCFL01000018.1	277974	277043	-	212.2	234	https://v12-1.orthodb.org/?query=3504516at4751	ribosomal protein
+3504621at4751	Complete	MCFL01000204.1	11293	11848	+	125.7	144	https://v12-1.orthodb.org/?query=3504621at4751	pre-mRNA-splicing factor
+3504901at4751	Duplicated	MCFL01000297.1	5651	7994	+	115.3	154	https://v12-1.orthodb.org/?query=3504901at4751	NSP1
+3504901at4751	Duplicated	MCFL01000022.1	222907	225460	+	115.0	154	https://v12-1.orthodb.org/?query=3504901at4751	NSP1
+3505141at4751	Complete	MCFL01000011.1	328959	329590	+	181.2	162	https://v12-1.orthodb.org/?query=3505141at4751	pre-mRNA-splicing factor
+3505284at4751	Complete	MCFL01000004.1	421109	413101	-	782.0	540	https://v12-1.orthodb.org/?query=3505284at4751	ribosome biogenesis protein
+3505407at4751	Missing
+3505510at4751	Fragmented	MCFL01000109.1	48882	47781	-	93.3	129	https://v12-1.orthodb.org/?query=3505510at4751	Chitin biosynthesis protein
+3505613at4751	Missing
+3505631at4751	Duplicated	MCFL01000033.1	281964	291836	+	119.9	199	https://v12-1.orthodb.org/?query=3505631at4751	MINDY_DUB domain-containing protein
+3505631at4751	Duplicated	MCFL01000077.1	7663	8662	+	120.6	197	https://v12-1.orthodb.org/?query=3505631at4751	MINDY_DUB domain-containing protein
+3505640at4751	Complete	MCFL01000018.1	96034	94399	-	172.4	165	https://v12-1.orthodb.org/?query=3505640at4751	gluconokinase
+3505740at4751	Fragmented	MCFL01000064.1	31647	33310	+	321.4	440	https://v12-1.orthodb.org/?query=3505740at4751	Vacuolar protein
+3505791at4751	Missing
+3505793at4751	Complete	MCFL01000023.1	5170	6861	+	451.4	406	https://v12-1.orthodb.org/?query=3505793at4751	Mannosyltransferase
+3505840at4751	Missing
+3505850at4751	Duplicated	MCFL01000376.1	15912	17457	+	334.0	346	https://v12-1.orthodb.org/?query=3505850at4751	Sorting NeXin
+3505850at4751	Duplicated	MCFL01000028.1	57994	59539	+	333.1	346	https://v12-1.orthodb.org/?query=3505850at4751	Sorting NeXin
+3505882at4751	Complete	MCFL01000256.1	25288	24207	-	101.8	238	https://v12-1.orthodb.org/?query=3505882at4751	ribosomal RNA-processing protein
+3506078at4751	Complete	MCFL01000001.1	173909	175487	+	421.1	307	https://v12-1.orthodb.org/?query=3506078at4751	ATP-dependent RNA helicase
+3506178at4751	Complete	MCFL01000005.1	639331	642229	+	345.9	426	https://v12-1.orthodb.org/?query=3506178at4751	UBA domain-containing protein
+3506361at4751	Duplicated	MCFL01000001.1	831933	831273	-	96.6	102	https://v12-1.orthodb.org/?query=3506361at4751	H/ACA ribonucleoprotein complex non-core subunit
+3506361at4751	Duplicated	MCFL01000168.1	43852	43093	-	95.7	102	https://v12-1.orthodb.org/?query=3506361at4751	H/ACA ribonucleoprotein complex non-core subunit
+3506447at4751	Complete	MCFL01000040.1	92609	94277	+	260.9	229	https://v12-1.orthodb.org/?query=3506447at4751	KH domain
+3506462at4751	Complete	MCFL01000048.1	71177	69895	-	446.1	306	https://v12-1.orthodb.org/?query=3506462at4751	gtpase activating protein
+3506510at4751	Fragmented	MCFL01000003.1	929910	925971	-	96.1	338	https://v12-1.orthodb.org/?query=3506510at4751	mRNA cleavage and polyadenylation specificity factor complex subunit
+3506575at4751	Missing
+3506745at4751	Missing
+3506748at4751	Duplicated	MCFL01000015.1	269603	269867	+	89.4	68	https://v12-1.orthodb.org/?query=3506748at4751	srp40
+3506748at4751	Duplicated	MCFL01000282.1	28659	28923	+	89.4	68	https://v12-1.orthodb.org/?query=3506748at4751	srp40
+3506841at4751	Missing
+3507195at4751	Complete	MCFL01000001.1	311199	311856	+	226.0	167	https://v12-1.orthodb.org/?query=3507195at4751	Peptidyl-prolyl cis-trans isomerase
+3507320at4751	Missing
+3507701at4751	Duplicated	MCFL01000194.1	7071	3187	-	543.8	953	https://v12-1.orthodb.org/?query=3507701at4751	Cullin-associated NEDD8-dissociated protein
+3507701at4751	Duplicated	MCFL01000038.1	216345	220251	+	544.9	933	https://v12-1.orthodb.org/?query=3507701at4751	Cullin-associated NEDD8-dissociated protein

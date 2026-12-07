@@ -1,0 +1,16 @@
+gene     exons     nt    aa  code4  code1  note
+atp6         1    789   262  match  match  
+atp8         1    147    48  match  match  
+atp9         1    225    74  match  match  
+cob          2   1149   382  match  match  
+cox1         8   1599   532  match  match  
+cox2         2    747   248  match  match  
+cox3         1    780   259  match  match  
+nad1         3    984   327  match  match  
+nad2         1   1554   517  match  match  
+nad3         2    354   117  match  match  
+nad4         1   1455   484  match  match  
+nad4l        1    297    98  match  match  
+nad5         4   1989   662  no ref  no ref  
+nad6         1    624   207  match  match  
+rps3         1    651   216  match  match  

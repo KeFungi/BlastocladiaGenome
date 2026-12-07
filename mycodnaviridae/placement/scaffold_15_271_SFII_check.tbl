@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+scaffold_15_271_SFII -          SFII                 -            2.3e-80  256.6   0.0   3.1e-80  256.1   0.0   1.1   1   0   0   1   1   1   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      viralrecall/db/NCLDV_markers.hmm
+# Target file:     mycodnaviridae/placement/scaffold_15_271_SFII_check.faa
+# Option settings: hmmsearch -o /dev/null --tblout mycodnaviridae/placement/scaffold_15_271_SFII_check.tbl -E 1e-5 --cpu 6 viralrecall/db/NCLDV_markers.hmm mycodnaviridae/placement/scaffold_15_271_SFII_check.faa 
+# Current dir:     /Users/keyh/YHK116_nanopore
+# Date:            Tue Dec  1 21:27:07 2026
+# [ok]

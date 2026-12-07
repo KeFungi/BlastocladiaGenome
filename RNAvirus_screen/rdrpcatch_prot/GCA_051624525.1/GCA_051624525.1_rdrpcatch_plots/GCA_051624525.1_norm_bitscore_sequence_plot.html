@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-189a0e4406dba85a5449e5465b5a0af5"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "norm_bitscore_sequence", "title": "Normalized Bitscore (Sequence)", "type": "quantitative"}}, "height": 400, "title": "Normalized Bitscore Distribution (Sequence)", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-189a0e4406dba85a5449e5465b5a0af5": [{"Sequence_name": "JAVQLU010000017.1_266", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "246", "Profile_name": "748.alnta.divvy_RDRP_0.25_920-1097.full", "Profile_length": "176", "E-value": 1.1008090925430941e-09, "score": 43.75796890258789, "norm_bitscore_profile": 0.24862482331015848, "norm_bitscore_sequence": 0.17787792236824346, "ID_score": 0.643499542685116, "RdRp_from(AA)": "101", "RdRp_to(AA)": "223", "profile_coverage": 0.38636363636363635, "sequence_coverage": 0.5, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JAVQLU010000017.1_297", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "1219", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 2.6869281249054303e-09, "score": 42.01395797729492, "norm_bitscore_profile": 0.06932996365890251, "norm_bitscore_sequence": 0.03446592122829772, "ID_score": 0.13007417330431864, "RdRp_from(AA)": "517", "RdRp_to(AA)": "862", "profile_coverage": 0.4801980198019802, "sequence_coverage": 0.2838392124692371, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JAVQLU010000002.1_326", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "425", "Profile_name": "460.alnta.divvy_RDRP_0.25_839-2686.full", "Profile_length": "1847", "E-value": 2.8159225107463536e-08, "score": 36.99569320678711, "norm_bitscore_profile": 0.020030153333398543, "norm_bitscore_sequence": 0.08704868989832261, "ID_score": 0.11244891552214926, "RdRp_from(AA)": "11", "RdRp_to(AA)": "368", "profile_coverage": 0.1505143475906876, "sequence_coverage": 0.8423529411764706, "Total_positive_profiles": "3", "db_name": "NeoRdRp"}, {"Sequence_name": "JAVQLU010000007.1_230", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "195", "Profile_name": "Ipomovirus_consensusadded.c090.fasta", "Profile_length": "536", "E-value": 5.602744457446278e-10, "score": 44.112003326416016, "norm_bitscore_profile": 0.0822985136686866, "norm_bitscore_sequence": 0.22621540167392828, "ID_score": 0.23589306591666317, "RdRp_from(AA)": "1", "RdRp_to(AA)": "193", "profile_coverage": 0.3451492537313433, "sequence_coverage": 0.9897435897435898, "Total_positive_profiles": "1", "db_name": "Olendraite_gen"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+IQ-TREE version 3.1.4 for MacOS ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Yi-Hong-MacBook-Air-595.local (SSE4.2, 8 GB RAM)
+Command: /Users/keyh/miniconda3/envs/phylo/bin/iqtree3 -T 3 -m LG+R4+F -B 1000 -s allgene.format.ali.best.aa.fas --prefix boot -redo
+Seed:    819791 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  1 22:33:48 2026
+Kernel:  SSE2 - 3 threads (8 CPU cores detected)
+
+Reading alignment file allgene.format.ali.best.aa.fas ... Fasta format detected
+Reading fasta file: done in 0.000365019 secs using 80.54% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.00144792 secs using 60.22% CPU
+Alignment has 11 sequences with 2667 columns, 1365 distinct patterns
+687 parsimony-informative, 797 singleton sites, 1183 constant sites
+                       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.50475e-05 secs using 137% CPU
+   1  Blabri1_mito            11.66%    passed     92.46%
+   2  AlljavCaliforn12_mito   12.00%    passed     98.74%
+   3  AllarbBurma1F_mito      12.00%    passed     98.72%
+   4  YHK116_mito             12.34%    passed     61.52%
+   5  Blasp_mito              11.66%    passed     92.00%
+   6  SormilCZEUM2018_mito    11.85%    passed     53.76%
+   7  Blaem_mito              11.51%    passed     96.32%
+   8  Parsed1_mito             9.90%    passed     97.51%
+   9  Catan2_mito             11.77%    passed     99.96%
+  10  Coela_mito              16.54%    failed      0.00%
+  11  AlloATCC46923_mito      12.00%    passed     96.57%
+****  TOTAL                   12.11%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 4.48227e-05 secs using 87.01% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 819791)...
+
+NOTE: 14 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -21230.302
+2. Current log-likelihood: -20950.473
+3. Current log-likelihood: -20943.749
+4. Current log-likelihood: -20941.432
+5. Current log-likelihood: -20939.407
+6. Current log-likelihood: -20937.508
+7. Current log-likelihood: -20935.718
+8. Current log-likelihood: -20934.047
+9. Current log-likelihood: -20932.514
+10. Current log-likelihood: -20931.139
+11. Current log-likelihood: -20929.936
+12. Current log-likelihood: -20928.915
+13. Current log-likelihood: -20928.075
+14. Current log-likelihood: -20927.403
+15. Current log-likelihood: -20926.880
+16. Current log-likelihood: -20926.484
+17. Current log-likelihood: -20926.190
+18. Current log-likelihood: -20925.975
+19. Current log-likelihood: -20925.820
+20. Current log-likelihood: -20925.709
+Optimal log-likelihood: -20925.627
+Site proportion and rates:  (0.402,0.135) (0.226,0.639) (0.308,1.338) (0.064,6.110)
+Parameters optimization took 20 rounds (1.660 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.013763 secs using 284.9% CPU
+Computing ML distances took 0.013903 sec (of wall-clock time) 0.039320 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 4.88758e-05 secs using 67.52% CPU
+Constructing RapidNJ tree: done in 0.000254869 secs using 42.37% CPU
+Computing RapidNJ tree took 0.000339 sec (of wall-clock time) 0.000153 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -20946.231
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.111 second
+Computing log-likelihood of 97 initial trees ... 0.951 seconds
+Current best score: -20925.627
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -20913.546
+Iteration 10 / LogL: -20914.349 / Time: 0h:0m:4s
+Iteration 20 / LogL: -20913.809 / Time: 0h:0m:5s
+Finish initializing candidate tree set (1)
+Current best tree score: -20913.546 / CPU time: 3.958
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -20913.550 / Time: 0h:0m:6s (0h:0m:17s left)
+Iteration 40 / LogL: -20913.550 / Time: 0h:0m:8s (0h:0m:13s left)
+UPDATE BEST LOG-LIKELIHOOD: -20913.546
+Iteration 50 / LogL: -20913.551 / Time: 0h:0m:9s (0h:0m:10s left)
+Log-likelihood cutoff on original alignment: -20947.119
+Iteration 60 / LogL: -20913.547 / Time: 0h:0m:11s (0h:0m:7s left)
+Iteration 70 / LogL: -20926.463 / Time: 0h:0m:12s (0h:0m:5s left)
+Iteration 80 / LogL: -20956.395 / Time: 0h:0m:14s (0h:0m:3s left)
+Iteration 90 / LogL: -20913.798 / Time: 0h:0m:16s (0h:0m:1s left)
+Iteration 100 / LogL: -20915.028 / Time: 0h:0m:17s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -20948.011
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:18s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -20913.546
+2. Current log-likelihood: -20913.493
+3. Current log-likelihood: -20913.454
+4. Current log-likelihood: -20913.425
+5. Current log-likelihood: -20913.403
+6. Current log-likelihood: -20913.385
+7. Current log-likelihood: -20913.370
+8. Current log-likelihood: -20913.357
+9. Current log-likelihood: -20913.346
+10. Current log-likelihood: -20913.335
+11. Current log-likelihood: -20913.325
+Optimal log-likelihood: -20913.314
+Site proportion and rates:  (0.409,0.133) (0.233,0.638) (0.307,1.441) (0.051,6.995)
+Parameters optimization took 11 rounds (0.867 sec)
+BEST SCORE FOUND : -20913.314
+Creating bootstrap support values...
+Split supports printed to NEXUS file boot.splits.nex
+Total tree length: 2.719
+
+Total number of iterations: 102
+CPU time used for tree search: 36.337 sec (0h:0m:36s)
+Wall-clock time used for tree search: 16.441 sec (0h:0m:16s)
+Total CPU time used: 42.224 sec (0h:0m:42s)
+Total wall-clock time used: 19.075 sec (0h:0m:19s)
+
+Computing bootstrap consensus tree...
+Reading input file boot.splits.nex...
+11 taxa and 28 splits.
+Consensus tree written to boot.contree
+Reading input trees file boot.contree
+Log-likelihood of consensus tree: -20913.320
+
+Analysis results written to: 
+  IQ-TREE report:                boot.iqtree
+  Maximum-likelihood tree:       boot.treefile
+  Likelihood distances:          boot.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          boot.splits.nex
+  Consensus tree:                boot.contree
+  Screen log file:               boot.log
+
+Date and Time: Tue Dec  1 22:34:07 2026

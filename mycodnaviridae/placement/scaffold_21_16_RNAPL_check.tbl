@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+scaffold_21_16_RNAPL -          RNAPL                -                  0 1248.2   0.0         0 1086.4   0.0   2.0   2   0   0   2   2   2   2 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      viralrecall/db/NCLDV_markers.hmm
+# Target file:     mycodnaviridae/placement/scaffold_21_16_RNAPL_check.faa
+# Option settings: hmmsearch -o /dev/null --tblout mycodnaviridae/placement/scaffold_21_16_RNAPL_check.tbl -E 1e-5 --cpu 6 viralrecall/db/NCLDV_markers.hmm mycodnaviridae/placement/scaffold_21_16_RNAPL_check.faa 
+# Current dir:     /Users/keyh/YHK116_nanopore
+# Date:            Tue Dec  1 21:27:13 2026
+# [ok]

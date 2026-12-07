@@ -1,0 +1,167 @@
+file	contig	contig_length	num_viral_region	vstart	vend	vir_length	num_prots	num_viral_hits	score	NCLDV_markers	Mirusvirus_hits	Predicted_order	Order_confidence
+YHK116.final.fasta	scaffold_1	1167665	vregion_1	218425	262140	43715	36	6	15.690000000000001	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_1	1167665	vregion_2	371740	392897	21157	20	6	42.173	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_1	1167665	vregion_3	410510	457177	46667	38	6	40.52078947368421	NA	NA	Not_GV	78.29
+YHK116.final.fasta	scaffold_1	1167665	vregion_4	513256	549210	35954	27	7	20.221851851851852	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_1	1167665	vregion_5	689910	744022	54112	52	8	12.61076923076923	NA	NA	Not_GV	99.43
+YHK116.final.fasta	scaffold_1	1167665	vregion_6	932677	1061445	128768	125	19	22.326479999999997	NA	NA	Not_GV	81.57
+YHK116.final.fasta	scaffold_1	1167665	vregion_7	1082894	1113927	31033	21	6	19.252380952380953	A32	NA	Not_GV	97.93
+YHK116.final.fasta	scaffold_2	908927	vregion_1	73557	133918	60361	76	5	13.91013157894737	NA	NA	Not_GV	78.29
+YHK116.final.fasta	scaffold_2	908927	vregion_2	154267	203420	49153	61	7	28.103278688524586	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_2	908927	vregion_3	367635	383337	15702	15	5	25.601333333333333	NA	NA	Not_GV	93.36
+YHK116.final.fasta	scaffold_3	809726	vregion_1	79370	132300	52930	66	10	14.377424242424242	NA	NA	Not_GV	99.43
+YHK116.final.fasta	scaffold_3	809726	vregion_2	482184	557194	75010	94	10	17.503510638297872	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_3	809726	vregion_3	681163	727530	46367	56	6	10.748392857142857	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_4	794109	vregion_1	218661	283896	65235	54	9	35.66685185185185	NA	NA	Not_GV	99.21
+YHK116.final.fasta	scaffold_4	794109	vregion_2	699481	775067	75586	65	10	19.942	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_5	746565	vregion_1	354510	389801	35291	43	8	33.95558139534884	NA	NA	Not_GV	78.29
+YHK116.final.fasta	scaffold_5	746565	vregion_2	494198	540377	46179	66	8	12.985454545454546	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_6	703019	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_7	681054	vregion_1	79349	184026	104677	97	11	15.291237113402062	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_7	681054	vregion_2	230696	272429	41733	39	4	25.885897435897437	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_7	681054	vregion_3	304077	327393	23316	28	8	33.291785714285716	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_7	681054	vregion_4	487472	543165	55693	55	11	37.026	NA	NA	Not_GV	81.07
+YHK116.final.fasta	scaffold_7	681054	vregion_5	560279	611659	51380	47	7	24.720000000000002	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_8	642351	vregion_1	83	29911	29828	33	5	19.413939393939398	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_8	642351	vregion_2	177389	207731	30342	27	7	16.58666666666667	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_8	642351	vregion_3	352532	386330	33798	39	8	16.218461538461536	NA	NA	Not_GV	97.14
+YHK116.final.fasta	scaffold_8	642351	vregion_4	549213	596821	47608	47	6	12.654468085106382	NA	NA	Not_GV	71.21
+YHK116.final.fasta	scaffold_9	635638	vregion_1	201236	270280	69044	77	10	25.3074025974026	NA	NA	Not_GV	85.64
+YHK116.final.fasta	scaffold_10	548877	vregion_1	88068	115744	27676	27	6	22.67037037037037	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_10	548877	vregion_2	251462	293050	41588	39	7	22.882820512820516	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_10	548877	vregion_3	351379	445070	93691	84	12	29.763095238095236	RNAPL	NA	Not_GV	90.00
+YHK116.final.fasta	scaffold_11	532654	vregion_1	323344	372564	49220	43	6	9.539767441860466	NA	NA	Not_GV	77.50
+YHK116.final.fasta	scaffold_12	526267	vregion_1	426564	444797	18233	19	4	21.784736842105264	D5;A32	NA	Not_GV	93.29
+YHK116.final.fasta	scaffold_13	519113	vregion_1	236828	268115	31287	33	4	16.259090909090908	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_13	519113	vregion_2	407598	453323	45725	43	8	27.25325581395349	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_14	514512	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_15	511345	vregion_1	105153	355125	249972	211	73	65.81260663507109	D5;RNAPL;RNAPS;SFII;PolB;mcp;mRNAc;VLTF3;A32	NA	Imitervirales	79.36
+YHK116.final.fasta	scaffold_15	511345	vregion_2	426342	499219	72877	84	9	20.368809523809524	NA	NA	Not_GV	99.93
+YHK116.final.fasta	scaffold_16	501444	vregion_1	331145	373546	42401	45	8	18.487111111111112	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_17	498239	vregion_1	6542	73581	67039	73	10	18.914383561643834	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_17	498239	vregion_2	402857	448674	45817	60	7	11.603833333333334	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_18	491534	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_19	491242	vregion_1	316753	346022	29269	31	5	30.68903225806452	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_20	485360	vregion_1	136765	164310	27545	23	4	29.03739130434783	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_20	485360	vregion_2	225920	243531	17611	10	4	25.717000000000002	A32	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_20	485360	vregion_3	358881	386046	27165	25	4	20.368000000000002	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_20	485360	vregion_4	424286	448235	23949	20	5	22.4885	NA	NA	Not_GV	69.29
+YHK116.final.fasta	scaffold_21	476580	vregion_1	1	50223	50222	38	11	71.4142105263158	mcp;D5;RNAPL;A32	NA	Imitervirales	49.64
+YHK116.final.fasta	scaffold_22	465480	vregion_1	125091	153337	28246	29	6	22.21275862068966	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_22	465480	vregion_2	186706	302920	116214	112	11	16.257589285714285	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_23	438540	vregion_1	69639	133176	63537	57	7	17.602456140350874	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_23	438540	vregion_2	196820	233858	37038	36	6	22.06972222222222	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_24	421237	vregion_1	97145	175385	78240	69	8	32.817246376811596	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_24	421237	vregion_2	358502	372428	13926	15	4	19.526	NA	NA	Not_GV	80.71
+YHK116.final.fasta	scaffold_25	417208	vregion_1	36913	80608	43695	47	6	8.755744680851063	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_26	416602	vregion_1	11060	44480	33420	30	6	24.91266666666667	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_26	416602	vregion_2	144022	247992	103970	87	11	16.872873563218395	NA	NA	Not_GV	80.14
+YHK116.final.fasta	scaffold_27	412005	vregion_1	26515	73043	46528	36	6	21.955	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_27	412005	vregion_2	97392	140110	42718	46	6	12.214130434782607	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_28	401908	vregion_1	15793	58655	42862	45	5	9.444444444444445	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_28	401908	vregion_2	92145	128951	36806	38	5	14.290526315789476	NA	NA	Not_GV	80.00
+YHK116.final.fasta	scaffold_28	401908	vregion_3	195974	335324	139350	128	15	21.760859375	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_29	389106	vregion_1	162069	209043	46974	39	5	13.721538461538461	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_30	385228	vregion_1	2249	37471	35222	26	4	24.721923076923076	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_31	383666	vregion_1	130126	166848	36722	33	8	23.528484848484844	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_32	366549	vregion_1	211414	272974	61560	76	13	16.892368421052634	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_33	360898	vregion_1	1	12145	12144	9	4	40.98444444444445	D5;A32	NA	Not_GV	93.29
+YHK116.final.fasta	scaffold_33	360898	vregion_2	326388	353227	26839	23	5	16.62913043478261	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_34	358129	vregion_1	193250	253637	60387	47	9	61.78617021276596	NA	NA	Not_GV	91.86
+YHK116.final.fasta	scaffold_34	358129	vregion_2	277851	329329	51478	52	8	34.71173076923077	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_35	350652	vregion_1	59888	125005	65117	71	6	32.83746478873239	RNAPL	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_36	347044	vregion_1	103457	156715	53258	53	8	20.37566037735849	NA	NA	Not_GV	91.86
+YHK116.final.fasta	scaffold_37	334499	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_38	333944	vregion_1	117749	202623	84874	101	14	21.06732673267327	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_39	320541	vregion_1	10899	135506	124607	115	16	16.529304347826088	NA	NA	Not_GV	88.86
+YHK116.final.fasta	scaffold_40	308201	vregion_1	37374	100342	62968	65	8	19.148153846153846	NA	NA	Not_GV	78.29
+YHK116.final.fasta	scaffold_40	308201	vregion_2	186111	251278	65167	50	8	30.840999999999994	NA	NA	Not_GV	80.71
+YHK116.final.fasta	scaffold_41	308055	vregion_1	10675	158896	148221	144	21	20.45277777777778	RNAPL	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_41	308055	vregion_2	222588	266123	43535	43	6	14.765813953488374	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_42	296511	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_43	288914	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_44	281851	vregion_1	64624	94138	29514	32	10	28.120937499999997	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_44	281851	vregion_2	124927	228688	103761	102	16	21.912549019607848	NA	NA	Not_GV	88.93
+YHK116.final.fasta	scaffold_45	258019	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_46	257424	vregion_1	216641	239137	22496	23	4	32.18000000000001	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_47	251834	vregion_1	148509	228469	79960	100	16	16.1825	NA	NA	Not_GV	98.64
+YHK116.final.fasta	scaffold_48	251826	vregion_1	168480	212586	44106	45	6	22.91488888888889	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_49	248417	vregion_1	26667	69265	42598	47	5	23.99361702127659	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_50	241476	vregion_1	22927	57443	34516	35	8	36.26	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_51	234968	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_52	228866	vregion_1	2	64291	64289	65	10	20.57769230769231	NA	NA	Not_GV	99.57
+YHK116.final.fasta	scaffold_52	228866	vregion_2	96422	145317	48895	49	7	17.095306122448978	NA	NA	Not_GV	79.43
+YHK116.final.fasta	scaffold_53	227612	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_54	221920	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_55	212965	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_56	209430	vregion_1	5389	78540	73151	89	9	17.25123595505618	PolB	NA	Not_GV	99.36
+YHK116.final.fasta	scaffold_57	208823	vregion_1	82668	156191	73523	83	9	11.95012048192771	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_58	207685	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_59	203844	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_60	202857	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_61	195178	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_62	185186	vregion_1	98284	149676	51392	51	9	13.653725490196077	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_63	180393	vregion_1	4986	38848	33862	28	5	35.477500000000006	NA	NA	Not_GV	99.93
+YHK116.final.fasta	scaffold_63	180393	vregion_2	57687	72441	14754	16	4	17.738125	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_64	178682	vregion_1	3	33599	33596	35	8	28.328285714285716	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_65	177105	vregion_1	2252	60634	58382	45	18	56.29222222222222	D5	NA	Imitervirales	48.14
+YHK116.final.fasta	scaffold_66	173229	vregion_1	16856	56701	39845	28	4	33.636428571428574	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_67	171634	vregion_1	114898	128523	13625	13	4	22.32384615384615	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_68	154033	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_69	153327	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_70	149519	vregion_1	644	46527	45883	42	9	26.206904761904763	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_71	148472	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_72	144605	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_73	142186	vregion_1	77041	89131	12090	16	1	36.055	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_74	133029	vregion_1	2	69404	69402	60	14	35.02033333333334	NA	NA	Pandoravirales	38.57
+YHK116.final.fasta	scaffold_75	132295	vregion_1	9294	43089	33795	27	5	30.891851851851854	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_76	125785	vregion_1	31288	90193	58905	68	8	11.995735294117647	NA	NA	Not_GV	92.14
+YHK116.final.fasta	scaffold_77	125521	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_78	107579	vregion_1	2	65426	65424	64	10	29.03578125	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_79	107555	vregion_1	682	33439	32757	40	7	24.382250000000003	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_80	106663	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_81	102448	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_82	99350	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_83	97968	vregion_1	12242	60096	47854	46	10	19.63478260869565	NA	NA	Not_GV	98.86
+YHK116.final.fasta	scaffold_84	95196	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_85	90419	vregion_1	12432	48832	36400	37	8	24.189189189189186	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_86	87376	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_87	85855	vregion_1	51899	78371	26472	24	2	24.62833333333333	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_88	85816	vregion_1	1	79737	79736	60	29	88.72516666666667	mcp;D5;SFII	NA	Imitervirales	54.21
+YHK116.final.fasta	scaffold_89	83598	vregion_1	50984	71016	20032	31	6	14.051612903225807	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_90	82738	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_91	79798	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_92	79232	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_93	76069	vregion_1	1	26037	26036	20	6	41.2025	NA	NA	Not_GV	99.71
+YHK116.final.fasta	scaffold_94	72909	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_95	71935	vregion_1	37762	64910	27148	29	5	33.079655172413794	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_96	71752	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_97	71581	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_98	62860	vregion_1	1	21147	21146	28	5	24.673214285714284	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_99	62007	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_100	58143	vregion_1	13910	28959	15049	15	2	14.255333333333335	NA	NA	Not_GV	81.00
+YHK116.final.fasta	scaffold_101	57846	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_102	54721	vregion_1	152	51142	50990	50	10	39.109	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_103	49965	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_104	47123	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_105	43975	vregion_1	8023	43516	35493	21	9	127.91952380952381	mcp;RNAPL;A32	NA	Pandoravirales	33.36
+YHK116.final.fasta	scaffold_106	39396	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_107	35644	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_108	35602	vregion_1	3	13017	13014	11	3	21.614545454545453	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_109	35268	vregion_1	3	18362	18359	15	3	22.176666666666666	NA	NA	Not_GV	100.00
+YHK116.final.fasta	scaffold_110	31192	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_111	29763	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_112	27221	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_113	26848	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_114	25061	vregion_1	1	24845	24844	24	5	21.520416666666666	D5;A32	NA	Not_GV	93.21
+YHK116.final.fasta	scaffold_115	24473	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_116	23964	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_117	23604	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_118	22378	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_119	19892	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_120	18857	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_121	17099	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_122	16613	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_123	16584	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_124	15482	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA
+YHK116.final.fasta	scaffold_125	14567	no viral regions detected	NA	NA	NA	NA	NA	0	NA	NA	NA	NA

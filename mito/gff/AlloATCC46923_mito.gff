@@ -1,0 +1,179 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	AlloATCC46923_mito	1	57473
+AlloATCC46923_mito	Geneious	region	1	57473	.	+	0	Is_circular=true
+AlloATCC46923_mito	Geneious	source	1	57473	.	+	.	Name=type: genomic source Genus species
+AlloATCC46923_mito	Geneious	exon	1	236	.	+	.	Name=cox1 exon 1
+AlloATCC46923_mito	Geneious	CDS	1	236	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	755	814	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	1152	1183	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	4262	4320	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	4874	4887	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	5335	5563	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	6163	6225	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	7287	7475	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	8608	8770	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	9198	9274	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	9847	9969	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	10379	10444	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	CDS	11010	11309	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356747.16
+AlloATCC46923_mito	Geneious	gene	1	11309	.	+	.	Name=cox1 gene
+AlloATCC46923_mito	Geneious	intron	237	754	.	+	.	Name=cox1 intron 1
+AlloATCC46923_mito	Geneious	exon	755	814	.	+	.	Name=cox1 exon 2
+AlloATCC46923_mito	Geneious	intron	815	1151	.	+	.	Name=cox1 intron 2
+AlloATCC46923_mito	Geneious	exon	1152	1183	.	+	.	Name=cox1 exon 3
+AlloATCC46923_mito	Geneious	intron	1184	4261	.	+	.	Name=cox1 intron 3
+AlloATCC46923_mito	Geneious	exon	4262	4320	.	+	.	Name=cox1 exon 4
+AlloATCC46923_mito	Geneious	intron	4321	4873	.	+	.	Name=cox1 intron 4
+AlloATCC46923_mito	Geneious	exon	4874	4887	.	+	.	Name=cox1 exon 5
+AlloATCC46923_mito	Geneious	intron	4888	5334	.	+	.	Name=cox1 intron 5
+AlloATCC46923_mito	Geneious	exon	5335	5563	.	+	.	Name=cox1 exon 6
+AlloATCC46923_mito	Geneious	intron	5564	6162	.	+	.	Name=cox1 intron 6
+AlloATCC46923_mito	Geneious	exon	6163	6225	.	+	.	Name=cox1 exon 7
+AlloATCC46923_mito	Geneious	intron	6226	7286	.	+	.	Name=cox1 intron 7
+AlloATCC46923_mito	Geneious	exon	7287	7475	.	+	.	Name=cox1 exon 8
+AlloATCC46923_mito	Geneious	intron	7476	8607	.	+	.	Name=cox1 intron 8
+AlloATCC46923_mito	Geneious	exon	8608	8770	.	+	.	Name=cox1 exon 9
+AlloATCC46923_mito	Geneious	intron	8771	9197	.	+	.	Name=cox1 intron 9
+AlloATCC46923_mito	Geneious	exon	9198	9274	.	+	.	Name=cox1 exon 10
+AlloATCC46923_mito	Geneious	intron	9275	9846	.	+	.	Name=cox1 intron 10
+AlloATCC46923_mito	Geneious	exon	9847	9969	.	+	.	Name=cox1 exon 11
+AlloATCC46923_mito	Geneious	intron	9970	10378	.	+	.	Name=cox1 intron 11
+AlloATCC46923_mito	Geneious	exon	10379	10444	.	+	.	Name=cox1 exon 12
+AlloATCC46923_mito	Geneious	intron	10445	11009	.	+	.	Name=cox1 intron 12
+AlloATCC46923_mito	Geneious	exon	11010	11309	.	+	.	Name=cox1 exon 13
+AlloATCC46923_mito	Geneious	tRNA	11453	11534	.	+	.	Name=trnY(gta) tRNA
+AlloATCC46923_mito	Geneious	gene	11453	11534	.	+	.	Name=trnY(gta) gene
+AlloATCC46923_mito	Geneious	tRNA	11739	11812	.	+	.	Name=trnE(ttc) tRNA
+AlloATCC46923_mito	Geneious	gene	11739	11812	.	+	.	Name=trnE(ttc) gene
+AlloATCC46923_mito	Geneious	tRNA	11929	11999	.	+	.	Name=trnG(tcc) tRNA
+AlloATCC46923_mito	Geneious	gene	11929	11999	.	+	.	Name=trnG(tcc) gene
+AlloATCC46923_mito	Geneious	tRNA	12265	12338	.	+	.	Name=trnR(tct) tRNA
+AlloATCC46923_mito	Geneious	gene	12265	12338	.	+	.	Name=trnR(tct) gene
+AlloATCC46923_mito	Geneious	tRNA	12578	12651	.	+	.	Name=trnA(tgc)
+AlloATCC46923_mito	Geneious	gene	12578	12651	.	+	.	Name=trnA(tgc) gene
+AlloATCC46923_mito	Geneious	CDS	13016	13630	.	+	0	Name=nad6 CDS
+AlloATCC46923_mito	Geneious	gene	13016	13630	.	+	.	Name=nad6 gene
+AlloATCC46923_mito	Geneious	tRNA	13962	14035	.	+	.	Name=trnC(gca) tRNA
+AlloATCC46923_mito	Geneious	gene	13962	14035	.	+	.	Name=trnC(gca) gene
+AlloATCC46923_mito	Geneious	tRNA	14154	14242	.	+	.	Name=trnS(tga) tRNA
+AlloATCC46923_mito	Geneious	gene	14154	14242	.	+	.	Name=trnS(tga) gene
+AlloATCC46923_mito	Geneious	tRNA	14561	14634	.	+	.	Name=trnN(gtt) tRNA
+AlloATCC46923_mito	Geneious	gene	14561	14634	.	+	.	Name=trnN(gtt) gene
+AlloATCC46923_mito	Geneious	tRNA	14764	14838	.	+	.	Name=trnH(gtg) tRNA
+AlloATCC46923_mito	Geneious	gene	14764	14838	.	+	.	Name=trnH(gtg) gene
+AlloATCC46923_mito	Geneious	tRNA	14978	15051	.	+	.	Name=trnI(gat) tRNA
+AlloATCC46923_mito	Geneious	gene	14978	15051	.	+	.	Name=trnI(gat) gene
+AlloATCC46923_mito	Geneious	rRNA	15198	16920	.	+	.	Name=rns rRNA
+AlloATCC46923_mito	Geneious	gene	15198	16920	.	+	.	Name=rns gene
+AlloATCC46923_mito	Geneious	CDS	17135	17278	.	+	0	Name=atp8 CDS
+AlloATCC46923_mito	Geneious	gene	17135	17278	.	+	.	Name=atp8 gene
+AlloATCC46923_mito	Geneious	tRNA	17501	17582	.	+	.	Name=trnL(aag) tRNA
+AlloATCC46923_mito	Geneious	gene	17501	17582	.	+	.	Name=trnL(aag) gene
+AlloATCC46923_mito	Geneious	tRNA	17770	17842	.	+	.	Name=trnT(tgt) tRNA
+AlloATCC46923_mito	Geneious	gene	17770	17842	.	+	.	Name=trnT(tgt) gene
+AlloATCC46923_mito	Geneious	CDS	18412	18756	.	+	0	Name=nad3 CDS
+AlloATCC46923_mito	Geneious	gene	18412	18756	.	+	.	Name=nad3 gene
+AlloATCC46923_mito	Geneious	tRNA	18939	19013	.	+	.	Name=trnM(cat) tRNA
+AlloATCC46923_mito	Geneious	gene	18939	19013	.	+	.	Name=trnM(cat) gene
+AlloATCC46923_mito	Geneious	CDS	19440	20864	.	+	0	Name=nad2 CDS
+AlloATCC46923_mito	Geneious	gene	19440	20864	.	+	.	Name=nad2 gene
+AlloATCC46923_mito	Geneious	tRNA	20978	21051	.	+	.	Name=trnM(cat) tRNA
+AlloATCC46923_mito	Geneious	gene	20978	21051	.	+	.	Name=trnM(cat) gene
+AlloATCC46923_mito	Geneious	tRNA	21101	21174	.	+	.	Name=trnR(tcg) tRNA
+AlloATCC46923_mito	Geneious	gene	21101	21174	.	+	.	Name=trnR(tcg) gene
+AlloATCC46923_mito	Geneious	tRNA	21254	21337	.	+	.	Name=trnS(gct) tRNA
+AlloATCC46923_mito	Geneious	gene	21254	21337	.	+	.	Name=trnS(gct) gene
+AlloATCC46923_mito	Geneious	tRNA	21679	21752	.	+	.	Name=trnV(tac) tRNA
+AlloATCC46923_mito	Geneious	gene	21679	21752	.	+	.	Name=trnV(tac) gene
+AlloATCC46923_mito	Geneious	tRNA	21978	22050	.	+	.	Name=trnW(cca) tRNA
+AlloATCC46923_mito	Geneious	gene	21978	22050	.	+	.	Name=trnW(cca) gene
+AlloATCC46923_mito	Geneious	tRNA	22155	22228	.	+	.	Name=trnP(tgg) tRNA
+AlloATCC46923_mito	Geneious	gene	22155	22228	.	+	.	Name=trnP(tgg) gene
+AlloATCC46923_mito	Geneious	tRNA	22471	22543	.	+	.	Name=trnK(ttt) tRNA
+AlloATCC46923_mito	Geneious	gene	22471	22543	.	+	.	Name=trnK(ttt) gene
+AlloATCC46923_mito	Geneious	CDS	22835	24283	.	+	0	Name=nad4 CDS
+AlloATCC46923_mito	Geneious	gene	22835	24283	.	+	.	Name=nad4 gene
+AlloATCC46923_mito	Geneious	tRNA	24345	24415	.	+	.	Name=trnM(cat) tRNA
+AlloATCC46923_mito	Geneious	gene	24345	24415	.	+	.	Name=trnM(cat) gene
+AlloATCC46923_mito	Geneious	exon	24887	25070	.	+	.	Name=nad1 exon 1
+AlloATCC46923_mito	Geneious	CDS	24887	25070	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356750.17
+AlloATCC46923_mito	Geneious	CDS	25523	25995	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356750.17
+AlloATCC46923_mito	Geneious	CDS	27264	27605	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356750.17
+AlloATCC46923_mito	Geneious	gene	24887	27605	.	+	.	Name=nad1 gene
+AlloATCC46923_mito	Geneious	intron	25071	25522	.	+	.	Name=nad1 intron 1
+AlloATCC46923_mito	Geneious	exon	25523	25995	.	+	.	Name=nad1 exon 2
+AlloATCC46923_mito	Geneious	intron	25996	27263	.	+	.	Name=nad1 intron 2
+AlloATCC46923_mito	Geneious	exon	27264	27605	.	+	.	Name=nad1 exon 3
+AlloATCC46923_mito	Geneious	tRNA	27738	27810	.	+	.	Name=trnD(gtc) tRNA
+AlloATCC46923_mito	Geneious	gene	27738	27810	.	+	.	Name=trnD(gtc) gene
+AlloATCC46923_mito	Geneious	CDS	28179	28478	.	+	0	Name=nad4L CDS
+AlloATCC46923_mito	Geneious	gene	28179	28478	.	+	.	Name=nad4L gene
+AlloATCC46923_mito	Geneious	CDS	29049	29273	.	+	0	Name=atp9 CDS
+AlloATCC46923_mito	Geneious	gene	29049	29273	.	+	.	Name=atp9 gene
+AlloATCC46923_mito	Geneious	tRNA	31755	31836	.	+	.	Name=trnL(taa) tRNA
+AlloATCC46923_mito	Geneious	gene	31755	31836	.	+	.	Name=trnL(taa) gene
+AlloATCC46923_mito	Geneious	tRNA	31992	32064	.	+	.	Name=trnQ(ttg) tRNA
+AlloATCC46923_mito	Geneious	gene	31992	32064	.	+	.	Name=trnQ(ttg) gene
+AlloATCC46923_mito	Geneious	tRNA	32464	32536	.	+	.	Name=trnF(gaa) tRNA
+AlloATCC46923_mito	Geneious	gene	32464	32536	.	+	.	Name=trnF(gaa) gene
+AlloATCC46923_mito	Geneious	CDS	32885	33610	.	+	0	Name=rps3 CDS
+AlloATCC46923_mito	Geneious	gene	32885	33610	.	+	.	Name=rps3 gene
+AlloATCC46923_mito	Geneious	rRNA	34358	36698	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356751.18
+AlloATCC46923_mito	Geneious	rRNA	37476	37852	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356751.18
+AlloATCC46923_mito	Geneious	rRNA	38220	38274	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356751.18
+AlloATCC46923_mito	Geneious	rRNA	38632	38698	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356751.18
+AlloATCC46923_mito	Geneious	rRNA	39044	39365	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356751.18
+AlloATCC46923_mito	Geneious	exon	34358	36698	.	+	.	Name=rnl exon 1
+AlloATCC46923_mito	Geneious	gene	34358	39365	.	+	.	Name=rnl gene
+AlloATCC46923_mito	Geneious	intron	36699	37475	.	+	.	Name=rnl intron 1
+AlloATCC46923_mito	Geneious	exon	37476	37852	.	+	.	Name=rnl exon 2
+AlloATCC46923_mito	Geneious	intron	37853	38219	.	+	.	Name=rnl intron 2
+AlloATCC46923_mito	Geneious	exon	38220	38274	.	+	.	Name=rnl exon 3
+AlloATCC46923_mito	Geneious	intron	38275	38631	.	+	.	Name=rnl intron 3
+AlloATCC46923_mito	Geneious	exon	38632	38698	.	+	.	Name=rnl exon 4
+AlloATCC46923_mito	Geneious	intron	38699	39043	.	+	.	Name=rnl intron 4
+AlloATCC46923_mito	Geneious	exon	39044	39365	.	+	.	Name=rnl exon 5
+AlloATCC46923_mito	Geneious	exon	40047	40247	.	+	.	Name=cob exon 1
+AlloATCC46923_mito	Geneious	CDS	40047	40247	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	40568	40783	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	41927	41938	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	43062	43122	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	43424	43533	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	44562	44717	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	CDS	45934	46326	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356752.19
+AlloATCC46923_mito	Geneious	gene	40047	46326	.	+	.	Name=cob gene
+AlloATCC46923_mito	Geneious	intron	40248	40567	.	+	.	Name=cob intron 1
+AlloATCC46923_mito	Geneious	exon	40568	40783	.	+	.	Name=cob exon 2
+AlloATCC46923_mito	Geneious	intron	40784	41926	.	+	.	Name=cob intron 2
+AlloATCC46923_mito	Geneious	exon	41927	41938	.	+	.	Name=cob exon 3
+AlloATCC46923_mito	Geneious	intron	41939	43061	.	+	.	Name=cob intron 3
+AlloATCC46923_mito	Geneious	exon	43062	43122	.	+	.	Name=cob exon 4
+AlloATCC46923_mito	Geneious	intron	43123	43423	.	+	.	Name=cob intron 4
+AlloATCC46923_mito	Geneious	exon	43424	43533	.	+	.	Name=cob exon 5
+AlloATCC46923_mito	Geneious	intron	43534	44561	.	+	.	Name=cob intron 5
+AlloATCC46923_mito	Geneious	exon	44562	44717	.	+	.	Name=cob exon 6
+AlloATCC46923_mito	Geneious	intron	44718	45933	.	+	.	Name=cob intron 6
+AlloATCC46923_mito	Geneious	exon	45934	46326	.	+	.	Name=cob exon 7
+AlloATCC46923_mito	Geneious	CDS	46488	47312	.	+	0	Name=cox3 CDS
+AlloATCC46923_mito	Geneious	gene	46488	47312	.	+	.	Name=cox3 gene
+AlloATCC46923_mito	Geneious	exon	47581	48247	.	+	.	Name=cox2 exon 1
+AlloATCC46923_mito	Geneious	CDS	47581	48247	.	+	0	Name=cox2 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.20
+AlloATCC46923_mito	Geneious	CDS	48639	48709	.	+	0	Name=cox2 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.20
+AlloATCC46923_mito	Geneious	gene	47581	48709	.	+	.	Name=cox2 gene
+AlloATCC46923_mito	Geneious	intron	48248	48638	.	+	.	Name=cox2 intron 1
+AlloATCC46923_mito	Geneious	exon	48639	48709	.	+	.	Name=cox2 exon 2
+AlloATCC46923_mito	Geneious	exon	49295	49726	.	+	.	Name=nad5 exon 1
+AlloATCC46923_mito	Geneious	CDS	49295	49726	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.21
+AlloATCC46923_mito	Geneious	CDS	51035	51325	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.21
+AlloATCC46923_mito	Geneious	CDS	52446	52662	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.21
+AlloATCC46923_mito	Geneious	CDS	53025	54010	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356753.21
+AlloATCC46923_mito	Geneious	gene	49295	54010	.	+	.	Name=nad5 gene
+AlloATCC46923_mito	Geneious	intron	49727	51034	.	+	.	Name=nad5 intron 1
+AlloATCC46923_mito	Geneious	exon	51035	51325	.	+	.	Name=nad5 exon 2
+AlloATCC46923_mito	Geneious	intron	51326	52445	.	+	.	Name=nad5 intron 2
+AlloATCC46923_mito	Geneious	exon	52446	52662	.	+	.	Name=nad5 exon 3
+AlloATCC46923_mito	Geneious	intron	52663	53024	.	+	.	Name=nad5 intron 3
+AlloATCC46923_mito	Geneious	exon	53025	54010	.	+	.	Name=nad5 exon 4
+AlloATCC46923_mito	Geneious	CDS	54667	55455	.	+	0	Name=atp6 CDS
+AlloATCC46923_mito	Geneious	gene	54667	55455	.	+	.	Name=atp6 gene

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-5aa9909c43c309f29a7e720322a49ac8"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "sequence_coverage", "title": "Sequence Coverage", "type": "quantitative"}}, "height": 400, "title": "Sequence Coverage Distribution", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-5aa9909c43c309f29a7e720322a49ac8": [{"Sequence_name": "MCFL01000030.1_293", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "619", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 2.3083926642437128e-08, "score": 38.928958892822266, "norm_bitscore_profile": 0.06423920609376611, "norm_bitscore_sequence": 0.06289007898678879, "ID_score": 0.14418132923267507, "RdRp_from(AA)": "2", "RdRp_to(AA)": "309", "profile_coverage": 0.3976897689768977, "sequence_coverage": 0.4975767366720517, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000164.1_13", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "284", "Profile_name": "132.alnta.divvy_RDRP_0.25_1-3862.full", "Profile_length": "3861", "E-value": 2.942079101916681e-06, "score": 29.101560592651367, "norm_bitscore_profile": 0.007537311730808435, "norm_bitscore_sequence": 0.10247028377694144, "ID_score": 0.4343516506365876, "RdRp_from(AA)": "187", "RdRp_to(AA)": "274", "profile_coverage": 0.01838901838901839, "sequence_coverage": 0.30985915492957744, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000235.1_37", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "1003", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 2.3431663753392425e-09, "score": 42.21031951904297, "norm_bitscore_profile": 0.06965399260568146, "norm_bitscore_sequence": 0.042084067317091696, "ID_score": 0.12868999853366758, "RdRp_from(AA)": "330", "RdRp_to(AA)": "717", "profile_coverage": 0.4884488448844885, "sequence_coverage": 0.386839481555334, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000029.1_264", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "458", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 5.240824165290992e-07, "score": 32.69448471069336, "norm_bitscore_profile": 0.012846555878464973, "norm_bitscore_sequence": 0.0713853377962737, "ID_score": 0.27707190432790985, "RdRp_from(AA)": "183", "RdRp_to(AA)": "368", "profile_coverage": 0.04636542239685658, "sequence_coverage": 0.40611353711790393, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000140.1_64", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "284", "Profile_name": "132.alnta.divvy_RDRP_0.25_1-3862.full", "Profile_length": "3861", "E-value": 2.931531920296432e-06, "score": 29.10673713684082, "norm_bitscore_profile": 0.0075386524570942295, "norm_bitscore_sequence": 0.10248851104521416, "ID_score": 0.4344289124901615, "RdRp_from(AA)": "187", "RdRp_to(AA)": "274", "profile_coverage": 0.01838901838901839, "sequence_coverage": 0.30985915492957744, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000044.1_143", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "1067", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 7.957210686731529e-10, "score": 43.75947570800781, "norm_bitscore_profile": 0.07221035595380827, "norm_bitscore_sequence": 0.04101169232240657, "ID_score": 0.13341303569514576, "RdRp_from(AA)": "394", "RdRp_to(AA)": "781", "profile_coverage": 0.4884488448844885, "sequence_coverage": 0.36363636363636365, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000036.1_52", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "894", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 2.0085730049491935e-07, "score": 35.825714111328125, "norm_bitscore_profile": 0.05911834011770318, "norm_bitscore_sequence": 0.04007350571736927, "ID_score": 0.16663122842478198, "RdRp_from(AA)": "204", "RdRp_to(AA)": "548", "profile_coverage": 0.33003300330033003, "sequence_coverage": 0.29642058165548096, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000033.1_265", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "500", "Profile_name": "460.alnta.divvy_RDRP_0.25_192-833.full", "Profile_length": "641", "E-value": 6.646230817206423e-06, "score": 30.35708236694336, "norm_bitscore_profile": 0.04735894285014565, "norm_bitscore_sequence": 0.060714164733886716, "ID_score": 0.7059786596963572, "RdRp_from(AA)": "273", "RdRp_to(AA)": "390", "profile_coverage": 0.06708268330733229, "sequence_coverage": 0.236, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000188.1_24", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "637", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 6.194147430048287e-06, "score": 29.13638687133789, "norm_bitscore_profile": 0.011448482071252609, "norm_bitscore_sequence": 0.045740010787029654, "ID_score": 0.18677171071370444, "RdRp_from(AA)": "47", "RdRp_to(AA)": "227", "profile_coverage": 0.05697445972495088, "sequence_coverage": 0.28414442700156983, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000199.1_49", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "894", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 2.0217566857384397e-07, "score": 35.81632995605469, "norm_bitscore_profile": 0.05910285471296153, "norm_bitscore_sequence": 0.04006300889939003, "ID_score": 0.16658758119095204, "RdRp_from(AA)": "204", "RdRp_to(AA)": "548", "profile_coverage": 0.33003300330033003, "sequence_coverage": 0.29642058165548096, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "MCFL01000069.1_12", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "314", "Profile_name": "38wei_3_1", "Profile_length": "427", "E-value": 9.657922458473755e-06, "score": 30.199508666992188, "norm_bitscore_profile": 0.07072484465337749, "norm_bitscore_sequence": 0.09617677919424264, "ID_score": 0.29037989102877104, "RdRp_from(AA)": "58", "RdRp_to(AA)": "165", "profile_coverage": 0.2388758782201405, "sequence_coverage": 0.34394904458598724, "Total_positive_profiles": "1", "db_name": "Zayed_HMM"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

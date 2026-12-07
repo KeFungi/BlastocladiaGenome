@@ -1,0 +1,161 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	AllarbBurma1F_mito	1	46665
+AllarbBurma1F_mito	Geneious	region	1	46665	.	+	0	Is_circular=true
+AllarbBurma1F_mito	Geneious	source	1	46665	.	+	.	Name=type: genomic source Genus species
+AllarbBurma1F_mito	Geneious	CDS	1	236	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	759	818	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	1209	1299	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	1857	1870	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	2329	2557	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	3149	3354	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	4581	4626	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	4951	5113	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	5542	5618	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	6271	6393	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	6803	6868	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	CDS	7445	7744	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356707.7
+AllarbBurma1F_mito	Geneious	exon	1	236	.	+	.	Name=cox1 exon 1
+AllarbBurma1F_mito	Geneious	gene	1	7744	.	+	.	Name=cox1 gene
+AllarbBurma1F_mito	Geneious	intron	237	758	.	+	.	Name=cox1 intron 1
+AllarbBurma1F_mito	Geneious	exon	759	818	.	+	.	Name=cox1 exon 2
+AllarbBurma1F_mito	Geneious	intron	819	1208	.	+	.	Name=cox1 intron 2
+AllarbBurma1F_mito	Geneious	exon	1209	1299	.	+	.	Name=cox1 exon 3
+AllarbBurma1F_mito	Geneious	intron	1300	1856	.	+	.	Name=cox1 intron 3
+AllarbBurma1F_mito	Geneious	exon	1857	1870	.	+	.	Name=cox1 exon 4
+AllarbBurma1F_mito	Geneious	intron	1871	2328	.	+	.	Name=cox1 intron 4
+AllarbBurma1F_mito	Geneious	exon	2329	2557	.	+	.	Name=cox1 exon 5
+AllarbBurma1F_mito	Geneious	intron	2558	3148	.	+	.	Name=cox1 intron 5
+AllarbBurma1F_mito	Geneious	exon	3149	3354	.	+	.	Name=cox1 exon 6
+AllarbBurma1F_mito	Geneious	intron	3355	4580	.	+	.	Name=cox1 intron 6
+AllarbBurma1F_mito	Geneious	exon	4581	4626	.	+	.	Name=cox1 exon 7
+AllarbBurma1F_mito	Geneious	intron	4627	4950	.	+	.	Name=cox1 intron 7
+AllarbBurma1F_mito	Geneious	exon	4951	5113	.	+	.	Name=cox1 exon 8
+AllarbBurma1F_mito	Geneious	intron	5114	5541	.	+	.	Name=cox1 intron 8
+AllarbBurma1F_mito	Geneious	exon	5542	5618	.	+	.	Name=cox1 exon 9
+AllarbBurma1F_mito	Geneious	intron	5619	6270	.	+	.	Name=cox1 intron 9
+AllarbBurma1F_mito	Geneious	exon	6271	6393	.	+	.	Name=cox1 exon 10
+AllarbBurma1F_mito	Geneious	intron	6394	6802	.	+	.	Name=cox1 intron 10
+AllarbBurma1F_mito	Geneious	exon	6803	6868	.	+	.	Name=cox1 exon 11
+AllarbBurma1F_mito	Geneious	intron	6869	7444	.	+	.	Name=cox1 intron 11
+AllarbBurma1F_mito	Geneious	exon	7445	7744	.	+	.	Name=cox1 exon 12
+AllarbBurma1F_mito	Geneious	tRNA	7890	7971	.	+	.	Name=trnY(gta) tRNA
+AllarbBurma1F_mito	Geneious	gene	7890	7971	.	+	.	Name=trnY(gta) gene
+AllarbBurma1F_mito	Geneious	tRNA	8216	8289	.	+	.	Name=trnE(ttc) tRNA
+AllarbBurma1F_mito	Geneious	gene	8216	8289	.	+	.	Name=trnE(ttc) gene
+AllarbBurma1F_mito	Geneious	tRNA	8406	8476	.	+	.	Name=trnG(tcc) tRNA
+AllarbBurma1F_mito	Geneious	gene	8406	8476	.	+	.	Name=trnG(tcc) gene
+AllarbBurma1F_mito	Geneious	tRNA	8796	8869	.	+	.	Name=trnR(tct) tRNA
+AllarbBurma1F_mito	Geneious	gene	8796	8869	.	+	.	Name=trnR(tct) gene
+AllarbBurma1F_mito	Geneious	tRNA	9126	9199	.	+	.	Name=trnA(tgc)
+AllarbBurma1F_mito	Geneious	gene	9126	9199	.	+	.	Name=trnA(tgc) gene
+AllarbBurma1F_mito	Geneious	CDS	9565	10179	.	+	0	Name=nad6 CDS
+AllarbBurma1F_mito	Geneious	gene	9565	10179	.	+	.	Name=nad6 gene
+AllarbBurma1F_mito	Geneious	tRNA	10466	10539	.	+	.	Name=trnC(gca) tRNA
+AllarbBurma1F_mito	Geneious	gene	10466	10539	.	+	.	Name=trnC(gca) gene
+AllarbBurma1F_mito	Geneious	tRNA	10769	10857	.	+	.	Name=trnS(tga) tRNA
+AllarbBurma1F_mito	Geneious	gene	10769	10857	.	+	.	Name=trnS(tga) gene
+AllarbBurma1F_mito	Geneious	tRNA	11340	11413	.	+	.	Name=trnN(gtt) tRNA
+AllarbBurma1F_mito	Geneious	gene	11340	11413	.	+	.	Name=trnN(gtt) gene
+AllarbBurma1F_mito	Geneious	tRNA	11543	11617	.	+	.	Name=trnH(gtg) tRNA
+AllarbBurma1F_mito	Geneious	gene	11543	11617	.	+	.	Name=trnH(gtg) gene
+AllarbBurma1F_mito	Geneious	tRNA	11757	11830	.	+	.	Name=trnI(gat) tRNA
+AllarbBurma1F_mito	Geneious	gene	11757	11830	.	+	.	Name=trnI(gat) gene
+AllarbBurma1F_mito	Geneious	rRNA	11977	13796	.	+	.	Name=rns rRNA
+AllarbBurma1F_mito	Geneious	gene	11977	13796	.	+	.	Name=rns gene
+AllarbBurma1F_mito	Geneious	CDS	14161	14304	.	+	0	Name=atp8 CDS
+AllarbBurma1F_mito	Geneious	gene	14161	14304	.	+	.	Name=atp8 gene
+AllarbBurma1F_mito	Geneious	tRNA	14528	14609	.	+	.	Name=trnL(aag) tRNA
+AllarbBurma1F_mito	Geneious	gene	14528	14609	.	+	.	Name=trnL(aag) gene
+AllarbBurma1F_mito	Geneious	tRNA	14759	14831	.	+	.	Name=trnT(tgt) tRNA
+AllarbBurma1F_mito	Geneious	gene	14759	14831	.	+	.	Name=trnT(tgt) gene
+AllarbBurma1F_mito	Geneious	CDS	15177	15521	.	+	0	Name=nad3 CDS
+AllarbBurma1F_mito	Geneious	gene	15177	15521	.	+	.	Name=nad3 gene
+AllarbBurma1F_mito	Geneious	tRNA	15704	15778	.	+	.	Name=trnM(cat) tRNA
+AllarbBurma1F_mito	Geneious	gene	15704	15778	.	+	.	Name=trnM(cat) gene
+AllarbBurma1F_mito	Geneious	CDS	16173	17597	.	+	0	Name=nad2 CDS
+AllarbBurma1F_mito	Geneious	gene	16173	17597	.	+	.	Name=nad2 gene
+AllarbBurma1F_mito	Geneious	tRNA	17711	17784	.	+	.	Name=trnM(cat) tRNA
+AllarbBurma1F_mito	Geneious	gene	17711	17784	.	+	.	Name=trnM(cat) gene
+AllarbBurma1F_mito	Geneious	tRNA	17833	17906	.	+	.	Name=trnR(tcg) tRNA
+AllarbBurma1F_mito	Geneious	gene	17833	17906	.	+	.	Name=trnR(tcg) gene
+AllarbBurma1F_mito	Geneious	tRNA	17986	18069	.	+	.	Name=trnS(gct) tRNA
+AllarbBurma1F_mito	Geneious	gene	17986	18069	.	+	.	Name=trnS(gct) gene
+AllarbBurma1F_mito	Geneious	tRNA	18319	18393	.	+	.	Name=trnV(tac) tRNA
+AllarbBurma1F_mito	Geneious	gene	18319	18393	.	+	.	Name=trnV(tac) gene
+AllarbBurma1F_mito	Geneious	tRNA	18613	18685	.	+	.	Name=trnW(cca) tRNA
+AllarbBurma1F_mito	Geneious	gene	18613	18685	.	+	.	Name=trnW(cca) gene
+AllarbBurma1F_mito	Geneious	tRNA	18793	18866	.	+	.	Name=trnP(tgg) tRNA
+AllarbBurma1F_mito	Geneious	gene	18793	18866	.	+	.	Name=trnP(tgg) gene
+AllarbBurma1F_mito	Geneious	tRNA	19030	19102	.	+	.	Name=trnK(ttt) tRNA
+AllarbBurma1F_mito	Geneious	gene	19030	19102	.	+	.	Name=trnK(ttt) gene
+AllarbBurma1F_mito	Geneious	CDS	19370	20818	.	+	0	Name=nad4 CDS
+AllarbBurma1F_mito	Geneious	gene	19370	20818	.	+	.	Name=nad4 gene
+AllarbBurma1F_mito	Geneious	tRNA	20880	20950	.	+	.	Name=trnM(cat) tRNA
+AllarbBurma1F_mito	Geneious	gene	20880	20950	.	+	.	Name=trnM(cat) gene
+AllarbBurma1F_mito	Geneious	CDS	21437	21620	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356715.8
+AllarbBurma1F_mito	Geneious	CDS	22090	22562	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356715.8
+AllarbBurma1F_mito	Geneious	CDS	23325	23666	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356715.8
+AllarbBurma1F_mito	Geneious	exon	21437	21620	.	+	.	Name=nad1 exon 1
+AllarbBurma1F_mito	Geneious	gene	21437	23666	.	+	.	Name=nad1 gene
+AllarbBurma1F_mito	Geneious	intron	21621	22089	.	+	.	Name=nad1 intron 1
+AllarbBurma1F_mito	Geneious	exon	22090	22562	.	+	.	Name=nad1 exon 2
+AllarbBurma1F_mito	Geneious	intron	22563	23324	.	+	.	Name=nad1 intron 2
+AllarbBurma1F_mito	Geneious	exon	23325	23666	.	+	.	Name=nad1 exon 3
+AllarbBurma1F_mito	Geneious	tRNA	23838	23910	.	+	.	Name=trnD(gtc) tRNA
+AllarbBurma1F_mito	Geneious	gene	23838	23910	.	+	.	Name=trnD(gtc) gene
+AllarbBurma1F_mito	Geneious	CDS	24173	24472	.	+	0	Name=nad4L CDS
+AllarbBurma1F_mito	Geneious	gene	24173	24472	.	+	.	Name=nad4L gene
+AllarbBurma1F_mito	Geneious	CDS	25177	25401	.	+	0	Name=atp9 CDS
+AllarbBurma1F_mito	Geneious	gene	25177	25401	.	+	.	Name=atp9 gene
+AllarbBurma1F_mito	Geneious	tRNA	26167	26249	.	+	.	Name=trnL(taa) tRNA
+AllarbBurma1F_mito	Geneious	gene	26167	26249	.	+	.	Name=trnL(taa) gene
+AllarbBurma1F_mito	Geneious	tRNA	26634	26706	.	+	.	Name=trnQ(ttg) tRNA
+AllarbBurma1F_mito	Geneious	gene	26634	26706	.	+	.	Name=trnQ(ttg) gene
+AllarbBurma1F_mito	Geneious	tRNA	26786	26858	.	+	.	Name=trnF(gaa) tRNA
+AllarbBurma1F_mito	Geneious	gene	26786	26858	.	+	.	Name=trnF(gaa) gene
+AllarbBurma1F_mito	Geneious	CDS	27162	27887	.	+	0	Name=rps3 CDS
+AllarbBurma1F_mito	Geneious	gene	27162	27887	.	+	.	Name=rps3 gene
+AllarbBurma1F_mito	mfannot	rRNA	28637	30935	.	+	.	Name=rnl rRNA;ID=rRNA_2
+AllarbBurma1F_mito	mfannot	rRNA	31608	31984	.	+	.	Name=rnl rRNA;ID=rRNA_2
+AllarbBurma1F_mito	mfannot	rRNA	32352	32406	.	+	.	Name=rnl rRNA;ID=rRNA_2
+AllarbBurma1F_mito	mfannot	rRNA	32877	32943	.	+	.	Name=rnl rRNA;ID=rRNA_2
+AllarbBurma1F_mito	mfannot	rRNA	33327	33648	.	+	.	Name=rnl rRNA;ID=rRNA_2
+AllarbBurma1F_mito	Geneious	exon	28637	30935	.	+	.	Name=rnl exon 1
+AllarbBurma1F_mito	Geneious	gene	28637	33648	.	+	.	Name=rnl gene
+AllarbBurma1F_mito	Geneious	intron	30936	31607	.	+	.	Name=rnl intron 1
+AllarbBurma1F_mito	Geneious	exon	31608	31984	.	+	.	Name=rnl exon 2
+AllarbBurma1F_mito	Geneious	intron	31985	32351	.	+	.	Name=rnl intron 2
+AllarbBurma1F_mito	Geneious	exon	32352	32406	.	+	.	Name=rnl exon 3
+AllarbBurma1F_mito	Geneious	intron	32407	32876	.	+	.	Name=rnl intron 3
+AllarbBurma1F_mito	Geneious	exon	32877	32943	.	+	.	Name=rnl exon 4
+AllarbBurma1F_mito	Geneious	intron	32944	33326	.	+	.	Name=rnl intron 4
+AllarbBurma1F_mito	Geneious	exon	33327	33648	.	+	.	Name=rnl exon 5
+AllarbBurma1F_mito	Geneious	CDS	34305	34505	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356721.9
+AllarbBurma1F_mito	Geneious	CDS	34884	35172	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356721.9
+AllarbBurma1F_mito	Geneious	CDS	35439	35704	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356721.9
+AllarbBurma1F_mito	Geneious	CDS	36985	37377	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356721.9
+AllarbBurma1F_mito	Geneious	exon	34305	34505	.	+	.	Name=cob exon 1
+AllarbBurma1F_mito	Geneious	gene	34305	37377	.	+	.	Name=cob gene
+AllarbBurma1F_mito	Geneious	intron	34506	34883	.	+	.	Name=cob intron 1
+AllarbBurma1F_mito	Geneious	exon	34884	35172	.	+	.	Name=cob exon 2
+AllarbBurma1F_mito	Geneious	intron	35173	35438	.	+	.	Name=cob intron 2
+AllarbBurma1F_mito	Geneious	exon	35439	35704	.	+	.	Name=cob exon 3
+AllarbBurma1F_mito	Geneious	intron	35705	36984	.	+	.	Name=cob intron 3
+AllarbBurma1F_mito	Geneious	exon	36985	37377	.	+	.	Name=cob exon 4
+AllarbBurma1F_mito	Geneious	CDS	37539	38363	.	+	0	Name=cox3 CDS
+AllarbBurma1F_mito	Geneious	gene	37539	38363	.	+	.	Name=cox3 gene
+AllarbBurma1F_mito	Geneious	CDS	38602	39339	.	+	0	Name=cox2 CDS
+AllarbBurma1F_mito	Geneious	gene	38602	39339	.	+	.	Name=cox2 gene
+AllarbBurma1F_mito	Geneious	CDS	39993	40424	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356722.10
+AllarbBurma1F_mito	Geneious	CDS	41732	42022	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356722.10
+AllarbBurma1F_mito	Geneious	CDS	43145	43361	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356722.10
+AllarbBurma1F_mito	Geneious	CDS	43733	44718	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356722.10
+AllarbBurma1F_mito	Geneious	exon	39993	40424	.	+	.	Name=nad5 exon 1
+AllarbBurma1F_mito	Geneious	gene	39993	43409	.	+	.	Name=nad5 gene
+AllarbBurma1F_mito	Geneious	intron	40425	41731	.	+	.	Name=nad5 intron 1
+AllarbBurma1F_mito	Geneious	exon	41732	42022	.	+	.	Name=nad5 exon 2
+AllarbBurma1F_mito	Geneious	intron	42023	43144	.	+	.	Name=nad5 intron 2
+AllarbBurma1F_mito	Geneious	exon	43145	43409	.	+	.	Name=nad5 exon 3
+AllarbBurma1F_mito	Geneious	CDS	45379	46167	.	+	0	Name=atp6 CDS
+AllarbBurma1F_mito	Geneious	gene	45379	46167	.	+	.	Name=atp6 gene

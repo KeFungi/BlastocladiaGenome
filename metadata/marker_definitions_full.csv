@@ -1,0 +1,75 @@
+marker,group,enzyme,source,muller_designation,muller_EC,EC,kegg_ko,interpro,interpro_name,hmm,blast_acc,blast_label,reference_uniprot,other_key,searched_by,host_shared,comparative,central_metabolism
+PFL,shared,Pyruvate:formate lyase,Muller 2012 Table 1,22,2.3.1.54,2.3.1.54,K00656,IPR005949,Formate acetyltransferase,,XP_001689719.1,Nyctotherus ovalis,,,InterPro,,yes,yes
+PFL-AE,shared,PFL-activating enzyme,Muller 2012 supp Table 3,,,1.97.1.4,,IPR001989,"Radical-activating enzyme, conserved site",,CAF04130.1,Neocallimastix frontalis,,,InterPro,,yes,yes
+ADHE,end products,Alcohol dehydrogenase E (bifunctional),Muller 2012 Table 1,25,1.1.1.1 / 1.2.1.10,1.1.1.1|1.2.1.10,K04072,IPR034789,"Bifunctional aldehyde-alcohol dehydrogenase, C-terminal",,AAC47539.1,Entamoeba histolytica,,,KEGG orthologue,,yes,yes
+FeFe-hydrogenase,hydrogenosome,Hydrogenase (iron only); NFOR is the subset carrying the fused NADH module,Muller 2012 Table 1,4,1.12.7.2,1.12.7.2,,IPR013352,"Iron hydrogenase, subset (NCBIfam TIGR02512, [FeFe] hydrogenase group A)",,AAL90459.1,,,,InterPro,,yes,yes
+HydE,hydrogenosome,[FeFe]-hydrogenase maturase HydE,Muller 2012 supp Table 3,,,,,IPR024021,"[FeFe]-hydrogenase maturation HydE, radical SAM",,XP_001691465.1|XP_001691319.1,"HydEF and HydG, Muller supplementary Table 3",,,InterPro,,yes,no
+HydF,hydrogenosome,[FeFe]-hydrogenase maturase HydF,Muller 2012 supp Table 3,,,,,IPR040644,"Hydrogen maturase F, tetramerization domain",,XP_001691465.1|XP_001691319.1,"HydEF and HydG, Muller supplementary Table 3",,,InterPro,,yes,no
+HydG,hydrogenosome,[FeFe]-hydrogenase maturase HydG,Muller 2012 supp Table 3,,,,,IPR024007,"[FeFe]-hydrogenase maturation HydG, radical SAM",,XP_001691465.1|XP_001691319.1,"HydEF and HydG, Muller supplementary Table 3",,,InterPro,,yes,no
+NFOR,hydrogenosome,"NAD(P)H:ferredoxin oxidoreductase. IPR013352 | PF10588 requires the FeFe-hydrogenase domain fused to the complex I NADH-module Fe-S domain, so every NFOR gene is also a FeFe-hydrogenase gene; the two are not independent and must not be summed",Muller 2012 Table 1,23,1.18.1.2/3,1.18.1.2|1.18.1.3,,IPR013352 ; PF10588,[FeFe] hydrogenase group A fused to the complex I NADH-binding module,,,,,,InterPro,,yes,no
+ASCT-1A,anaerobic mito,"Acetate:succinate CoA-transferase subfamily 1A / succinyl-CoA:3-oxoacid CoA-transferase, specificity undetermined",Muller 2012 Table 1,2A,2.8.3.8,,,IPR004165,Coenzyme A transferase family I,,,,,,InterPro,,yes,no
+ASCT-1B,anaerobic mito,Acetate:succinate CoA-transferase,Muller 2012 Table 1,2A,2.8.3.8,2.8.3.8,,PTHR21432,"CoA-transferase clade of the acetyl-CoA hydrolase/transferase fold, excluding the hydrolase clade",,XP_828352.1|ACF06126.1|XP_001330176.1,1A Trypanosoma brucei;1B Fasciola hepatica;1C Trichomonas vaginalis,,,InterPro,,yes,yes
+ASCT-1C/ACH1,anaerobic mito,"Acetyl-CoA hydrolase / acetate:succinate CoA-transferase, specificity undetermined",Muller 2012 Table 1,,,,,PTHR43609,Acetyl-CoA hydrolase clade,,,,,,InterPro,,yes,no
+PFO,hydrogenosome,Pyruvate:ferredoxin oxidoreductase,Muller 2012 Table 1,1,1.2.7.1,,,IPR002880|IPR019752|IPR033412|IPR002869 ; IPR017896 ! IPR003097|IPR017927,"Pyruvate flavodoxin/ferredoxin oxidoreductase, pyrimidine binding domain; Pyruvate/ketoisovalerate oxidoreductase, catalytic domain; Pyruvate:ferredoxin oxidoreductase, core domain II; Pyruvate-flavodoxin oxidoreductase, central domain AND 4Fe-4S ferredoxin-type iron-sulphur binding domain NOT the cytochrome P450 reductase half",,CBK23853.2,Blastocystis hominis,P94692,,InterPro,,yes,yes
+FRD-s,end products,Fumarate reductase (soluble),Muller 2012 Table 1,24,1.3.1.6,1.3.8.-,K18561,PTHR43400,Fumarate reductase flavoprotein family,,,,,,InterPro,,yes,no
+SDHA,shared mito,Succinate dehydrogenase flavoprotein subunit (Fp),,FRD,1.3.5.1,1.3.5.1,,IPR030664,FAD-dependent oxidoreductase SdhA/FrdA/AprA,,,,,,InterPro,,yes,no
+SDHB,shared mito,Succinate dehydrogenase iron-sulphur subunit (Ip),,FRD,1.3.5.1,1.3.5.1,,IPR025192,Succinate dehydogenase/fumarate reductase N-terminal,,,,,,InterPro,,yes,no
+SDHC,shared mito,Succinate dehydrogenase cytochrome b large subunit (CybL),,FRD,1.3.5.1,,,IPR000701,"Succinate dehydrogenase/fumarate reductase type B, transmembrane subunit",,,,,,InterPro,,yes,no
+SDHD,shared mito,Succinate dehydrogenase cytochrome b small subunit (CybS),,FRD,1.3.5.1,,,IPR007992,"Succinate dehydrogenase [ubiquinone] cytochrome b small subunit, CybS",,,,,,InterPro,,yes,no
+MCM,shared mito,Methylmalonyl-CoA mutase,Muller 2012 Table 1,14,5.44.99.2,5.4.99.2,K01847|K01848|K01849,IPR006159,"Methylmalonyl-CoA mutase, C-terminal",,BAH03574.1,Ascaris suum,,,InterPro,,yes,no
+MCE,shared mito,Methylmalonyl-CoA epimerase,Muller 2012 Table 1,15,5.1.99.1,5.1.99.1,K05606,PTHR43048,Methylmalonyl-CoA epimerase (PANTHER family),,CBK21710.2,Blastocystis hominis,,,InterPro,,yes,no
+PCC,shared mito,Propionyl-CoA carboxylase,Muller 2012 Table 1,16,6.4.1.3,6.4.1.3,K01965|K01966,PTHR43842,"Propionyl-CoA carboxylase, beta chain (PANTHER family)",,CBK22617.2,Blastocystis hominis,,,InterPro,,yes,no
+PNO,anaerobic mito,Pyruvate:NADP+ oxidoreductase,Muller 2012 Table 1,7,1.2.1.51,,,IPR002880|IPR019752|IPR033412|IPR002869 ; IPR017896 ; IPR003097|IPR017927,"as PFO, the thiamine diphosphate domains AND the 4Fe-4S iron-sulphur domain, AND the NADPH-cytochrome P450 reductase half on the same gene",,BAB12024.1,Euglena gracilis,Q94IN5,,InterPro,,yes,no
+ETR,euglena type,trans-2-Enoyl-CoA reductase,Muller 2012 Table 1,38,1.3.1.38,1.3.1.38,,,,,Q5EU90.1,,,,EC,,no,no
+KAS,euglena type,beta-Ketoacyl synthase,Muller 2012 Table 1,35,2.3.1.94,2.3.1.94,,,,,ABB73268.1,,,,EC,,no,no
+KAR,euglena type,beta-Ketoacyl reductase,Muller 2012 Table 1,36,1.1.1.35,1.1.1.35,,,,,,,,,EC,,no,no
+HAD,euglena type,beta-Hydroxyacyl dehydrogenase,Muller 2012 Table 1,37,1.1.1.35,1.1.1.35,,,,,YP_067497.1,,,,EC,,no,no
+ACK,end products,Acetate kinase,Muller 2012 Table 1,40,2.7.2.15,,,IPR000890,Acetokinase family,,XP_001694505.1,Entamoeba histolytica,,,InterPro,,yes,yes
+PTA,end products,Phosphotransacetylase,Muller 2012 Table 1,39,2.3.1.8,2.3.1.8,,IPR002505,Phosphate acetyltransferase,,XP_001694504.1,Entamoeba histolytica,,,InterPro,,no,yes
+ACS,end products,Acetyl-CoA synthetase (ADP-forming),Muller 2012 Table 1,30,6.2.1.13,6.2.1.13,,,,,AAF88064.1,Entamoeba histolytica,,,EC,,no,yes
+PDC,end products,Pyruvate decarboxylase,Muller 2012 Table 1,32,4.1.1.1,4.1.1.1,K01568,IPR012110,Pyruvate decarboxylase/indolepyruvate decarboxylase-like,,NP_013235.1,Saccharomyces cerevisiae,,,InterPro,,yes,yes
+LDH,end products,Lactate dehydrogenase,Muller 2012 Table 1,12,1.1.1.27,1.1.1.27,,IPR001557,L-lactate dehydrogenase,,BAA04088.1,Trichomonas vaginalis,,,InterPro,,yes,no
+PPDK,end products,Pyruvate:orthophosphate dikinase,Muller 2012 Table 1,29,2.7.9.1,2.7.9.1,,,,,CAA52673.1,Entamoeba histolytica,,,EC,,no,no
+NirK,denitrification / microaerophily,NirK (nitrite reductase),Muller 2012 supp Table 3,,,1.7.2.1,,,,,ABU88100.1,,,,EC,,no,no
+P450nor,denitrification / microaerophily,Nitric oxide reductase (P450nor),Muller 2012 supp Table 3,,,1.7.2.5,,,,,P23295.2,,,,EC,,no,no
+FDP,denitrification / microaerophily,Flavodiiron protein,Muller 2012 supp Table 3,,,,,,,,2Q9U_A,"Giardia intestinalis, PDB 2Q9U chain A",,,not scored,,no,no
+SQO,denitrification / microaerophily,Sulfide:quinone oxidoreductase,Muller 2012 supp Table 3,,,1.8.5.4,,,,,ABV22505.1,,,,EC,,no,no
+PDH,aerobic mito,Pyruvate dehydrogenase complex,Muller 2012 Table 1,6,1.2.4.1,1.2.4.1,,IPR027110|IPR006257,Pyruvate dehydrogenase E1 component subunit beta; Dihydrolipoyllysine-residue acetyltransferase component of pyruvate dehydrogenase complex,,EDN63155.1,Saccharomyces cerevisiae,,,InterPro,,yes,no
+AOX,aerobic mito,Alternative oxidase,Muller 2012 supp Table 3,,,1.10.3.11,,IPR002680,Alternative oxidase,,XP_822944.1,Trypanosoma brucei,,,InterPro,,yes,yes
+PK,shared,Pyruvate kinase,Muller 2012 Table 1,9,2.7.1.40,2.7.1.40,,,,,XP_001693008.1,,,,EC,,no,yes
+MDH,shared,Malate dehydrogenase,Muller 2012 Table 1,11,1.1.1.37,1.1.1.37,,cd01337|TIGR01772|cd01336|TIGR01758|MF_01517|TIGR01759|PTHR23382|PS00068,"Malate dehydrogenase: mitochondrial/glyoxysomal, cytosolic and type 2 family models, or the malate dehydrogenase active site",,XP_822508.1,,,,InterPro,,yes,yes
+FH,shared,Fumarase,Muller 2012 Table 1,8,4.2.1.2,4.2.1.2,,cd01362|MF_00743|TIGR00979|PF10415|G3DSA:1.20.200.10:FF:000001|G3DSA:1.10.40.30:FF:000002|G3DSA:1.10.275.10:FF:000001,"Fumarate hydratase class II models, the fumarase C-terminal domain, or a fumarate hydratase FunFam",,NP_015061.1,,,,InterPro,,yes,yes
+SCS,shared,Succinyl-CoA synthetase,Muller 2012 Table 1,3,6.2.1.5,6.2.1.5,,PTHR11117|PTHR11815 ! IPR032263,"Succinyl-CoA ligase alpha and beta subunit families, excluding ATP-citrate lyase",,XP_001693109.1,,,,InterPro,,table only,yes
+ME,shared,Malic enzyme,Muller 2012 Table 1,5,1.1.1.39,,,IPR012302,"Malic enzyme, NAD-binding",,XP_001580575.1,,,,InterPro,,yes,no
+D-LDH,end products,D-lactate dehydrogenase,,,,1.1.1.28,,,,,,,,,EC,,yes,yes
+ADH1,end products,"Alcohol dehydrogenase (NADH), class I",Muller 2012 Table 1 and supp Table 3,33,1.1.1.1,1.1.1.1,,PTHR42940,PANTHER ALCOHOL DEHYDROGENASE 1-RELATED,,Q24857.1,,P00330,,InterPro,,yes,no
+PEPCK,shared,"Phosphoenolpyruvate carboxykinase, the three cosubstrate types summed",Muller 2012 supp Table 3,10; 17,4.1.1.49; 4.1.1.32,4.1.1.32|4.1.1.38|4.1.1.49,,IPR001272|IPR008209|IPR058710|IPR062008|IPR062009,"Phosphoenolpyruvate carboxykinase, ATP-utilising; GTP-utilising; PPi-type lobe 2, N-terminal and C-terminal domains",,XP_001694964.1,Chlamydomonas reinhardtii,,,InterPro,,yes,no
+CIII+CIV,aerobic mito,"cytochrome pathway, cob and cox1-3",,,,,,,,,,,,cob|cox1|cox2|cox3,mitogenome,,no,yes
+HK,glycolysis,hexokinase,,,,2.7.1.1,K00844|K00845|K12407, ; IPR001312|IPR019807|IPR022672|IPR022673,,,,,,,KEGG orthologue,,no,yes
+PGI,glycolysis,glucose-6-phosphate isomerase,,,,5.3.1.9,K01810|K06859|K13810, ; IPR001672|IPR018189|IPR023096|IPR035476|IPR035482,,,,,,,KEGG orthologue,,no,yes
+PFK,glycolysis,6-phosphofructokinase,,,,2.7.1.11,K00850|K16370|K21071, ; IPR000023|IPR015912|IPR035966,,,,,,,KEGG orthologue,,no,yes
+FBA,glycolysis,fructose-bisphosphate aldolase,,,,4.1.2.13,K01623|K01624|K11645, ; IPR000741|IPR000771|IPR006411|IPR029768,,,,,,,KEGG orthologue,,no,yes
+TPI,glycolysis,triose-phosphate isomerase,,,,5.3.1.1,K01803, ; IPR000652|IPR020861|IPR022896|IPR035990,,,,,,,KEGG orthologue,,no,yes
+GAPDH,glycolysis,glyceraldehyde-3-phosphate dehydrogenase,,,,1.2.1.12,K00134|K10705, ; IPR006424|IPR020828|IPR020829|IPR020830|IPR020831,,,,,,,KEGG orthologue,,no,yes
+PGK,glycolysis,phosphoglycerate kinase,,,,2.7.2.3,K00927, ; IPR001576|IPR015824|IPR015911|IPR036043,,,,,,,KEGG orthologue,,no,yes
+PGAM,glycolysis,phosphoglycerate mutase,,,,5.4.2.12,K01834|K15633|K15634|K15635, ; IPR005995,,,,,,,KEGG orthologue,,no,yes
+ENO,glycolysis,enolase,,,,4.2.1.11,K01689, ; IPR000941|IPR020809|IPR020810|IPR020811|IPR023943|IPR027511|IPR029017|IPR029065|IPR036849,,,,,,,KEGG orthologue,,no,yes
+CS,tca,citrate synthase,,,,2.3.3.1,K01647|K01659, ; IPR002020|IPR010109|IPR010953|IPR016142|IPR016143|IPR019810|IPR036969,,,,,,,KEGG orthologue,,no,yes
+ACO,tca,aconitase,,,,4.2.1.3,K01681|K01682, ; IPR000573|IPR001030|IPR006248|IPR015928|IPR015931|IPR015932|IPR018136|IPR036008,,,,,,,KEGG orthologue,,no,yes
+IDH,tca,isocitrate dehydrogenase,,,,1.1.1.41,K00030, ; IPR004434|IPR004790|IPR006254|IPR014273|IPR018523|IPR019818|IPR040978|IPR046997,,,,,,,KEGG orthologue,,no,yes
+OGDH,tca,2-oxoglutarate dehydrogenase complex,,,,1.2.4.2|2.3.1.61|1.8.1.4,K00164|K00658|K00382, ; IPR006255|IPR006258|IPR011603|IPR032106,,,,,,,KEGG orthologue,,no,yes
+SDH,tca,succinate dehydrogenase,,,,1.3.5.1,K00234|K00235|K00236|K00237, ; IPR000701|IPR004489|IPR007992|IPR008381|IPR011281|IPR012875|IPR014006|IPR014314|IPR018495|IPR027477|IPR028882,,,,,,,KEGG orthologue,,no,yes
+PDH complex,tca,"pyruvate dehydrogenase complex, E1 E2 and E3 components",,,,1.2.4.1|2.3.1.12|1.8.1.4,K00161|K00162|K00627|K00382, ; IPR000089|IPR006258|IPR017597|IPR027110,,,,,,,KEGG orthologue,,no,yes
+RquA,anaerobic mito,Rhodoquinone biosynthesis methyltransferase,Stairs 2018,,,,,,,NF038261,,,,,hmmsearch,,yes,no
+Complex I,aerobic mito,"NADH:ubiquinone oxidoreductase, mitogenome-encoded subunits",,,,,,,,,,,,nad1|nad2|nad3|nad4|nad4l|nad5|nad6,mitogenome,,yes,no
+Complex III,aerobic mito,"Cytochrome bc1 complex, mitogenome-encoded cytochrome b",,,,,,,,,,,,cob,mitogenome,,yes,no
+Complex IV,aerobic mito,"Cytochrome c oxidase, mitogenome-encoded subunits",,,,,,,,,,,,cox1|cox2|cox3,mitogenome,,yes,no
+Complex I (nuclear),aerobic mito,"NADH:ubiquinone oxidoreductase, nuclear-encoded subunits",,,,,K03934|K03935|K03936|K03937|K03938|K03939|K03940|K03941|K03942|K03943|K03944|K03945|K03946|K03947|K03948|K03949|K03950|K03951|K03952|K03953|K03954|K03955|K03956|K03957|K03958|K03959|K03960|K03961|K03962|K03963|K03964|K03965|K03966,,,,,,,,KEGG orthologue,,no,yes
+Complex II (nuclear),shared mito,"Succinate dehydrogenase, all four subunits are nuclear-encoded",,,,,K00234|K00235|K00236|K00237,,,,,,,,KEGG orthologue,,no,yes
+Complex III (nuclear),aerobic mito,"Cytochrome bc1 complex, nuclear-encoded subunits",,,,,K00411|K00413|K00414|K00415|K00416|K00417|K00418|K00419|K00420,,,,,,,,KEGG orthologue,,no,yes
+Complex IV (nuclear),aerobic mito,"Cytochrome c oxidase, nuclear-encoded subunits",,,,,K02263|K02264|K02265|K02266|K02267|K02268|K02270|K02271|K02272|K02273,,,,,,,,KEGG orthologue,,no,yes
+Cytochrome c,aerobic mito,"Soluble cytochrome c, the carrier between complex III and complex IV",,,,,K08738,,,,,,,,KEGG orthologue,,no,yes
+E2F,cell cycle,"E2F/DP, ancestral E2F-Rb pathway",Amses et al. 2022,,,,,IPR003316|IPR015633|IPR032198|IPR037241,,,,,,,InterPro,,table only,no
+Rb,cell cycle,"retinoblastoma-like, ancestral pathway",Amses et al. 2022,,,,,IPR002719|IPR002720|IPR024599|IPR028309,,,,,,,InterPro,,table only,no
+SBF,cell cycle,"APSES-type, derived SBF-Whi5 pathway; domain and superfamily entries only, so counts are not comparable with E2F and Rb",Amses et al. 2022,,,,,IPR003163|IPR018004|IPR036887,,,,,,,InterPro,,table only,no
+Whi5,cell cycle,"Whi5, the SBF inhibitor of the derived pathway; broad search over both entries, and the protein is short and poorly conserved, so absence is weak",Amses et al. 2022,,,,,IPR013734|IPR039198,,,,,,,InterPro,,table only,no

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-37675627247d63bdd1e5e2b163354c54"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "ID_score", "title": "Identity Score", "type": "quantitative"}}, "height": 400, "title": "Identity Score Distribution", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-37675627247d63bdd1e5e2b163354c54": [{"Sequence_name": "JADGJU010000333.1_5", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "315", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 1.702108745373995e-06, "score": 32.760379791259766, "norm_bitscore_profile": 0.0540600326588445, "norm_bitscore_sequence": 0.10400120568653894, "ID_score": 0.448772325907668, "RdRp_from(AA)": "152", "RdRp_to(AA)": "258", "profile_coverage": 0.11716171617161716, "sequence_coverage": 0.3396825396825397, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,1676 @@
+attempt 1: conda blobtoolkit package
+Retrieving notices: - \ done
+Channels:
+ - conda-forge
+ - bioconda
+ - defaults
+Platform: linux-64
+Collecting package metadata (repodata.json): / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Solving environment: / - \ done
+
+## Package Plan ##
+
+  environment location: /home/yihongke/miniconda3/envs/blobtoolkit
+
+  added / updated specs:
+    - blast
+    - blobtoolkit
+    - diamond
+    - python=3.9
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    attrs-25.3.0               |     pyh71513ae_0          56 KB  conda-forge
+    blast-2.17.0               |       hb02a186_1       152.8 MB  bioconda
+    blobtk-0.7.1               |   py39hf6b2c50_0        11.9 MB  bioconda
+    blobtoolkit-4.5.5          |     pyhdfd78af_0          86 KB  bioconda
+    brotli-python-1.1.0        |   py39hf88036b_3         342 KB  conda-forge
+    c-ares-1.34.9              |       hebe6cf0_0         228 KB  conda-forge
+    chromedriver-autoinstaller-0.6.4|     pyhd8ed1ab_1          13 KB  conda-forge
+    cpython-3.9.23             |   py39hd8ed1ab_0          48 KB  conda-forge
+    curl-8.23.0                |       ha042cf0_0         193 KB  conda-forge
+    diamond-2.2.8              |       he361c42_0         3.2 MB  bioconda
+    docopt-0.6.2               |     pyhd8ed1ab_2          18 KB  conda-forge
+    entrez-direct-26.0         |       h1079eea_0        15.4 MB  bioconda
+    exceptiongroup-1.3.0       |     pyhd8ed1ab_0          21 KB  conda-forge
+    firefox-158.0.1            |       hee9eb32_0       104.7 MB  conda-forge
+    geckodriver-0.37.1         |       hbf1d777_0         1.8 MB  conda-forge
+    h11-0.16.0                 |     pyhd8ed1ab_0          37 KB  conda-forge
+    libcurl-8.23.0             |       ha042cf0_0         494 KB  conda-forge
+    libsqlite-3.54.1           |       h13e7031_0         961 KB  conda-forge
+    libxcrypt-4.4.38           |       h280c20c_0         100 KB  conda-forge
+    outcome-1.3.0.post0        |     pyhd8ed1ab_1          15 KB  conda-forge
+    perl-5.32.1                |10_h7cc23a3_perl5        12.9 MB  conda-forge
+    perl-archive-tar-3.14      | pl5321hcbfc158_0          38 KB  bioconda
+    pillow-11.3.0              |   py39h15c0740_0        41.0 MB  conda-forge
+    psutil-5.9.4               |   py39hb9d737c_0         349 KB  conda-forge
+    python-3.9.23              |hc30ae73_0_cpython        22.6 MB  conda-forge
+    python-fastjsonschema-2.21.1|     pyhd8ed1ab_0         221 KB  conda-forge
+    python-gil-3.9.23          |       hd8ed1ab_0          48 KB  conda-forge
+    python_abi-3.9             |           9_cp39           7 KB  conda-forge
+    pyvirtualdisplay-3.0       |   py39hf3d152e_3          25 KB  conda-forge
+    pyyaml-6.0.2               |   py39h9399b63_2         178 KB  conda-forge
+    selenium-4.35.0            |     pyhe01879c_0         339 KB  conda-forge
+    selenium-manager-4.35.0    |       hb17b654_0         2.2 MB  conda-forge
+    setuptools-75.8.2          |     pyhff2d567_0         760 KB  conda-forge
+    tolkein-0.5.0              |     pyh106432d_1          20 KB  bioconda
+    tqdm-4.64.1                |     pyhd8ed1ab_0          82 KB  conda-forge
+    trio-0.30.0                |   py39hf3d152e_0         677 KB  conda-forge
+    trio-websocket-0.12.2      |     pyh29332c3_0          36 KB  conda-forge
+    ujson-5.10.0               |   py39hf88036b_1          51 KB  conda-forge
+    websocket-client-1.8.0     |     pyhd8ed1ab_1          46 KB  conda-forge
+    wsproto-1.2.0              |     pyhd8ed1ab_1          26 KB  conda-forge
+    xmltodict-0.14.2           |     pyhd8ed1ab_1          15 KB  conda-forge
+    yaml-0.2.5                 |       hebe6cf0_3          83 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:       374.0 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-20_gnu 
+  _python_abi3_supp~ conda-forge/noarch::_python_abi3_support-1.0-hd8ed1ab_3 
+  attrs              conda-forge/noarch::attrs-25.3.0-pyh71513ae_0 
+  blast              bioconda/linux-64::blast-2.17.0-hb02a186_1 
+  blobtk             bioconda/linux-64::blobtk-0.7.1-py39hf6b2c50_0 
+  blobtoolkit        bioconda/noarch::blobtoolkit-4.5.5-pyhdfd78af_0 
+  brotli-python      conda-forge/linux-64::brotli-python-1.1.0-py39hf88036b_3 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-hda65f42_10 
+  c-ares             conda-forge/linux-64::c-ares-1.34.9-hebe6cf0_0 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.10.23-hbd8a1cb_0 
+  certifi            conda-forge/noarch::certifi-2025.8.3-pyhd8ed1ab_0 
+  cffi               conda-forge/linux-64::cffi-1.17.1-py39h15c3d72_0 
+  charset-normalizer conda-forge/linux-64::charset-normalizer-3.5.2-h1114479_0 
+  chromedriver-auto~ conda-forge/noarch::chromedriver-autoinstaller-0.6.4-pyhd8ed1ab_1 
+  colorama           conda-forge/noarch::colorama-0.4.6-pyhd8ed1ab_1 
+  cpython            conda-forge/noarch::cpython-3.9.23-py39hd8ed1ab_0 
+  curl               conda-forge/linux-64::curl-8.23.0-ha042cf0_0 
+  diamond            bioconda/linux-64::diamond-2.2.8-he361c42_0 
+  docopt             conda-forge/noarch::docopt-0.6.2-pyhd8ed1ab_2 
+  entrez-direct      bioconda/linux-64::entrez-direct-26.0-h1079eea_0 
+  exceptiongroup     conda-forge/noarch::exceptiongroup-1.3.0-pyhd8ed1ab_0 
+  firefox            conda-forge/linux-64::firefox-158.0.1-hee9eb32_0 
+  geckodriver        conda-forge/linux-64::geckodriver-0.37.1-hbf1d777_0 
+  h11                conda-forge/noarch::h11-0.16.0-pyhd8ed1ab_0 
+  h2                 conda-forge/noarch::h2-4.2.0-pyhd8ed1ab_0 
+  hpack              conda-forge/noarch::hpack-4.1.0-pyhd8ed1ab_0 
+  hyperframe         conda-forge/noarch::hyperframe-6.1.0-pyhd8ed1ab_0 
+  icu                conda-forge/linux-64::icu-78.3-py310h44b86e0_2 
+  idna               conda-forge/noarch::idna-3.11-pyhf9edf01_1 
+  keyutils           conda-forge/linux-64::keyutils-1.6.3-h7cc23a3_1 
+  krb5               conda-forge/linux-64::krb5-1.22.2-hbc21106_2 
+  lcms2              conda-forge/linux-64::lcms2-2.19.1-h9073bf1_3 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.46.1-default_hbd61a6d_103 
+  lerc               conda-forge/linux-64::lerc-4.2.0-hdb68285_0 
+  libcurl            conda-forge/linux-64::libcurl-8.23.0-ha042cf0_0 
+  libdeflate         conda-forge/linux-64::libdeflate-1.25-hd45a770_1 
+  libedit            conda-forge/linux-64::libedit-3.1.20260512-pl5321h373387f_0 
+  libev              conda-forge/linux-64::libev-4.33-h280c20c_3 
+  libexpat           conda-forge/linux-64::libexpat-2.9.0-hd2095e1_0 
+  libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 
+  libfreetype        conda-forge/linux-64::libfreetype-2.14.3-ha770c72_2 
+  libfreetype6       conda-forge/linux-64::libfreetype6-2.14.3-h5e6c136_2 
+  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_7 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-16.2.0-h69a702a_7 
+  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_7 
+  libidn2            conda-forge/linux-64::libidn2-2.3.8-hfac485b_1 
+  libjpeg-turbo      conda-forge/linux-64::libjpeg-turbo-3.2.0-hb03c661_1 
+  liblzma            conda-forge/linux-64::liblzma-5.8.3-hb03c661_1 
+  libnghttp2         conda-forge/linux-64::libnghttp2-1.68.1-h74cf4be_1 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 
+  libpng             conda-forge/linux-64::libpng-1.6.59-h922cc85_0 
+  libpsl             conda-forge/linux-64::libpsl-0.23.1-hd9e3e90_1 
+  libsqlite          conda-forge/linux-64::libsqlite-3.54.1-h13e7031_0 
+  libssh2            conda-forge/linux-64::libssh2-1.11.1-h6154650_1 
+  libstdcxx          conda-forge/linux-64::libstdcxx-16.2.0-h934c35e_7 
+  libtiff            conda-forge/linux-64::libtiff-4.7.2-hcc2c06a_1 
+  libunistring       conda-forge/linux-64::libunistring-0.9.10-h7f98852_0 
+  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_0 
+  libwebp-base       conda-forge/linux-64::libwebp-base-1.6.0-hd42ef1d_1 
+  libxcb             conda-forge/linux-64::libxcb-1.17.0-hb83e432_2 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 
+  libzlib            conda-forge/linux-64::libzlib-1.3.2-h25fd6f3_3 
+  ncbi-vdb           bioconda/linux-64::ncbi-vdb-3.4.1-hd63eeec_0 
+  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 
+  openjpeg           conda-forge/linux-64::openjpeg-2.5.4-heb1ab33_2 
+  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 
+  outcome            conda-forge/noarch::outcome-1.3.0.post0-pyhd8ed1ab_1 
+  packaging          conda-forge/noarch::packaging-26.3-pyhc364b38_0 
+  pcre2              conda-forge/linux-64::pcre2-10.47-h8b3dc9c_1 
+  perl               conda-forge/linux-64::perl-5.32.1-10_h7cc23a3_perl5 
+  perl-archive-tar   bioconda/noarch::perl-archive-tar-3.14-pl5321hcbfc158_0 
+  perl-carp          conda-forge/noarch::perl-carp-1.50-pl5321hd8ed1ab_0 
+  perl-common-sense  conda-forge/noarch::perl-common-sense-3.75-pl5321hd8ed1ab_0 
+  perl-compress-raw~ conda-forge/linux-64::perl-compress-raw-bzip2-2.214-pl5321hda65f42_0 
+  perl-compress-raw~ conda-forge/linux-64::perl-compress-raw-zlib-2.214-pl5321h4dac143_0 
+  perl-encode        conda-forge/linux-64::perl-encode-3.24-pl5321hb03c661_0 
+  perl-exporter      conda-forge/noarch::perl-exporter-5.74-pl5321hd8ed1ab_0 
+  perl-exporter-tiny conda-forge/noarch::perl-exporter-tiny-1.002002-pl5321hd8ed1ab_0 
+  perl-extutils-mak~ conda-forge/noarch::perl-extutils-makemaker-7.70-pl5321hd8ed1ab_0 
+  perl-io-compress   bioconda/linux-64::perl-io-compress-2.216-pl5321h503566f_0 
+  perl-io-zlib       bioconda/noarch::perl-io-zlib-1.15-pl5321hdfd78af_1 
+  perl-json          bioconda/noarch::perl-json-4.11-pl5321hdfd78af_0 
+  perl-json-xs       bioconda/linux-64::perl-json-xs-4.04-pl5321h9948957_0 
+  perl-list-moreuti~ bioconda/noarch::perl-list-moreutils-0.430-pl5321hdfd78af_0 
+  perl-list-moreuti~ bioconda/linux-64::perl-list-moreutils-xs-0.430-pl5321h7b50bb2_5 
+  perl-parent        conda-forge/noarch::perl-parent-0.243-pl5321hd8ed1ab_0 
+  perl-pathtools     conda-forge/linux-64::perl-pathtools-3.75-pl5321hb9d3cd8_2 
+  perl-scalar-list-~ conda-forge/linux-64::perl-scalar-list-utils-1.70-pl5321hb03c661_0 
+  perl-storable      conda-forge/linux-64::perl-storable-3.15-pl5321hb9d3cd8_2 
+  perl-types-serial~ bioconda/noarch::perl-types-serialiser-1.01-pl5321hdfd78af_0 
+  pillow             conda-forge/linux-64::pillow-11.3.0-py39h15c0740_0 
+  pip                conda-forge/noarch::pip-25.2-pyh8b19718_0 
+  psutil             conda-forge/linux-64::psutil-5.9.4-py39hb9d737c_0 
+  pthread-stubs      conda-forge/linux-64::pthread-stubs-0.4-h7cc23a3_1004 
+  pycparser          conda-forge/noarch::pycparser-2.22-pyh29332c3_1 
+  pysocks            conda-forge/noarch::pysocks-1.7.1-pyha55dd90_7 
+  python             conda-forge/linux-64::python-3.9.23-hc30ae73_0_cpython 
+  python-fastjsonsc~ conda-forge/noarch::python-fastjsonschema-2.21.1-pyhd8ed1ab_0 
+  python-gil         conda-forge/noarch::python-gil-3.9.23-hd8ed1ab_0 
+  python_abi         conda-forge/noarch::python_abi-3.9-9_cp39 
+  pyvirtualdisplay   conda-forge/linux-64::pyvirtualdisplay-3.0-py39hf3d152e_3 
+  pyyaml             conda-forge/linux-64::pyyaml-6.0.2-py39h9399b63_2 
+  readline           conda-forge/linux-64::readline-8.3-hd6e31c0_1 
+  requests           conda-forge/noarch::requests-2.32.5-pyhd8ed1ab_0 
+  selenium           conda-forge/noarch::selenium-4.35.0-pyhe01879c_0 
+  selenium-manager   conda-forge/linux-64::selenium-manager-4.35.0-hb17b654_0 
+  setuptools         conda-forge/noarch::setuptools-75.8.2-pyhff2d567_0 
+  sniffio            conda-forge/noarch::sniffio-1.3.1-pyhd8ed1ab_1 
+  sortedcontainers   conda-forge/noarch::sortedcontainers-2.4.0-pyhd8ed1ab_1 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 
+  tolkein            bioconda/noarch::tolkein-0.5.0-pyh106432d_1 
+  tqdm               conda-forge/noarch::tqdm-4.64.1-pyhd8ed1ab_0 
+  trio               conda-forge/linux-64::trio-0.30.0-py39hf3d152e_0 
+  trio-websocket     conda-forge/noarch::trio-websocket-0.12.2-pyh29332c3_0 
+  typing_extensions  conda-forge/noarch::typing_extensions-4.14.1-pyhe01879c_0 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  ujson              conda-forge/linux-64::ujson-5.10.0-py39hf88036b_1 
+  urllib3            conda-forge/noarch::urllib3-2.5.0-pyhd8ed1ab_0 
+  websocket-client   conda-forge/noarch::websocket-client-1.8.0-pyhd8ed1ab_1 
+  wget               conda-forge/linux-64::wget-1.25.0-h653f8fd_1 
+  wheel              conda-forge/noarch::wheel-0.45.1-pyhd8ed1ab_1 
+  wsproto            conda-forge/noarch::wsproto-1.2.0-pyhd8ed1ab_1 
+  xmltodict          conda-forge/noarch::xmltodict-0.14.2-pyhd8ed1ab_1 
+  xorg-libxau        conda-forge/linux-64::xorg-libxau-1.0.12-h7cc23a3_2 
+  xorg-libxdmcp      conda-forge/linux-64::xorg-libxdmcp-1.1.5-h7cc23a3_2 
+  yaml               conda-forge/linux-64::yaml-0.2.5-hebe6cf0_3 
+  zlib               conda-forge/linux-64::zlib-1.3.2-h25fd6f3_3 
+  zstandard          conda-forge/linux-64::zstandard-0.23.0-py39hd399759_3 
+  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 
+
+
+
+Downloading and Extracting Packages: ...working...blast-2.17.0         | 152.8 MB  |            |   0% 
+firefox-158.0.1      | 104.7 MB  |            |   0% [A
+
+pillow-11.3.0        | 41.0 MB   |            |   0% [A[A
+
+
+python-3.9.23        | 22.6 MB   |            |   0% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   |            |   0% [A[A[A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   |            |   0% [A[A[A[A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   |            |   0% [A[A[A[A[A[A
+
+
+
+
+
+
+diamond-2.2.8        | 3.2 MB    |            |   0% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+selenium-manager-4.3 | 2.2 MB    |            |   0% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+geckodriver-0.37.1   | 1.8 MB    |            |   0% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+libsqlite-3.54.1     | 961 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+setuptools-75.8.2    | 760 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+trio-0.30.0          | 677 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+libcurl-8.23.0       | 494 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+psutil-5.9.4         | 349 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brotli-python-1.1.0  | 342 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+selenium-4.35.0      | 339 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+c-ares-1.34.9        | 228 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python-fastjsonschem | 221 KB    |            |   0% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+python-3.9.23        | 22.6 MB   | 3          |   3% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   |            |   0% [A[A[A[Ablast-2.17.0         | 152.8 MB  |            |   0% 
+firefox-158.0.1      | 104.7 MB  |            |   0% [A
+
+pillow-11.3.0        | 41.0 MB   |            |   0% [A[A
+
+
+python-3.9.23        | 22.6 MB   | ##5        |  25% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   | ##4        |  25% [A[A[A[Ablast-2.17.0         | 152.8 MB  | 1          |   1% 
+firefox-158.0.1      | 104.7 MB  |            |   0% [A
+
+pillow-11.3.0        | 41.0 MB   | 1          |   1% [A[A
+
+
+python-3.9.23        | 22.6 MB   | ####7      |  47% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   | ####7      |  48% [A[A[A[Ablast-2.17.0         | 152.8 MB  | 2          |   3% 
+firefox-158.0.1      | 104.7 MB  |            |   1% [A
+
+pillow-11.3.0        | 41.0 MB   | 2          |   2% [A[A
+
+
+python-3.9.23        | 22.6 MB   | ######9    |  69% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   | #######    |  70% [A[A[A[Ablast-2.17.0         | 152.8 MB  | 4          |   4% 
+firefox-158.0.1      | 104.7 MB  | 1          |   1% [A
+
+pillow-11.3.0        | 41.0 MB   | 3          |   3% [A[A
+
+
+python-3.9.23        | 22.6 MB   | #########  |  90% [A[A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   | #########4 |  95% [A[A[A[Ablast-2.17.0         | 152.8 MB  | 5          |   5% 
+firefox-158.0.1      | 104.7 MB  | 2          |   2% [A
+
+pillow-11.3.0        | 41.0 MB   | 4          |   5% [A[Ablast-2.17.0         | 152.8 MB  | #          |  10% 
+
+
+
+entrez-direct-26.0   | 15.4 MB   | ########## | 100% [A[A[A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   |            |   0% [A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 2          |   3% [A
+
+
+python-3.9.23        | 22.6 MB   | ########## | 100% [A[A[Ablast-2.17.0         | 152.8 MB  | #5         |  16% 
+
+pillow-11.3.0        | 41.0 MB   | 6          |   6% [A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   | ###2       |  33% [A[A[A[A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   |            |   0% [A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 2          |   3% [Ablast-2.17.0         | 152.8 MB  | #9         |  20% 
+
+pillow-11.3.0        | 41.0 MB   | 7          |   8% [A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   | ######3    |  63% [A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 3          |   4% [A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | 4          |   4% [A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ##3        |  24% 
+
+pillow-11.3.0        | 41.0 MB   | 9          |   9% [A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   | #########  |  91% [A[A[A[A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | ##         |  20% [A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 4          |   4% [Ablast-2.17.0         | 152.8 MB  | ##7        |  27% 
+
+pillow-11.3.0        | 41.0 MB   | #          |  10% [A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | ####7      |  47% [A[A[A[A[A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   | ########## | 100% [A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 4          |   5% [Ablast-2.17.0         | 152.8 MB  | ###1       |  32% 
+
+pillow-11.3.0        | 41.0 MB   | #1         |  12% [A[A
+
+
+
+
+
+
+diamond-2.2.8        | 3.2 MB    |            |   0% [A[A[A[A[A[A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | #######    |  71% [A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ###5       |  36% 
+firefox-158.0.1      | 104.7 MB  | 5          |   5% [A
+
+pillow-11.3.0        | 41.0 MB   | #3         |  14% [A[A
+
+
+
+
+
+
+diamond-2.2.8        | 3.2 MB    | #########  |  90% [A[A[A[A[A[A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | #########3 |  93% [A[A[A[A[A[A
+
+
+
+
+
+
+diamond-2.2.8        | 3.2 MB    | ########## | 100% [A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ###9       |  40% 
+firefox-158.0.1      | 104.7 MB  | 6          |   6% [A
+
+pillow-11.3.0        | 41.0 MB   | #5         |  16% [A[A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | ########## | 100% [A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ####5      |  46% 
+firefox-158.0.1      | 104.7 MB  | 7          |   7% [A
+
+pillow-11.3.0        | 41.0 MB   | #9         |  19% [A[A
+
+
+
+
+
+
+
+
+geckodriver-0.37.1   | 1.8 MB    |            |   1% [A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | #####      |  51% 
+
+
+
+
+
+
+
+selenium-manager-4.3 | 2.2 MB    |            |   1% [A[A[A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | 8          |   9% [A
+
+pillow-11.3.0        | 41.0 MB   | ##1        |  22% [A[A
+
+
+
+entrez-direct-26.0   | 15.4 MB   | ########## | 100% [A[A[A[A
+
+
+
+
+
+
+
+
+geckodriver-0.37.1   | 1.8 MB    | ########## | 100% [A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | #####5     |  56% 
+firefox-158.0.1      | 104.7 MB  | 9          |  10% [A
+
+
+
+
+
+
+
+
+
+libsqlite-3.54.1     | 961 KB    | 1          |   2% [A[A[A[A[A[A[A[A[A[A
+
+pillow-11.3.0        | 41.0 MB   | ##4        |  24% [A[A
+
+
+
+
+
+
+
+selenium-manager-4.3 | 2.2 MB    | #########6 |  97% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+libsqlite-3.54.1     | 961 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+selenium-manager-4.3 | 2.2 MB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+setuptools-75.8.2    | 760 KB    | 2          |   2% [A[A[A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ######     |  60% 
+firefox-158.0.1      | 104.7 MB  | #          |  11% [A
+
+
+
+
+
+
+
+
+
+
+setuptools-75.8.2    | 760 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+pillow-11.3.0        | 41.0 MB   | ##7        |  28% [A[A
+
+
+
+
+
+
+diamond-2.2.8        | 3.2 MB    | ########## | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+trio-0.30.0          | 677 KB    | 2          |   2% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+libcurl-8.23.0       | 494 KB    | 3          |   3% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+trio-0.30.0          | 677 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+libcurl-8.23.0       | 494 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ######4    |  65% 
+firefox-158.0.1      | 104.7 MB  | #2         |  13% [A
+
+pillow-11.3.0        | 41.0 MB   | ###1       |  32% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+psutil-5.9.4         | 349 KB    | 4          |   5% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+psutil-5.9.4         | 349 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brotli-python-1.1.0  | 342 KB    | 4          |   5% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ######9    |  69% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brotli-python-1.1.0  | 342 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | #4         |  14% [A
+
+pillow-11.3.0        | 41.0 MB   | ###6       |  36% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+c-ares-1.34.9        | 228 KB    | 7          |   7% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+c-ares-1.34.9        | 228 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+selenium-4.35.0      | 339 KB    | 4          |   5% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | #######3   |  74% 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+selenium-4.35.0      | 339 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python-fastjsonschem | 221 KB    | 7          |   7% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+pillow-11.3.0        | 41.0 MB   | ####1      |  41% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python-fastjsonschem | 221 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | #6         |  17% [A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | #######8   |  78% 
+firefox-158.0.1      | 104.7 MB  | #9         |  19% [A
+
+pillow-11.3.0        | 41.0 MB   | ####6      |  46% [A[Ablast-2.17.0         | 152.8 MB  | ########2  |  83% 
+
+pillow-11.3.0        | 41.0 MB   | #####2     |  53% [A[A
+firefox-158.0.1      | 104.7 MB  | ##1        |  21% [Ablast-2.17.0         | 152.8 MB  | ########7  |  87% 
+firefox-158.0.1      | 104.7 MB  | ##3        |  24% [A
+
+pillow-11.3.0        | 41.0 MB   | #####8     |  58% [A[Ablast-2.17.0         | 152.8 MB  | #########1 |  91% 
+firefox-158.0.1      | 104.7 MB  | ##6        |  27% [A
+
+pillow-11.3.0        | 41.0 MB   | ######4    |  65% [A[A
+firefox-158.0.1      | 104.7 MB  | ##9        |  30% [Ablast-2.17.0         | 152.8 MB  | #########5 |  96% 
+
+pillow-11.3.0        | 41.0 MB   | #######1   |  72% [A[A
+firefox-158.0.1      | 104.7 MB  | ###2       |  32% [A
+
+pillow-11.3.0        | 41.0 MB   | #######8   |  79% [A[Ablast-2.17.0         | 152.8 MB  | #########9 |  99% 
+firefox-158.0.1      | 104.7 MB  | ###6       |  37% [A
+
+pillow-11.3.0        | 41.0 MB   | #########  |  91% [A[A
+firefox-158.0.1      | 104.7 MB  | ####3      |  43% [A
+firefox-158.0.1      | 104.7 MB  | #####4     |  54% [A
+firefox-158.0.1      | 104.7 MB  | ######4    |  65% [A
+firefox-158.0.1      | 104.7 MB  | #######5   |  75% [A
+
+pillow-11.3.0        | 41.0 MB   | ########## | 100% [A[A
+
+pillow-11.3.0        | 41.0 MB   | ########## | 100% [A[A
+firefox-158.0.1      | 104.7 MB  | ########6  |  86% [A
+firefox-158.0.1      | 104.7 MB  | #########6 |  97% [A
+
+
+
+
+
+blobtk-0.7.1         | 11.9 MB   | ########## | 100% [A[A[A[A[A[Ablast-2.17.0         | 152.8 MB  | ########## | 100% 
+
+
+
+
+
+
+
+
+geckodriver-0.37.1   | 1.8 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+geckodriver-0.37.1   | 1.8 MB    | ########## | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+libsqlite-3.54.1     | 961 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+libsqlite-3.54.1     | 961 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | ########## | 100% [A
+
+
+
+
+
+
+
+selenium-manager-4.3 | 2.2 MB    | ########## | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+setuptools-75.8.2    | 760 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+setuptools-75.8.2    | 760 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+trio-0.30.0          | 677 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+trio-0.30.0          | 677 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+libcurl-8.23.0       | 494 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+libcurl-8.23.0       | 494 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+psutil-5.9.4         | 349 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+psutil-5.9.4         | 349 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brotli-python-1.1.0  | 342 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+brotli-python-1.1.0  | 342 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+c-ares-1.34.9        | 228 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+c-ares-1.34.9        | 228 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+python-3.9.23        | 22.6 MB   | ########## | 100% [A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+selenium-4.35.0      | 339 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+selenium-4.35.0      | 339 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python-fastjsonschem | 221 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+python-fastjsonschem | 221 KB    | ########## | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ... (more hidden) ...[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+perl-5.32.1          | 12.9 MB   | ########## | 100% [A[A[A[A[A
+firefox-158.0.1      | 104.7 MB  | ########## | 100% [Ablast-2.17.0         | 152.8 MB  | ########## | 100% 
+
+pillow-11.3.0        | 41.0 MB   | ########## | 100% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                      [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A                                                     
+                                                     [A
+
+                                                     [A[A
+
+
+                                                     [A[A[A
+
+
+
+                                                     [A[A[A[A
+
+
+
+
+                                                     [A[A[A[A[A
+
+
+
+
+
+                                                     [A[A[A[A[A[A
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                     [A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A
+
+
+
+[A[A[A[A
+
+
+
+
+[A[A[A[A[A
+
+
+
+
+
+[A[A[A[A[A[A
+
+
+
+
+
+
+[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A
+[A
+
+[A[A
+
+
+[A[A[A done
+Preparing transaction: / - \ | / - \ | / - \ | done
+Verifying transaction: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / done
+Executing transaction: \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+#
+# To activate this environment, use
+#
+#     $ conda activate blobtoolkit
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+attempt 1 succeeded
+=== versions ===
+blobtoolkit v4.5.4
+blastn: 2.17.0+
+ Package: blast 2.17.0, build Aug 22 2026 11:52:50
+/home/yihongke/miniconda3/envs/blobtoolkit/bin/update_blastdb.pl
+diamond version 2.2.8

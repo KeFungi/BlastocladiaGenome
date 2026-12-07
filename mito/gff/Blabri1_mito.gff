@@ -1,0 +1,118 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	Blabri1_mito	1	33800
+Blabri1_mito	Geneious	region	1	33800	.	+	0	Is_circular=true
+Blabri1_mito	Geneious	source	1	33800	.	+	.	Name=type: genomic source Genus species
+Blabri1_mito	Geneious	exon	149	378	.	+	.	Name=cox1 exon 1
+Blabri1_mito	Geneious	CDS	149	378	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356761.22
+Blabri1_mito	Geneious	CDS	1047	1211	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356761.22
+Blabri1_mito	Geneious	CDS	2454	2682	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356761.22
+Blabri1_mito	Geneious	CDS	3918	4564	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356761.22
+Blabri1_mito	Geneious	CDS	6047	6380	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356761.22
+Blabri1_mito	Geneious	gene	149	6380	.	+	.	Name=cox1 gene
+Blabri1_mito	Geneious	intron	379	1046	.	+	.	Name=cox1 intron 1
+Blabri1_mito	Geneious	exon	1047	1211	.	+	.	Name=cox1 exon 2
+Blabri1_mito	Geneious	intron	1212	2453	.	+	.	Name=cox1 intron 2
+Blabri1_mito	Geneious	exon	2454	2682	.	+	.	Name=cox1 exon 3
+Blabri1_mito	Geneious	intron	2683	3917	.	+	.	Name=cox1 intron 3
+Blabri1_mito	Geneious	exon	3918	4564	.	+	.	Name=cox1 exon 4
+Blabri1_mito	Geneious	intron	4565	6046	.	+	.	Name=cox1 intron 4
+Blabri1_mito	Geneious	exon	6047	6380	.	+	.	Name=cox1 exon 5
+Blabri1_mito	Geneious	tRNA	6617	6698	.	+	.	Name=trnY(gta) tRNA
+Blabri1_mito	Geneious	gene	6617	6698	.	+	.	Name=trnY(gta) gene
+Blabri1_mito	Geneious	tRNA	6771	6845	.	+	.	Name=trnE(ttc) tRNA
+Blabri1_mito	Geneious	gene	6771	6845	.	+	.	Name=trnE(ttc) gene
+Blabri1_mito	Geneious	tRNA	6921	6991	.	+	.	Name=trnG(tcc) tRNA
+Blabri1_mito	Geneious	gene	6921	6991	.	+	.	Name=trnG(tcc) gene
+Blabri1_mito	Geneious	tRNA	7308	7380	.	+	.	Name=trnR(tct) tRNA
+Blabri1_mito	Geneious	gene	7308	7380	.	+	.	Name=trnR(tct) gene
+Blabri1_mito	Geneious	tRNA	7482	7555	.	+	.	Name=trnA(tgc)
+Blabri1_mito	Geneious	gene	7482	7555	.	+	.	Name=trnA(tgc) gene
+Blabri1_mito	Geneious	tRNA	7651	7723	.	+	.	Name=trnF(aaa) tRNA
+Blabri1_mito	Geneious	gene	7651	7723	.	+	.	Name=trnF(aaa) gene
+Blabri1_mito	Geneious	CDS	7736	8338	.	+	0	Name=nad6 CDS
+Blabri1_mito	Geneious	gene	7736	8338	.	+	.	Name=nad6 gene
+Blabri1_mito	Geneious	tRNA	8522	8593	.	+	.	Name=trnC(gca) tRNA
+Blabri1_mito	Geneious	gene	8522	8593	.	+	.	Name=trnC(gca) gene
+Blabri1_mito	Geneious	tRNA	8708	8796	.	+	.	Name=trnS(tga) tRNA
+Blabri1_mito	Geneious	gene	8708	8796	.	+	.	Name=trnS(tga) gene
+Blabri1_mito	Geneious	tRNA	8853	8926	.	+	.	Name=trnN(gtt) tRNA
+Blabri1_mito	Geneious	gene	8853	8926	.	+	.	Name=trnN(gtt) gene
+Blabri1_mito	Geneious	tRNA	9100	9174	.	+	.	Name=trnH(gtg) tRNA
+Blabri1_mito	Geneious	gene	9100	9174	.	+	.	Name=trnH(gtg) gene
+Blabri1_mito	Geneious	tRNA	9277	9350	.	+	.	Name=trnI(gat) tRNA
+Blabri1_mito	Geneious	gene	9277	9350	.	+	.	Name=trnI(gat) gene
+Blabri1_mito	Geneious	rRNA	9466	10931	.	+	.	Name=rns rRNA
+Blabri1_mito	Geneious	gene	9466	10931	.	+	.	Name=rns gene
+Blabri1_mito	Geneious	CDS	11147	11293	.	+	0	Name=atp8 CDS
+Blabri1_mito	Geneious	gene	11147	11293	.	+	.	Name=atp8 gene
+Blabri1_mito	Geneious	tRNA	11457	11538	.	+	.	Name=trnL(aag) tRNA
+Blabri1_mito	Geneious	gene	11457	11538	.	+	.	Name=trnL(aag) gene
+Blabri1_mito	Geneious	tRNA	11650	11722	.	+	.	Name=trnT(tgt) tRNA
+Blabri1_mito	Geneious	gene	11650	11722	.	+	.	Name=trnT(tgt) gene
+Blabri1_mito	Geneious	CDS	12175	12534	.	+	0	Name=nad3 CDS
+Blabri1_mito	Geneious	gene	12175	12534	.	+	.	Name=nad3 gene
+Blabri1_mito	Geneious	tRNA	12540	12614	.	+	.	Name=trnM(cat) tRNA
+Blabri1_mito	Geneious	gene	12540	12614	.	+	.	Name=trnM(cat) gene
+Blabri1_mito	Geneious	CDS	12808	14262	.	+	0	Name=nad2 CDS
+Blabri1_mito	Geneious	gene	12808	14262	.	+	.	Name=nad2 gene
+Blabri1_mito	Geneious	tRNA	14295	14368	.	+	.	Name=trnM(cat) tRNA
+Blabri1_mito	Geneious	gene	14295	14368	.	+	.	Name=trnM(cat) gene
+Blabri1_mito	Geneious	tRNA	14512	14585	.	+	.	Name=trnR(tcg) tRNA
+Blabri1_mito	Geneious	gene	14512	14585	.	+	.	Name=trnR(tcg) gene
+Blabri1_mito	Geneious	tRNA	14651	14736	.	+	.	Name=trnS(gct) tRNA
+Blabri1_mito	Geneious	gene	14651	14736	.	+	.	Name=trnS(gct) gene
+Blabri1_mito	Geneious	tRNA	14946	15020	.	+	.	Name=trnV(tac) tRNA
+Blabri1_mito	Geneious	gene	14946	15020	.	+	.	Name=trnV(tac) gene
+Blabri1_mito	Geneious	tRNA	15143	15217	.	+	.	Name=trnW(cca) tRNA
+Blabri1_mito	Geneious	gene	15143	15217	.	+	.	Name=trnW(cca) gene
+Blabri1_mito	Geneious	tRNA	15383	15456	.	+	.	Name=trnP(tgg) tRNA
+Blabri1_mito	Geneious	gene	15383	15456	.	+	.	Name=trnP(tgg) gene
+Blabri1_mito	Geneious	tRNA	15489	15561	.	+	.	Name=trnK(ttt) tRNA
+Blabri1_mito	Geneious	gene	15489	15561	.	+	.	Name=trnK(ttt) gene
+Blabri1_mito	Geneious	CDS	15649	17109	.	+	0	Name=nad4 CDS
+Blabri1_mito	Geneious	gene	15649	17109	.	+	.	Name=nad4 gene
+Blabri1_mito	Geneious	tRNA	17168	17238	.	+	.	Name=trnM(cat) tRNA
+Blabri1_mito	Geneious	gene	17168	17238	.	+	.	Name=trnM(cat) gene
+Blabri1_mito	Geneious	exon	17377	18024	.	+	.	Name=nad1 exon 1
+Blabri1_mito	Geneious	CDS	17377	18024	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.23
+Blabri1_mito	Geneious	CDS	18679	19023	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.23
+Blabri1_mito	Geneious	gene	17377	19023	.	+	.	Name=nad1 gene
+Blabri1_mito	Geneious	intron	18025	18678	.	+	.	Name=nad1 intron 1
+Blabri1_mito	Geneious	exon	18679	19023	.	+	.	Name=nad1 exon 2
+Blabri1_mito	Geneious	tRNA	19148	19220	.	+	.	Name=trnD(gtc) tRNA
+Blabri1_mito	Geneious	gene	19148	19220	.	+	.	Name=trnD(gtc) gene
+Blabri1_mito	Geneious	CDS	19535	19822	.	+	0	Name=nad4L CDS
+Blabri1_mito	Geneious	gene	19535	19822	.	+	.	Name=nad4L gene
+Blabri1_mito	Geneious	CDS	20039	20263	.	+	0	Name=atp9 CDS
+Blabri1_mito	Geneious	gene	20039	20263	.	+	.	Name=atp9 gene
+Blabri1_mito	Geneious	tRNA	20477	20558	.	+	.	Name=trnL(taa) tRNA
+Blabri1_mito	Geneious	gene	20477	20558	.	+	.	Name=trnL(taa) gene
+Blabri1_mito	Geneious	tRNA	20755	20827	.	+	.	Name=trnQ(ttg) tRNA
+Blabri1_mito	Geneious	gene	20755	20827	.	+	.	Name=trnQ(ttg) gene
+Blabri1_mito	Geneious	tRNA	20895	20968	.	+	.	Name=trnF(gaa) tRNA
+Blabri1_mito	Geneious	gene	20895	20968	.	+	.	Name=trnF(gaa) gene
+Blabri1_mito	Geneious	CDS	21061	21729	.	+	0	Name=rps3 CDS
+Blabri1_mito	Geneious	gene	21061	21729	.	+	.	Name=rps3 gene
+Blabri1_mito	Geneious	rRNA	21872	24733	.	+	.	Name=rnl rRNA
+Blabri1_mito	Geneious	gene	21872	24733	.	+	.	Name=rnl gene
+Blabri1_mito	Geneious	exon	24918	25118	.	+	.	Name=cob exon 1
+Blabri1_mito	Geneious	CDS	24918	25118	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.24
+Blabri1_mito	Geneious	CDS	25751	25942	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.24
+Blabri1_mito	Geneious	CDS	27195	27291	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.24
+Blabri1_mito	Geneious	CDS	27590	28251	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356763.24
+Blabri1_mito	Geneious	gene	24918	28251	.	+	.	Name=cob gene
+Blabri1_mito	Geneious	intron	25119	25750	.	+	.	Name=cob intron 1
+Blabri1_mito	Geneious	exon	25751	25942	.	+	.	Name=cob exon 2
+Blabri1_mito	Geneious	intron	25943	27194	.	+	.	Name=cob intron 2
+Blabri1_mito	Geneious	exon	27195	27291	.	+	.	Name=cob exon 3
+Blabri1_mito	Geneious	intron	27292	27589	.	+	.	Name=cob intron 3
+Blabri1_mito	Geneious	exon	27590	28251	.	+	.	Name=cob exon 4
+Blabri1_mito	Geneious	CDS	28517	29359	.	+	0	Name=cox3 CDS
+Blabri1_mito	Geneious	gene	28517	29359	.	+	.	Name=cox3 gene
+Blabri1_mito	Geneious	CDS	29614	30348	.	+	0	Name=cox2 CDS
+Blabri1_mito	Geneious	gene	29614	30348	.	+	.	Name=cox2 gene
+Blabri1_mito	Geneious	CDS	30533	32473	.	+	0	Name=nad5 CDS
+Blabri1_mito	Geneious	gene	30533	32473	.	+	.	Name=nad5 gene
+Blabri1_mito	Geneious	CDS	32849	33646	.	+	0	Name=atp6 CDS
+Blabri1_mito	Geneious	gene	32849	33646	.	+	.	Name=atp6 gene

@@ -1,0 +1,30 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: fungi_odb12 (Creation date: 2026-05-22, number of genomes: 144, number of BUSCOs: 1122)
+# Summarized benchmarking in BUSCO notation for file /gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_new/ref_genomes/GCA_025349905.2.genomic.fasta
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:67.2%[S:66.9%,D:0.3%],F:6.3%,M:26.5%,n:1122,E:53.4%	   
+	754	Complete BUSCOs (C)	(of which 403 contain internal stop codons)		   
+	751	Complete and single-copy BUSCOs (S)	   
+	3	Complete and duplicated BUSCOs (D)	   
+	71	Fragmented BUSCOs (F)			   
+	297	Missing BUSCOs (M)			   
+	1122	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	1504	Number of scaffolds
+	1639	Number of contigs
+	19075314	Total length
+	0.286%	Percent gaps
+	23 kbp	Scaffold N50
+	20 kbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: 39.01
+	miniprot_index: 0.12-r237
+	miniprot_align: 0.12-r237

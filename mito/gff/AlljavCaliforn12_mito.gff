@@ -1,0 +1,171 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	AlljavCaliforn12_mito	1	50360
+AlljavCaliforn12_mito	Geneious	region	1	50360	.	+	0	Is_circular=true
+AlljavCaliforn12_mito	Geneious	source	1	50360	.	+	.	Name=type: genomic source Genus species
+AlljavCaliforn12_mito	Geneious	CDS	1	236	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	814	873	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	1211	1301	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	1855	1868	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	2327	2555	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	3163	3368	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	4595	4640	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	4965	5068	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	6267	6325	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	6754	6830	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	7385	7507	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	7917	7982	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	CDS	8592	8891	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356728.11
+AlljavCaliforn12_mito	Geneious	exon	1	236	.	+	.	Name=cox1 exon 1
+AlljavCaliforn12_mito	Geneious	gene	1	8891	.	+	.	Name=cox1 gene
+AlljavCaliforn12_mito	Geneious	intron	237	813	.	+	.	Name=cox1 intron 1
+AlljavCaliforn12_mito	Geneious	exon	814	873	.	+	.	Name=cox1 exon 2
+AlljavCaliforn12_mito	Geneious	intron	874	1210	.	+	.	Name=cox1 intron 2
+AlljavCaliforn12_mito	Geneious	exon	1211	1301	.	+	.	Name=cox1 exon 3
+AlljavCaliforn12_mito	Geneious	intron	1302	1854	.	+	.	Name=cox1 intron 3
+AlljavCaliforn12_mito	Geneious	exon	1855	1868	.	+	.	Name=cox1 exon 4
+AlljavCaliforn12_mito	Geneious	intron	1869	2326	.	+	.	Name=cox1 intron 4
+AlljavCaliforn12_mito	Geneious	exon	2327	2555	.	+	.	Name=cox1 exon 5
+AlljavCaliforn12_mito	Geneious	intron	2556	3162	.	+	.	Name=cox1 intron 5
+AlljavCaliforn12_mito	Geneious	exon	3163	3368	.	+	.	Name=cox1 exon 6
+AlljavCaliforn12_mito	Geneious	intron	3369	4594	.	+	.	Name=cox1 intron 6
+AlljavCaliforn12_mito	Geneious	exon	4595	4640	.	+	.	Name=cox1 exon 7
+AlljavCaliforn12_mito	Geneious	intron	4641	4964	.	+	.	Name=cox1 intron 7
+AlljavCaliforn12_mito	Geneious	exon	4965	5068	.	+	.	Name=cox1 exon 8
+AlljavCaliforn12_mito	Geneious	intron	5069	6266	.	+	.	Name=cox1 intron 8
+AlljavCaliforn12_mito	Geneious	exon	6267	6325	.	+	.	Name=cox1 exon 9
+AlljavCaliforn12_mito	Geneious	intron	6326	6753	.	+	.	Name=cox1 intron 9
+AlljavCaliforn12_mito	Geneious	exon	6754	6830	.	+	.	Name=cox1 exon 10
+AlljavCaliforn12_mito	Geneious	intron	6831	7384	.	+	.	Name=cox1 intron 10
+AlljavCaliforn12_mito	Geneious	exon	7385	7507	.	+	.	Name=cox1 exon 11
+AlljavCaliforn12_mito	Geneious	intron	7508	7916	.	+	.	Name=cox1 intron 11
+AlljavCaliforn12_mito	Geneious	exon	7917	7982	.	+	.	Name=cox1 exon 12
+AlljavCaliforn12_mito	Geneious	intron	7983	8591	.	+	.	Name=cox1 intron 12
+AlljavCaliforn12_mito	Geneious	exon	8592	8891	.	+	.	Name=cox1 exon 13
+AlljavCaliforn12_mito	Geneious	tRNA	9240	9321	.	+	.	Name=trnY(gta) tRNA
+AlljavCaliforn12_mito	Geneious	gene	9240	9321	.	+	.	Name=trnY(gta) gene
+AlljavCaliforn12_mito	Geneious	tRNA	9566	9639	.	+	.	Name=trnE(ttc) tRNA
+AlljavCaliforn12_mito	Geneious	gene	9566	9639	.	+	.	Name=trnE(ttc) gene
+AlljavCaliforn12_mito	Geneious	tRNA	9756	9826	.	+	.	Name=trnG(tcc) tRNA
+AlljavCaliforn12_mito	Geneious	gene	9756	9826	.	+	.	Name=trnG(tcc) gene
+AlljavCaliforn12_mito	Geneious	tRNA	10093	10166	.	+	.	Name=trnR(tct) tRNA
+AlljavCaliforn12_mito	Geneious	gene	10093	10166	.	+	.	Name=trnR(tct) gene
+AlljavCaliforn12_mito	Geneious	tRNA	10406	10479	.	+	.	Name=trnA(tgc)
+AlljavCaliforn12_mito	Geneious	gene	10406	10479	.	+	.	Name=trnA(tgc) gene
+AlljavCaliforn12_mito	Geneious	tRNA	10782	10857	.	+	.	Name=trnY(ata) tRNA
+AlljavCaliforn12_mito	Geneious	gene	10782	10857	.	+	.	Name=trnY(ata) gene
+AlljavCaliforn12_mito	Geneious	CDS	10871	11485	.	+	0	Name=nad6 CDS
+AlljavCaliforn12_mito	Geneious	gene	10871	11485	.	+	.	Name=nad6 gene
+AlljavCaliforn12_mito	Geneious	tRNA	11682	11755	.	+	.	Name=trnC(gca) tRNA
+AlljavCaliforn12_mito	Geneious	gene	11682	11755	.	+	.	Name=trnC(gca) gene
+AlljavCaliforn12_mito	Geneious	tRNA	11781	11869	.	+	.	Name=trnS(tga) tRNA
+AlljavCaliforn12_mito	Geneious	gene	11781	11869	.	+	.	Name=trnS(tga) gene
+AlljavCaliforn12_mito	Geneious	tRNA	12210	12283	.	+	.	Name=trnN(gtt) tRNA
+AlljavCaliforn12_mito	Geneious	gene	12210	12283	.	+	.	Name=trnN(gtt) gene
+AlljavCaliforn12_mito	Geneious	tRNA	12413	12487	.	+	.	Name=trnH(gtg) tRNA
+AlljavCaliforn12_mito	Geneious	gene	12413	12487	.	+	.	Name=trnH(gtg) gene
+AlljavCaliforn12_mito	Geneious	tRNA	12627	12700	.	+	.	Name=trnI(gat) tRNA
+AlljavCaliforn12_mito	Geneious	gene	12627	12700	.	+	.	Name=trnI(gat) gene
+AlljavCaliforn12_mito	Geneious	rRNA	12847	14660	.	+	.	Name=rns rRNA
+AlljavCaliforn12_mito	Geneious	gene	12847	14660	.	+	.	Name=rns gene
+AlljavCaliforn12_mito	Geneious	CDS	14870	15013	.	+	0	Name=atp8 CDS
+AlljavCaliforn12_mito	Geneious	gene	14870	15013	.	+	.	Name=atp8 gene
+AlljavCaliforn12_mito	Geneious	tRNA	15236	15317	.	+	.	Name=trnL(aag) tRNA
+AlljavCaliforn12_mito	Geneious	gene	15236	15317	.	+	.	Name=trnL(aag) gene
+AlljavCaliforn12_mito	Geneious	tRNA	15370	15442	.	+	.	Name=trnT(tgt) tRNA
+AlljavCaliforn12_mito	Geneious	gene	15370	15442	.	+	.	Name=trnT(tgt) gene
+AlljavCaliforn12_mito	Geneious	CDS	15759	16103	.	+	0	Name=nad3 CDS
+AlljavCaliforn12_mito	Geneious	gene	15759	16103	.	+	.	Name=nad3 gene
+AlljavCaliforn12_mito	Geneious	tRNA	16286	16360	.	+	.	Name=trnM(cat) tRNA
+AlljavCaliforn12_mito	Geneious	gene	16286	16360	.	+	.	Name=trnM(cat) gene
+AlljavCaliforn12_mito	Geneious	CDS	16786	18210	.	+	0	Name=nad2 CDS
+AlljavCaliforn12_mito	Geneious	gene	16786	18210	.	+	.	Name=nad2 gene
+AlljavCaliforn12_mito	Geneious	tRNA	18324	18397	.	+	.	Name=trnM(cat) tRNA
+AlljavCaliforn12_mito	Geneious	gene	18324	18397	.	+	.	Name=trnM(cat) gene
+AlljavCaliforn12_mito	Geneious	tRNA	18447	18520	.	+	.	Name=trnR(tcg) tRNA
+AlljavCaliforn12_mito	Geneious	gene	18447	18520	.	+	.	Name=trnR(tcg) gene
+AlljavCaliforn12_mito	Geneious	tRNA	18704	18787	.	+	.	Name=trnS(gct) tRNA
+AlljavCaliforn12_mito	Geneious	gene	18704	18787	.	+	.	Name=trnS(gct) gene
+AlljavCaliforn12_mito	Geneious	tRNA	20743	20817	.	+	.	Name=trnV(tac) tRNA
+AlljavCaliforn12_mito	Geneious	gene	20743	20817	.	+	.	Name=trnV(tac) gene
+AlljavCaliforn12_mito	Geneious	tRNA	21158	21230	.	+	.	Name=trnW(cca) tRNA
+AlljavCaliforn12_mito	Geneious	gene	21158	21230	.	+	.	Name=trnW(cca) gene
+AlljavCaliforn12_mito	Geneious	tRNA	21335	21408	.	+	.	Name=trnP(tgg) tRNA
+AlljavCaliforn12_mito	Geneious	gene	21335	21408	.	+	.	Name=trnP(tgg) gene
+AlljavCaliforn12_mito	Geneious	tRNA	21663	21735	.	+	.	Name=trnK(ttt) tRNA
+AlljavCaliforn12_mito	Geneious	gene	21663	21735	.	+	.	Name=trnK(ttt) gene
+AlljavCaliforn12_mito	Geneious	CDS	22003	23451	.	+	0	Name=nad4 CDS
+AlljavCaliforn12_mito	Geneious	gene	22003	23451	.	+	.	Name=nad4 gene
+AlljavCaliforn12_mito	Geneious	tRNA	23513	23583	.	+	.	Name=trnM(cat) tRNA
+AlljavCaliforn12_mito	Geneious	gene	23513	23583	.	+	.	Name=trnM(cat) gene
+AlljavCaliforn12_mito	Geneious	CDS	24068	24251	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356734.12
+AlljavCaliforn12_mito	Geneious	CDS	24720	25192	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356734.12
+AlljavCaliforn12_mito	Geneious	CDS	26002	26343	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356734.12
+AlljavCaliforn12_mito	Geneious	exon	24068	24251	.	+	.	Name=nad1 exon 1
+AlljavCaliforn12_mito	Geneious	gene	24068	26343	.	+	.	Name=nad1 gene
+AlljavCaliforn12_mito	Geneious	intron	24252	24719	.	+	.	Name=nad1 intron 1
+AlljavCaliforn12_mito	Geneious	exon	24720	25192	.	+	.	Name=nad1 exon 2
+AlljavCaliforn12_mito	Geneious	intron	25193	26001	.	+	.	Name=nad1 intron 2
+AlljavCaliforn12_mito	Geneious	exon	26002	26343	.	+	.	Name=nad1 exon 3
+AlljavCaliforn12_mito	Geneious	tRNA	26515	26587	.	+	.	Name=trnD(gtc) tRNA
+AlljavCaliforn12_mito	Geneious	gene	26515	26587	.	+	.	Name=trnD(gtc) gene
+AlljavCaliforn12_mito	Geneious	CDS	26850	27149	.	+	0	Name=nad4L CDS
+AlljavCaliforn12_mito	Geneious	gene	26850	27149	.	+	.	Name=nad4L gene
+AlljavCaliforn12_mito	Geneious	CDS	27941	28165	.	+	0	Name=atp9 CDS
+AlljavCaliforn12_mito	Geneious	gene	27941	28165	.	+	.	Name=atp9 gene
+AlljavCaliforn12_mito	Geneious	tRNA	28903	28985	.	+	.	Name=trnL(taa) tRNA
+AlljavCaliforn12_mito	Geneious	gene	28903	28985	.	+	.	Name=trnL(taa) gene
+AlljavCaliforn12_mito	Geneious	tRNA	29144	29216	.	+	.	Name=trnQ(ttg) tRNA
+AlljavCaliforn12_mito	Geneious	gene	29144	29216	.	+	.	Name=trnQ(ttg) gene
+AlljavCaliforn12_mito	Geneious	tRNA	29296	29368	.	+	.	Name=trnF(gaa) tRNA
+AlljavCaliforn12_mito	Geneious	gene	29296	29368	.	+	.	Name=trnF(gaa) gene
+AlljavCaliforn12_mito	Geneious	CDS	29769	30494	.	+	0	Name=rps3 CDS
+AlljavCaliforn12_mito	Geneious	gene	29769	30494	.	+	.	Name=rps3 gene
+AlljavCaliforn12_mito	Geneious	rRNA	31243	33584	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356735.13
+AlljavCaliforn12_mito	Geneious	rRNA	35390	35766	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356735.13
+AlljavCaliforn12_mito	Geneious	rRNA	36134	36188	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356735.13
+AlljavCaliforn12_mito	Geneious	rRNA	36546	36612	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356735.13
+AlljavCaliforn12_mito	Geneious	rRNA	37010	37331	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356735.13
+AlljavCaliforn12_mito	Geneious	exon	31243	33584	.	+	.	Name=rnl exon 1
+AlljavCaliforn12_mito	Geneious	gene	31243	37331	.	+	.	Name=rnl gene
+AlljavCaliforn12_mito	Geneious	intron	33585	35389	.	+	.	Name=rnl intron 1
+AlljavCaliforn12_mito	Geneious	exon	35390	35766	.	+	.	Name=rnl exon 2
+AlljavCaliforn12_mito	Geneious	intron	35767	36133	.	+	.	Name=rnl intron 2
+AlljavCaliforn12_mito	Geneious	exon	36134	36188	.	+	.	Name=rnl exon 3
+AlljavCaliforn12_mito	Geneious	intron	36189	36545	.	+	.	Name=rnl intron 3
+AlljavCaliforn12_mito	Geneious	exon	36546	36612	.	+	.	Name=rnl exon 4
+AlljavCaliforn12_mito	Geneious	intron	36613	37009	.	+	.	Name=rnl intron 4
+AlljavCaliforn12_mito	Geneious	exon	37010	37331	.	+	.	Name=rnl exon 5
+AlljavCaliforn12_mito	Geneious	CDS	37930	38130	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	CDS	38509	38718	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	CDS	39870	39887	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	CDS	41059	41119	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	CDS	41457	41566	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	CDS	42038	42586	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356741.14
+AlljavCaliforn12_mito	Geneious	exon	37930	38130	.	+	.	Name=cob exon 1
+AlljavCaliforn12_mito	Geneious	gene	37930	42586	.	+	.	Name=cob gene
+AlljavCaliforn12_mito	Geneious	intron	38131	38508	.	+	.	Name=cob intron 1
+AlljavCaliforn12_mito	Geneious	exon	38509	38718	.	+	.	Name=cob exon 2
+AlljavCaliforn12_mito	Geneious	intron	38719	39869	.	+	.	Name=cob intron 2
+AlljavCaliforn12_mito	Geneious	exon	39870	39887	.	+	.	Name=cob exon 3
+AlljavCaliforn12_mito	Geneious	intron	39888	41058	.	+	.	Name=cob intron 3
+AlljavCaliforn12_mito	Geneious	exon	41059	41119	.	+	.	Name=cob exon 4
+AlljavCaliforn12_mito	Geneious	intron	41120	41456	.	+	.	Name=cob intron 4
+AlljavCaliforn12_mito	Geneious	exon	41457	41566	.	+	.	Name=cob exon 5
+AlljavCaliforn12_mito	Geneious	intron	41567	42037	.	+	.	Name=cob intron 5
+AlljavCaliforn12_mito	Geneious	exon	42038	42586	.	+	.	Name=cob exon 6
+AlljavCaliforn12_mito	Geneious	CDS	42747	43571	.	+	0	Name=cox3 CDS
+AlljavCaliforn12_mito	Geneious	gene	42747	43571	.	+	.	Name=cox3 gene
+AlljavCaliforn12_mito	Geneious	CDS	43811	44548	.	+	0	Name=cox2 CDS
+AlljavCaliforn12_mito	Geneious	gene	43811	44548	.	+	.	Name=cox2 gene
+AlljavCaliforn12_mito	Geneious	CDS	45201	45632	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356742.15
+AlljavCaliforn12_mito	Geneious	CDS	46897	47404	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356742.15
+AlljavCaliforn12_mito	Geneious	CDS	47777	48762	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356742.15
+AlljavCaliforn12_mito	Geneious	exon	45201	45632	.	+	.	Name=nad5 exon 1
+AlljavCaliforn12_mito	Geneious	gene	45201	48762	.	+	.	Name=nad5 gene
+AlljavCaliforn12_mito	Geneious	intron	45633	46896	.	+	.	Name=nad5 intron 1
+AlljavCaliforn12_mito	Geneious	exon	46897	47404	.	+	.	Name=nad5 exon 2
+AlljavCaliforn12_mito	Geneious	intron	47405	47776	.	+	.	Name=nad5 intron 2
+AlljavCaliforn12_mito	Geneious	exon	47777	48762	.	+	.	Name=nad5 exon 3
+AlljavCaliforn12_mito	Geneious	CDS	49268	50056	.	+	0	Name=atp6 CDS
+AlljavCaliforn12_mito	Geneious	gene	49268	50056	.	+	.	Name=atp6 gene

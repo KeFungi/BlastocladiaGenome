@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-6db2d27d88147b6d29514989208b46c2"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "ID_score", "title": "Identity Score", "type": "quantitative"}}, "height": 400, "title": "Identity Score Distribution", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-6db2d27d88147b6d29514989208b46c2": [{"Sequence_name": "JANHCV010000001.1_2045", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "352", "Profile_name": "748.alnta.divvy_RDRP_0.25_920-1097.full", "Profile_length": "176", "E-value": 3.203060985717171e-06, "score": 32.475799560546875, "norm_bitscore_profile": 0.18452158841219815, "norm_bitscore_sequence": 0.09226079420609908, "ID_score": 0.30351214542567173, "RdRp_from(AA)": "155", "RdRp_to(AA)": "285", "profile_coverage": 0.6306818181818182, "sequence_coverage": 0.3721590909090909, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JANHCV010000006.1_980", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "974", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 4.216469472195503e-10, "score": 44.67042922973633, "norm_bitscore_profile": 0.07371357958702364, "norm_bitscore_sequence": 0.04586286368556091, "ID_score": 0.13702585653293353, "RdRp_from(AA)": "315", "RdRp_to(AA)": "665", "profile_coverage": 0.48514851485148514, "sequence_coverage": 0.3603696098562628, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JANHCV010000001.1_398", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "786", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 5.597081540354685e-07, "score": 32.599735260009766, "norm_bitscore_profile": 0.01280932623183095, "norm_bitscore_sequence": 0.04147549015268418, "ID_score": 0.10155680766358183, "RdRp_from(AA)": "106", "RdRp_to(AA)": "456", "profile_coverage": 0.11552062868369352, "sequence_coverage": 0.44656488549618323, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JANHCV010000015.1_93", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "828", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 1.1286576107483385e-10, "score": 44.858558654785156, "norm_bitscore_profile": 0.017626152713078647, "norm_bitscore_sequence": 0.054177003206262266, "ID_score": 0.16864119795032015, "RdRp_from(AA)": "5", "RdRp_to(AA)": "450", "profile_coverage": 0.10137524557956779, "sequence_coverage": 0.3997584541062802, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JANHCV010000012.1_726", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "748", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 4.528221695307114e-07, "score": 34.659690856933594, "norm_bitscore_profile": 0.057194209334873916, "norm_bitscore_sequence": 0.0463364851028524, "ID_score": 0.27507691156296504, "RdRp_from(AA)": "308", "RdRp_to(AA)": "452", "profile_coverage": 0.19966996699669967, "sequence_coverage": 0.19385026737967914, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	Blasp_mito	1	33800
+Blasp_mito	Geneious	region	1	33800	.	+	0	Is_circular=true
+Blasp_mito	Geneious	source	1	33800	.	+	.	Name=type: genomic source Genus species
+Blasp_mito	Geneious	exon	1	230	.	+	.	Name=cox1 exon 1
+Blasp_mito	Geneious	CDS	1	230	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356772.26
+Blasp_mito	Geneious	CDS	899	1063	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356772.26
+Blasp_mito	Geneious	CDS	2306	2534	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356772.26
+Blasp_mito	Geneious	CDS	3770	4416	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356772.26
+Blasp_mito	Geneious	CDS	5899	6232	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356772.26
+Blasp_mito	Geneious	gene	1	6232	.	+	.	Name=cox1 gene
+Blasp_mito	Geneious	intron	231	898	.	+	.	Name=cox1 intron 1
+Blasp_mito	Geneious	exon	899	1063	.	+	.	Name=cox1 exon 2
+Blasp_mito	Geneious	intron	1064	2305	.	+	.	Name=cox1 intron 2
+Blasp_mito	Geneious	exon	2306	2534	.	+	.	Name=cox1 exon 3
+Blasp_mito	Geneious	intron	2535	3769	.	+	.	Name=cox1 intron 3
+Blasp_mito	Geneious	exon	3770	4416	.	+	.	Name=cox1 exon 4
+Blasp_mito	Geneious	intron	4417	5898	.	+	.	Name=cox1 intron 4
+Blasp_mito	Geneious	exon	5899	6232	.	+	.	Name=cox1 exon 5
+Blasp_mito	Geneious	tRNA	6469	6550	.	+	.	Name=trnY(gta) tRNA
+Blasp_mito	Geneious	gene	6469	6550	.	+	.	Name=trnY(gta) gene
+Blasp_mito	Geneious	tRNA	6623	6697	.	+	.	Name=trnE(ttc) tRNA
+Blasp_mito	Geneious	gene	6623	6697	.	+	.	Name=trnE(ttc) gene
+Blasp_mito	Geneious	tRNA	6773	6843	.	+	.	Name=trnG(tcc) tRNA
+Blasp_mito	Geneious	gene	6773	6843	.	+	.	Name=trnG(tcc) gene
+Blasp_mito	Geneious	tRNA	7160	7232	.	+	.	Name=trnR(tct) tRNA
+Blasp_mito	Geneious	gene	7160	7232	.	+	.	Name=trnR(tct) gene
+Blasp_mito	Geneious	tRNA	7334	7407	.	+	.	Name=trnA(tgc)
+Blasp_mito	Geneious	gene	7334	7407	.	+	.	Name=trnA(tgc) gene
+Blasp_mito	Geneious	tRNA	7503	7575	.	+	.	Name=trnF(aaa) tRNA
+Blasp_mito	Geneious	gene	7503	7575	.	+	.	Name=trnF(aaa) gene
+Blasp_mito	Geneious	CDS	7588	8190	.	+	0	Name=nad6 CDS
+Blasp_mito	Geneious	gene	7588	8190	.	+	.	Name=nad6 gene
+Blasp_mito	Geneious	tRNA	8374	8445	.	+	.	Name=trnC(gca) tRNA
+Blasp_mito	Geneious	gene	8374	8445	.	+	.	Name=trnC(gca) gene
+Blasp_mito	Geneious	tRNA	8560	8648	.	+	.	Name=trnS(tga) tRNA
+Blasp_mito	Geneious	gene	8560	8648	.	+	.	Name=trnS(tga) gene
+Blasp_mito	Geneious	tRNA	8705	8778	.	+	.	Name=trnN(gtt) tRNA
+Blasp_mito	Geneious	gene	8705	8778	.	+	.	Name=trnN(gtt) gene
+Blasp_mito	Geneious	tRNA	8952	9026	.	+	.	Name=trnH(gtg) tRNA
+Blasp_mito	Geneious	gene	8952	9026	.	+	.	Name=trnH(gtg) gene
+Blasp_mito	Geneious	tRNA	9129	9202	.	+	.	Name=trnI(gat) tRNA
+Blasp_mito	Geneious	gene	9129	9202	.	+	.	Name=trnI(gat) gene
+Blasp_mito	Geneious	rRNA	9318	10783	.	+	.	Name=rns rRNA
+Blasp_mito	Geneious	gene	9318	10783	.	+	.	Name=rns gene
+Blasp_mito	Geneious	CDS	10999	11145	.	+	0	Name=atp8 CDS
+Blasp_mito	Geneious	gene	10999	11145	.	+	.	Name=atp8 gene
+Blasp_mito	Geneious	tRNA	11309	11390	.	+	.	Name=trnL(aag) tRNA
+Blasp_mito	Geneious	gene	11309	11390	.	+	.	Name=trnL(aag) gene
+Blasp_mito	Geneious	tRNA	11502	11574	.	+	.	Name=trnT(tgt) tRNA
+Blasp_mito	Geneious	gene	11502	11574	.	+	.	Name=trnT(tgt) gene
+Blasp_mito	Geneious	CDS	12027	12386	.	+	0	Name=nad3 CDS
+Blasp_mito	Geneious	gene	12027	12386	.	+	.	Name=nad3 gene
+Blasp_mito	Geneious	tRNA	12392	12466	.	+	.	Name=trnM(cat) tRNA
+Blasp_mito	Geneious	gene	12392	12466	.	+	.	Name=trnM(cat) gene
+Blasp_mito	Geneious	CDS	12660	14114	.	+	0	Name=nad2 CDS
+Blasp_mito	Geneious	gene	12660	14114	.	+	.	Name=nad2 gene
+Blasp_mito	Geneious	tRNA	14147	14220	.	+	.	Name=trnM(cat) tRNA
+Blasp_mito	Geneious	gene	14147	14220	.	+	.	Name=trnM(cat) gene
+Blasp_mito	Geneious	tRNA	14364	14437	.	+	.	Name=trnR(tcg) tRNA
+Blasp_mito	Geneious	gene	14364	14437	.	+	.	Name=trnR(tcg) gene
+Blasp_mito	Geneious	tRNA	14503	14588	.	+	.	Name=trnS(gct) tRNA
+Blasp_mito	Geneious	gene	14503	14588	.	+	.	Name=trnS(gct) gene
+Blasp_mito	Geneious	tRNA	14798	14872	.	+	.	Name=trnV(tac) tRNA
+Blasp_mito	Geneious	gene	14798	14872	.	+	.	Name=trnV(tac) gene
+Blasp_mito	Geneious	tRNA	14995	15069	.	+	.	Name=trnW(cca) tRNA
+Blasp_mito	Geneious	gene	14995	15069	.	+	.	Name=trnW(cca) gene
+Blasp_mito	Geneious	tRNA	15235	15308	.	+	.	Name=trnP(tgg) tRNA
+Blasp_mito	Geneious	gene	15235	15308	.	+	.	Name=trnP(tgg) gene
+Blasp_mito	Geneious	tRNA	15341	15413	.	+	.	Name=trnK(ttt) tRNA
+Blasp_mito	Geneious	gene	15341	15413	.	+	.	Name=trnK(ttt) gene
+Blasp_mito	Geneious	CDS	15501	16961	.	+	0	Name=nad4 CDS
+Blasp_mito	Geneious	gene	15501	16961	.	+	.	Name=nad4 gene
+Blasp_mito	Geneious	tRNA	17020	17090	.	+	.	Name=trnM(cat) tRNA
+Blasp_mito	Geneious	gene	17020	17090	.	+	.	Name=trnM(cat) gene
+Blasp_mito	Geneious	exon	17229	17876	.	+	.	Name=nad1 exon 1
+Blasp_mito	Geneious	CDS	17229	17876	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356775.27
+Blasp_mito	Geneious	CDS	18531	18875	.	+	0	Name=nad1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356775.27
+Blasp_mito	Geneious	gene	17229	18875	.	+	.	Name=nad1 gene
+Blasp_mito	Geneious	intron	17877	18530	.	+	.	Name=nad1 intron 1
+Blasp_mito	Geneious	exon	18531	18875	.	+	.	Name=nad1 exon 2
+Blasp_mito	Geneious	tRNA	19000	19072	.	+	.	Name=trnD(gtc) tRNA
+Blasp_mito	Geneious	gene	19000	19072	.	+	.	Name=trnD(gtc) gene
+Blasp_mito	Geneious	CDS	19387	19674	.	+	0	Name=nad4L CDS
+Blasp_mito	Geneious	gene	19387	19674	.	+	.	Name=nad4L gene
+Blasp_mito	Geneious	CDS	19891	20115	.	+	0	Name=atp9 CDS
+Blasp_mito	Geneious	gene	19891	20115	.	+	.	Name=atp9 gene
+Blasp_mito	Geneious	tRNA	20329	20410	.	+	.	Name=trnL(taa) tRNA
+Blasp_mito	Geneious	gene	20329	20410	.	+	.	Name=trnL(taa) gene
+Blasp_mito	Geneious	tRNA	20607	20679	.	+	.	Name=trnQ(ttg) tRNA
+Blasp_mito	Geneious	gene	20607	20679	.	+	.	Name=trnQ(ttg) gene
+Blasp_mito	Geneious	tRNA	20747	20820	.	+	.	Name=trnF(gaa) tRNA
+Blasp_mito	Geneious	gene	20747	20820	.	+	.	Name=trnF(gaa) gene
+Blasp_mito	Geneious	CDS	20913	21581	.	+	0	Name=rps3 CDS
+Blasp_mito	Geneious	gene	20913	21581	.	+	.	Name=rps3 gene
+Blasp_mito	Geneious	rRNA	21724	24585	.	+	.	Name=rnl rRNA
+Blasp_mito	Geneious	gene	21724	24585	.	+	.	Name=rnl gene
+Blasp_mito	Geneious	exon	24770	24970	.	+	.	Name=cob exon 1
+Blasp_mito	Geneious	CDS	24770	24970	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356776.28
+Blasp_mito	Geneious	CDS	25603	25794	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356776.28
+Blasp_mito	Geneious	CDS	27047	27143	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356776.28
+Blasp_mito	Geneious	CDS	27442	28103	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356776.28
+Blasp_mito	Geneious	gene	24770	28103	.	+	.	Name=cob gene
+Blasp_mito	Geneious	intron	24971	25602	.	+	.	Name=cob intron 1
+Blasp_mito	Geneious	exon	25603	25794	.	+	.	Name=cob exon 2
+Blasp_mito	Geneious	intron	25795	27046	.	+	.	Name=cob intron 2
+Blasp_mito	Geneious	exon	27047	27143	.	+	.	Name=cob exon 3
+Blasp_mito	Geneious	intron	27144	27441	.	+	.	Name=cob intron 3
+Blasp_mito	Geneious	exon	27442	28103	.	+	.	Name=cob exon 4
+Blasp_mito	Geneious	CDS	28369	29211	.	+	0	Name=cox3 CDS
+Blasp_mito	Geneious	gene	28369	29211	.	+	.	Name=cox3 gene
+Blasp_mito	Geneious	CDS	29466	30200	.	+	0	Name=cox2 CDS
+Blasp_mito	Geneious	gene	29466	30200	.	+	.	Name=cox2 gene
+Blasp_mito	Geneious	CDS	30385	32325	.	+	0	Name=nad5 CDS
+Blasp_mito	Geneious	gene	30385	32325	.	+	.	Name=nad5 gene
+Blasp_mito	Geneious	CDS	32701	33498	.	+	0	Name=atp6 CDS
+Blasp_mito	Geneious	gene	32701	33498	.	+	.	Name=atp6 gene

@@ -1,0 +1,16 @@
+gene     exons     nt    aa  code4  code1  note
+atp6         1    789   262  no ref  no ref  
+atp8         1    147    48  no ref  no ref  
+atp9         1    225    74  no ref  no ref  
+cob          2   1149   382  no ref  no ref  
+cox1         2   1608   535  no ref  no ref  
+cox2         1    744   247  no ref  no ref  
+cox3         1    825   274  no ref  no ref  
+nad1         1    990   329  no ref  no ref  
+nad2         1   1440   479  no ref  no ref  
+nad3         1    360   119  no ref  no ref  
+nad4         1   1482   493  no ref  no ref  
+nad4l        1    303   100  no ref  no ref  
+nad5         1   1941   646  no ref  no ref  
+nad6         1    597   198  no ref  no ref  
+rps3         1    696   231  no ref  no ref  

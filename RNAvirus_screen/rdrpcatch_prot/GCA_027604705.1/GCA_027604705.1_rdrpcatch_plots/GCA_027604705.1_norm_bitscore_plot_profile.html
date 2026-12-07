@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-fa4d56ed9ce7e5bc558de9a8dd542a9d"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "norm_bitscore_profile", "title": "Normalized Bitscore (Profile)", "type": "quantitative"}}, "height": 400, "title": "Normalized Bitscore Distribution (Profile)", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-fa4d56ed9ce7e5bc558de9a8dd542a9d": [{"Sequence_name": "JADHYV010000016.1_110", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "876", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 1.4591027413163438e-06, "score": 32.98134231567383, "norm_bitscore_profile": 0.054424657286590475, "norm_bitscore_sequence": 0.03764993415031259, "ID_score": 0.15340159216592478, "RdRp_from(AA)": "191", "RdRp_to(AA)": "533", "profile_coverage": 0.33828382838283827, "sequence_coverage": 0.3036529680365297, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYV010000098.1_30", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "370", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 8.548982244222029e-09, "score": 38.6241455078125, "norm_bitscore_profile": 0.015176481535486248, "norm_bitscore_sequence": 0.10438958245354729, "ID_score": 0.2194553722034801, "RdRp_from(AA)": "159", "RdRp_to(AA)": "362", "profile_coverage": 0.06758349705304519, "sequence_coverage": 0.5513513513513514, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYV010000139.1_18", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "968", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 1.5345181625334496e-09, "score": 42.81747817993164, "norm_bitscore_profile": 0.07065590458734594, "norm_bitscore_sequence": 0.044232932004061615, "ID_score": 0.13054109201198671, "RdRp_from(AA)": "294", "RdRp_to(AA)": "660", "profile_coverage": 0.49174917491749176, "sequence_coverage": 0.37913223140495866, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYV010000008.1_423", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "384", "Profile_name": "748.alnta.divvy_RDRP_0.25_920-1097.full", "Profile_length": "176", "E-value": 3.4560926697216474e-09, "score": 42.13959503173828, "norm_bitscore_profile": 0.23942951722578568, "norm_bitscore_sequence": 0.10973852872848511, "ID_score": 0.35116329193115237, "RdRp_from(AA)": "210", "RdRp_to(AA)": "350", "profile_coverage": 0.7045454545454546, "sequence_coverage": 0.3671875, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYV010000007.1_37", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "797", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 2.772720927989064e-07, "score": 33.61170196533203, "norm_bitscore_profile": 0.013206955585592154, "norm_bitscore_sequence": 0.042172775364281094, "ID_score": 0.1031033802617547, "RdRp_from(AA)": "109", "RdRp_to(AA)": "453", "profile_coverage": 0.11552062868369352, "sequence_coverage": 0.4328732747804266, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYV010000006.1_289", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "158", "Profile_name": "Ipomovirus_consensusadded.c090.fasta", "Profile_length": "536", "E-value": 3.198502530699422e-13, "score": 54.81621551513672, "norm_bitscore_profile": 0.10226905879689686, "norm_bitscore_sequence": 0.3469380728806121, "ID_score": 0.4420662541543284, "RdRp_from(AA)": "7", "RdRp_to(AA)": "150", "profile_coverage": 0.24440298507462688, "sequence_coverage": 0.9113924050632911, "Total_positive_profiles": "1", "db_name": "Olendraite_gen"}, {"Sequence_name": "JADHYV010000022.1_238", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "1162", "Profile_name": "Clstr283", "Profile_length": "303", "E-value": 9.662049147042357e-08, "score": 37.3238525390625, "norm_bitscore_profile": 0.12318103148205446, "norm_bitscore_sequence": 0.03212035502501076, "ID_score": 0.6019976215977823, "RdRp_from(AA)": "479", "RdRp_to(AA)": "572", "profile_coverage": 0.19801980198019803, "sequence_coverage": 0.08089500860585198, "Total_positive_profiles": "1", "db_name": "Lucaprot_HMM"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

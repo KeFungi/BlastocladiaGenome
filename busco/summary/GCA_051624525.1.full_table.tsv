@@ -1,0 +1,1152 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: fungi_odb12 (Creation date: 2026-05-22, number of genomes: 144, number of BUSCOs: 1122)
+# Busco id	Status	Sequence	Gene Start	Gene End	Strand	Score	Length	OrthoDB url	Description
+364at4751	Complete	JAVQLU010000040.1	200700	200165	-	203.9	133	https://v12-1.orthodb.org/?query=364at4751	ribosomal protein
+876at4751	Complete	JAVQLU010000016.1	68682	66601	-	191.3	167	https://v12-1.orthodb.org/?query=876at4751	vacuolar protein
+916at4751	Missing
+1235at4751	Complete	JAVQLU010000001.1	585850	586565	+	223.0	183	https://v12-1.orthodb.org/?query=1235at4751	Ubiquinone biosynthesis protein
+3395at4751	Complete	JAVQLU010000018.1	148684	149557	+	232.0	175	https://v12-1.orthodb.org/?query=3395at4751	Riboflavin synthase
+4181at4751	Complete	JAVQLU010000019.1	461142	457081	-	1101.1	882	https://v12-1.orthodb.org/?query=4181at4751	alpha glucosidase alpha
+4585at4751	Complete	JAVQLU010000015.1	312669	306151	-	303.1	265	https://v12-1.orthodb.org/?query=4585at4751	transporter
+5586at4751	Complete	JAVQLU010000013.1	234018	233399	-	225.9	124	https://v12-1.orthodb.org/?query=5586at4751	methionine sulfoxide reductase
+8559at4751	Complete	JAVQLU010000002.1	436060	444761	+	754.5	452	https://v12-1.orthodb.org/?query=8559at4751	mitochondrial processing peptidase beta subunit
+10025at4751	Complete	JAVQLU010000033.1	164067	170453	+	485.9	370	https://v12-1.orthodb.org/?query=10025at4751	transcription factor
+10105at4751	Complete	JAVQLU010000005.1	309371	308800	-	163.2	131	https://v12-1.orthodb.org/?query=10105at4751	multiprotein bridging factor
+10282at4751	Missing
+10895at4751	Fragmented	JAVQLU010000008.1	289926	290920	+	153.1	214	https://v12-1.orthodb.org/?query=10895at4751	mitochondrial distribution and morphology protein 10
+11825at4751	Duplicated	JAVQLU010000010.1	512930	511637	-	236.5	273	https://v12-1.orthodb.org/?query=11825at4751	Pyridoxal kinase
+11825at4751	Duplicated	JAVQLU010000010.1	476361	477695	+	243.2	269	https://v12-1.orthodb.org/?query=11825at4751	Pyridoxal kinase
+12028at4751	Complete	JAVQLU010000005.1	61519	57774	-	471.8	302	https://v12-1.orthodb.org/?query=12028at4751	fructose-1,6-bisphosphatase I
+12345at4751	Complete	JAVQLU010000001.1	1311634	1318408	+	411.0	301	https://v12-1.orthodb.org/?query=12345at4751	sphingolipid
+12412at4751	Complete	JAVQLU010000001.1	649672	648955	-	253.4	215	https://v12-1.orthodb.org/?query=12412at4751	ribosomal protein
+12489at4751	Complete	JAVQLU010000036.1	37043	39898	+	951.7	626	https://v12-1.orthodb.org/?query=12489at4751	GTPase
+12915at4751	Complete	JAVQLU010000035.1	225880	227100	+	192.6	221	https://v12-1.orthodb.org/?query=12915at4751	methyltransferase
+14010at4751	Complete	JAVQLU010000034.1	176588	177129	+	272.2	158	https://v12-1.orthodb.org/?query=14010at4751	60s ribosomal protein
+14267at4751	Complete	JAVQLU010000007.1	436278	437878	+	719.3	412	https://v12-1.orthodb.org/?query=14267at4751	Phosphoglycerate kinase
+15567at4751	Complete	JAVQLU010000034.1	52646	53429	+	254.0	229	https://v12-1.orthodb.org/?query=15567at4751	6 phosphogluconolactonase
+15592at4751	Complete	JAVQLU010000015.1	337831	331219	-	1405.2	1701	https://v12-1.orthodb.org/?query=15592at4751	ap-1 accessory protein
+15871at4751	Complete	JAVQLU010000017.1	49339	50677	+	403.6	314	https://v12-1.orthodb.org/?query=15871at4751	initiation factor
+16070at4751	Missing
+16188at4751	Complete	JAVQLU010000009.1	43505	36157	-	649.9	714	https://v12-1.orthodb.org/?query=16188at4751	peptidase
+17285at4751	Complete	JAVQLU010000053.1	52526	52859	+	158.2	101	https://v12-1.orthodb.org/?query=17285at4751	cytochrome C oxidase
+19843at4751	Complete	JAVQLU010000006.1	619009	619699	+	350.6	206	https://v12-1.orthodb.org/?query=19843at4751	60S ribosomal protein
+20548at4751	Complete	JAVQLU010000004.1	406433	407104	+	163.6	133	https://v12-1.orthodb.org/?query=20548at4751	ribosomal protein
+21370at4751	Complete	JAVQLU010000016.1	193439	194021	+	186.6	135	https://v12-1.orthodb.org/?query=21370at4751	Prefoldin
+21625at4751	Complete	JAVQLU010000007.1	498214	499390	+	215.3	196	https://v12-1.orthodb.org/?query=21625at4751	histone-lysine N-methyltransferase, H3 lysine-79 specific
+22306at4751	Complete	JAVQLU010000001.1	1413833	1412061	-	797.8	480	https://v12-1.orthodb.org/?query=22306at4751	inosine-5 -monophosphate dehydrogenase
+24371at4751	Complete	JAVQLU010000017.1	88802	86248	-	506.5	419	https://v12-1.orthodb.org/?query=24371at4751	aminopeptidase
+25050at4751	Missing
+27395at4751	Complete	JAVQLU010000015.1	360522	360198	-	103.4	68	https://v12-1.orthodb.org/?query=27395at4751	Mitochondrial pyruvate carrier
+28580at4751	Missing
+28883at4751	Complete	JAVQLU010000028.1	330815	329528	-	360.4	303	https://v12-1.orthodb.org/?query=28883at4751	carrier protein
+29111at4751	Complete	JAVQLU010000005.1	211117	210796	-	97.2	68	https://v12-1.orthodb.org/?query=29111at4751	mitochondrial import inner membrane translocase subunit
+30903at4751	Complete	JAVQLU010000003.1	83943	82966	-	270.6	208	https://v12-1.orthodb.org/?query=30903at4751	racemase
+31074at4751	Missing
+31812at4751	Complete	JAVQLU010000053.1	50936	51813	+	189.6	208	https://v12-1.orthodb.org/?query=31812at4751	Peroxisomal biogenesis factor
+32154at4751	Complete	JAVQLU010000048.1	23689	22825	-	70.3	129	https://v12-1.orthodb.org/?query=32154at4751	Coiled-coil domain-containing protein
+33613at4751	Complete	JAVQLU010000011.1	365519	364489	-	423.0	266	https://v12-1.orthodb.org/?query=33613at4751	surfeit locus protein
+35012at4751	Complete	JAVQLU010000004.1	442765	440549	-	367.5	347	https://v12-1.orthodb.org/?query=35012at4751	DNA polymerase
+35231at4751	Complete	JAVQLU010000016.1	424400	426083	+	410.7	386	https://v12-1.orthodb.org/?query=35231at4751	ubiquinol cytochrome c reductase
+35315at4751	Complete	JAVQLU010000012.1	302965	301873	-	195.5	213	https://v12-1.orthodb.org/?query=35315at4751	RWD domain-containing protein
+35796at4751	Complete	JAVQLU010000054.1	36524	46309	+	602.3	411	https://v12-1.orthodb.org/?query=35796at4751	gamma-glutamyl phosphate reductase
+35882at4751	Complete	JAVQLU010000034.1	68296	65416	-	1080.0	725	https://v12-1.orthodb.org/?query=35882at4751	ATPase
+35915at4751	Duplicated	JAVQLU010000002.1	19722	20109	+	176.1	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+35915at4751	Duplicated	JAVQLU010000076.1	16793	16406	-	176.1	119	https://v12-1.orthodb.org/?query=35915at4751	ribosomal protein L14
+36190at4751	Missing
+36731at4751	Complete	JAVQLU010000045.1	62132	64495	+	527.0	437	https://v12-1.orthodb.org/?query=36731at4751	s import receptor
+37447at4751	Complete	JAVQLU010000002.1	843422	834645	-	516.7	750	https://v12-1.orthodb.org/?query=37447at4751	rna binding effector protein
+37776at4751	Complete	JAVQLU010000005.1	590377	591323	+	230.7	236	https://v12-1.orthodb.org/?query=37776at4751	cell cycle control protein
+38017at4751	Complete	JAVQLU010000003.1	820824	821453	+	193.5	172	https://v12-1.orthodb.org/?query=38017at4751	ribonuclease
+39397at4751	Complete	JAVQLU010000018.1	215952	218605	+	300.2	390	https://v12-1.orthodb.org/?query=39397at4751	kri1
+39851at4751	Complete	JAVQLU010000007.1	530944	529973	-	240.3	216	https://v12-1.orthodb.org/?query=39851at4751	SHY1
+39895at4751	Fragmented	JAVQLU010000036.1	87955	88335	+	78.0	83	https://v12-1.orthodb.org/?query=39895at4751	Mediator of RNA polymerase II transcription subunit
+40677at4751	Duplicated	JAVQLU010000048.1	132272	123616	-	489.3	557	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+40677at4751	Duplicated	JAVQLU010000074.1	28770	30998	+	505.8	522	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+40677at4751	Duplicated	JAVQLU010000096.1	172	2400	+	505.8	522	https://v12-1.orthodb.org/?query=40677at4751	dna polymerase
+41323at4751	Complete	JAVQLU010000004.1	128519	126758	-	328.1	363	https://v12-1.orthodb.org/?query=41323at4751	tRNA dimethylallyltransferase
+42512at4751	Missing
+43491at4751	Missing
+44701at4751	Missing
+44704at4751	Complete	JAVQLU010000011.1	311717	313922	+	745.5	463	https://v12-1.orthodb.org/?query=44704at4751	Phenylalanyl-tRNA synthetase
+45872at4751	Complete	JAVQLU010000006.1	562164	561696	-	145.8	144	https://v12-1.orthodb.org/?query=45872at4751	Ribosomal protein S8
+46450at4751	Complete	JAVQLU010000003.1	455259	448341	-	324.9	265	https://v12-1.orthodb.org/?query=46450at4751	transporter
+46536at4751	Complete	JAVQLU010000003.1	530725	532274	+	369.3	373	https://v12-1.orthodb.org/?query=46536at4751	translocase of the inner membrane
+47292at4751	Missing
+47770at4751	Complete	JAVQLU010000058.1	77758	77175	-	233.8	167	https://v12-1.orthodb.org/?query=47770at4751	ATP synthase
+47832at4751	Complete	JAVQLU010000043.1	12687	8772	-	537.7	409	https://v12-1.orthodb.org/?query=47832at4751	membrane protein
+48151at4751	Complete	JAVQLU010000009.1	50957	50161	-	154.7	112	https://v12-1.orthodb.org/?query=48151at4751	Cytochrome B-c1 complex subunit 7
+49019at4751	Complete	JAVQLU010000016.1	306778	308216	+	348.3	273	https://v12-1.orthodb.org/?query=49019at4751	Peroxisomal membrane protein
+49102at4751	Missing
+49222at4751	Complete	JAVQLU010000039.1	101626	99745	-	691.6	467	https://v12-1.orthodb.org/?query=49222at4751	Imidazole glycerol phosphate synthase
+50140at4751	Complete	JAVQLU010000002.1	568652	568871	+	102.1	66	https://v12-1.orthodb.org/?query=50140at4751	ribosomal protein
+50885at4751	Complete	JAVQLU010000023.1	151023	152794	+	330.4	414	https://v12-1.orthodb.org/?query=50885at4751	Pre-mRNA-processing factor
+51884at4751	Complete	JAVQLU010000001.1	123994	124878	+	131.2	162	https://v12-1.orthodb.org/?query=51884at4751	protein OPI10
+52828at4751	Complete	JAVQLU010000004.1	186515	193174	+	968.5	835	https://v12-1.orthodb.org/?query=52828at4751	importin
+53333at4751	Fragmented	JAVQLU010000031.1	191690	184557	-	326.8	481	https://v12-1.orthodb.org/?query=53333at4751	N-alpha-acetyltransferase,35 NatC auxiliary subunit
+53662at4751	Missing
+53861at4751	Complete	JAVQLU010000029.1	186450	185676	-	234.0	173	https://v12-1.orthodb.org/?query=53861at4751	protein
+55375at4751	Complete	JAVQLU010000007.1	232820	224877	-	339.1	515	https://v12-1.orthodb.org/?query=55375at4751	condensin
+55498at4751	Complete	JAVQLU010000007.1	222914	221769	-	301.0	258	https://v12-1.orthodb.org/?query=55498at4751	Mitochondrial protein
+56070at4751	Complete	JAVQLU010000003.1	111826	109702	-	84.1	123	https://v12-1.orthodb.org/?query=56070at4751	Pre-mRNA-splicing factor
+56132at4751	Complete	JAVQLU010000006.1	364169	356784	-	262.3	207	https://v12-1.orthodb.org/?query=56132at4751	Mitochondrial carrier
+56715at4751	Complete	JAVQLU010000006.1	549839	557961	+	174.4	258	https://v12-1.orthodb.org/?query=56715at4751	translation initiation factor
+57410at4751	Complete	JAVQLU010000009.1	510060	510619	+	107.8	97	https://v12-1.orthodb.org/?query=57410at4751	cytochrome c oxidase
+57719at4751	Complete	JAVQLU010000048.1	19046	23333	+	246.5	252	https://v12-1.orthodb.org/?query=57719at4751	Ubiquinone biosynthesis
+58845at4751	Complete	JAVQLU010000001.1	617068	612762	-	194.8	167	https://v12-1.orthodb.org/?query=58845at4751	ribosomal protein
+59206at4751	Complete	JAVQLU010000003.1	592491	595567	+	541.4	583	https://v12-1.orthodb.org/?query=59206at4751	nucleolar protein
+59534at4751	Complete	JAVQLU010000001.1	866871	862758	-	1339.7	995	https://v12-1.orthodb.org/?query=59534at4751	FACT complex subunit
+59596at4751	Complete	JAVQLU010000010.1	345998	343445	-	109.9	128	https://v12-1.orthodb.org/?query=59596at4751	U3 small nucleolar RNA-associated protein
+60002at4751	Complete	JAVQLU010000005.1	331376	330672	-	159.8	142	https://v12-1.orthodb.org/?query=60002at4751	mitochondrial import inner membrane translocase subunit
+60684at4751	Complete	JAVQLU010000033.1	208271	205952	-	469.2	341	https://v12-1.orthodb.org/?query=60684at4751	translation machinery-associated protein
+60826at4751	Fragmented	JAVQLU010000036.1	76649	77994	+	271.2	275	https://v12-1.orthodb.org/?query=60826at4751	UPF0662 protein
+60859at4751	Complete	JAVQLU010000021.1	274077	275816	+	129.1	291	https://v12-1.orthodb.org/?query=60859at4751	RNA-binding protein
+61350at4751	Missing
+61355at4751	Complete	JAVQLU010000006.1	139049	140997	+	156.1	133	https://v12-1.orthodb.org/?query=61355at4751	Mitochondrial import receptor subunit
+61363at4751	Complete	JAVQLU010000003.1	435832	443589	+	290.4	435	https://v12-1.orthodb.org/?query=61363at4751	Nca2
+62393at4751	Missing
+62481at4751	Complete	JAVQLU010000037.1	150105	149081	-	321.6	252	https://v12-1.orthodb.org/?query=62481at4751	ribosomal protein
+62914at4751	Complete	JAVQLU010000005.1	609667	606534	-	1356.4	825	https://v12-1.orthodb.org/?query=62914at4751	glycine dehydrogenase 
+63536at4751	Complete	JAVQLU010000024.1	205887	205097	-	211.2	190	https://v12-1.orthodb.org/?query=63536at4751	maf-like protein
+64743at4751	Missing
+64866at4751	Fragmented	JAVQLU010000007.1	544529	542741	-	262.1	333	https://v12-1.orthodb.org/?query=64866at4751	rna polymerase ii transcription factor
+65536at4751	Complete	JAVQLU010000026.1	346720	348637	+	208.0	277	https://v12-1.orthodb.org/?query=65536at4751	tRNA methyltransferase
+65678at4751	Complete	JAVQLU010000027.1	249883	247983	-	370.1	300	https://v12-1.orthodb.org/?query=65678at4751	IRE1
+66731at4751	Complete	JAVQLU010000002.1	340839	342784	+	633.4	442	https://v12-1.orthodb.org/?query=66731at4751	Patatin-like phospholipase domain-containing protein -like protein
+67177at4751	Missing
+67225at4751	Complete	JAVQLU010000003.1	176758	172643	-	220.8	213	https://v12-1.orthodb.org/?query=67225at4751	pre-mRNA-splicing factor cwc2
+68569at4751	Complete	JAVQLU010000019.1	233221	231649	-	178.3	304	https://v12-1.orthodb.org/?query=68569at4751	Dynactin subunit
+68744at4751	Complete	JAVQLU010000020.1	102257	101082	-	244.0	276	https://v12-1.orthodb.org/?query=68744at4751	Peroxisome biogenesis factor 2
+68958at4751	Complete	JAVQLU010000009.1	517928	516473	-	148.2	153	https://v12-1.orthodb.org/?query=68958at4751	Protein sum2
+70278at4751	Complete	JAVQLU010000055.1	116593	114260	-	211.5	232	https://v12-1.orthodb.org/?query=70278at4751	sgt1
+93030at4751	Complete	JAVQLU010000011.1	340123	340768	+	183.0	128	https://v12-1.orthodb.org/?query=93030at4751	Pre-mRNA-splicing factor
+93102at4751	Complete	JAVQLU010000002.1	1017134	1018948	+	834.1	495	https://v12-1.orthodb.org/?query=93102at4751	Prolyl-tRNA synthetase
+93154at4751	Complete	JAVQLU010000009.1	134270	133239	-	465.5	264	https://v12-1.orthodb.org/?query=93154at4751	thymidylate synthase
+93174at4751	Complete	JAVQLU010000019.1	102047	104802	+	254.8	221	https://v12-1.orthodb.org/?query=93174at4751	methyltransferase
+93183at4751	Complete	JAVQLU010000026.1	132838	131658	-	609.3	347	https://v12-1.orthodb.org/?query=93183at4751	E1 component alpha subunit of pyruvate dehydrogenase
+93185at4751	Complete	JAVQLU010000054.1	130511	129679	-	149.5	104	https://v12-1.orthodb.org/?query=93185at4751	acetyltransferase
+93194at4751	Complete	JAVQLU010000001.1	373763	373391	-	179.2	116	https://v12-1.orthodb.org/?query=93194at4751	ribosomal protein
+93210at4751	Missing
+93213at4751	Complete	JAVQLU010000028.1	33671	34235	+	266.4	137	https://v12-1.orthodb.org/?query=93213at4751	thioredoxin-like protein
+93237at4751	Complete	JAVQLU010000005.1	98002	97632	-	129.1	97	https://v12-1.orthodb.org/?query=93237at4751	elongin C
+93256at4751	Complete	JAVQLU010000006.1	300500	301578	+	259.5	207	https://v12-1.orthodb.org/?query=93256at4751	DOLICHOL-PHOSPHATE MANNOSYLTRANSFERASE
+93350at4751	Complete	JAVQLU010000020.1	353218	352618	-	231.1	141	https://v12-1.orthodb.org/?query=93350at4751	ribosomal protein
+93354at4751	Complete	JAVQLU010000044.1	66531	65684	-	329.1	187	https://v12-1.orthodb.org/?query=93354at4751	Proteasome subunit
+93432at4751	Complete	JAVQLU010000013.1	98335	100230	+	643.8	453	https://v12-1.orthodb.org/?query=93432at4751	Ribosome biogenesis protein
+93468at4751	Complete	JAVQLU010000023.1	129477	120282	-	533.3	575	https://v12-1.orthodb.org/?query=93468at4751	spindle pole body component
+93506at4751	Complete	JAVQLU010000013.1	344601	345246	+	202.3	135	https://v12-1.orthodb.org/?query=93506at4751	acetyltransferase
+93740at4751	Complete	JAVQLU010000033.1	221637	219455	-	261.9	149	https://v12-1.orthodb.org/?query=93740at4751	ribosomal protein
+93745at4751	Fragmented	JAVQLU010000008.1	223419	223011	-	110.1	93	https://v12-1.orthodb.org/?query=93745at4751	transcription initiation factor
+93804at4751	Fragmented	JAVQLU010000025.1	383138	384197	+	166.8	184	https://v12-1.orthodb.org/?query=93804at4751	Geranylgeranyl transferase type-2 subunit alpha
+93854at4751	Missing
+93865at4751	Missing
+93867at4751	Complete	JAVQLU010000004.1	386043	386465	+	196.8	110	https://v12-1.orthodb.org/?query=93867at4751	ribosomal protein
+93881at4751	Complete	JAVQLU010000016.1	394557	393904	-	166.2	159	https://v12-1.orthodb.org/?query=93881at4751	Csl4
+93888at4751	Complete	JAVQLU010000026.1	222811	224390	+	576.5	394	https://v12-1.orthodb.org/?query=93888at4751	UDP-N-acetylglucosamine pyrophosphorylase
+93915at4751	Missing
+93938at4751	Complete	JAVQLU010000017.1	231549	229970	-	484.6	393	https://v12-1.orthodb.org/?query=93938at4751	Farnesyltransferase beta subunit
+93943at4751	Complete	JAVQLU010000003.1	400974	402116	+	276.1	260	https://v12-1.orthodb.org/?query=93943at4751	checkpoint protein
+93993at4751	Fragmented	JAVQLU010000013.1	358600	359120	+	168.9	134	https://v12-1.orthodb.org/?query=93993at4751	UDP-N-acetylglucosamine transferase subunit alg13
+94016at4751	Complete	JAVQLU010000001.1	1352055	1352878	+	446.3	227	https://v12-1.orthodb.org/?query=94016at4751	translation initiation factor
+94035at4751	Complete	JAVQLU010000055.1	49631	51665	+	963.6	579	https://v12-1.orthodb.org/?query=94035at4751	Oligosaccharyl transferase subunit STT3
+94086at4751	Missing
+94226at4751	Complete	JAVQLU010000025.1	337585	343321	+	263.8	187	https://v12-1.orthodb.org/?query=94226at4751	Protein rer1
+94241at4751	Complete	JAVQLU010000013.1	229591	228131	-	434.0	299	https://v12-1.orthodb.org/?query=94241at4751	26s proteasome regulatory subunit
+94310at4751	Complete	JAVQLU010000001.1	683755	682369	-	891.5	432	https://v12-1.orthodb.org/?query=94310at4751	Adenosylhomocysteinase
+94330at4751	Complete	JAVQLU010000058.1	18794	17676	-	512.3	289	https://v12-1.orthodb.org/?query=94330at4751	60s ribosomal protein l5
+94367at4751	Complete	JAVQLU010000010.1	396653	397559	+	222.1	190	https://v12-1.orthodb.org/?query=94367at4751	DNA-directed RNA polymerase
+94405at4751	Complete	JAVQLU010000001.1	218291	216302	-	325.3	393	https://v12-1.orthodb.org/?query=94405at4751	Transcription factor
+94518at4751	Complete	JAVQLU010000013.1	323261	323805	+	130.9	94	https://v12-1.orthodb.org/?query=94518at4751	ribosomal protein
+94528at4751	Complete	JAVQLU010000025.1	363836	365029	+	364.1	220	https://v12-1.orthodb.org/?query=94528at4751	CCR4-NOT transcription complex subunit
+94533at4751	Complete	JAVQLU010000019.1	416471	417405	+	247.2	180	https://v12-1.orthodb.org/?query=94533at4751	SSU72
+94591at4751	Complete	JAVQLU010000044.1	42169	43265	+	235.6	170	https://v12-1.orthodb.org/?query=94591at4751	DNA repair protein
+94628at4751	Duplicated	JAVQLU010000056.1	73605	64666	-	1118.9	841	https://v12-1.orthodb.org/?query=94628at4751	importin beta-1 subunit
+94628at4751	Duplicated	JAVQLU010000070.1	16299	11963	-	1093.5	838	https://v12-1.orthodb.org/?query=94628at4751	importin beta-1 subunit
+94695at4751	Complete	JAVQLU010000021.1	228137	230285	+	686.3	454	https://v12-1.orthodb.org/?query=94695at4751	T-complex protein 1 subunit theta
+94744at4751	Complete	JAVQLU010000019.1	482232	483966	+	456.8	433	https://v12-1.orthodb.org/?query=94744at4751	atp-dependent rrna helicase
+94750at4751	Complete	JAVQLU010000001.1	1361530	1363563	+	374.3	324	https://v12-1.orthodb.org/?query=94750at4751	Cytosolic Fe-S cluster assembly factor
+94760at4751	Complete	JAVQLU010000003.1	650712	651909	+	541.4	336	https://v12-1.orthodb.org/?query=94760at4751	tyrosyl-tRNA synthetase
+94795at4751	Complete	JAVQLU010000028.1	84584	94591	+	321.8	394	https://v12-1.orthodb.org/?query=94795at4751	CDC37
+94833at4751	Complete	JAVQLU010000002.1	217421	221605	+	628.8	387	https://v12-1.orthodb.org/?query=94833at4751	endonuclease
+94835at4751	Complete	JAVQLU010000053.1	124367	119684	-	1613.0	999	https://v12-1.orthodb.org/?query=94835at4751	isoleucyl-trna synthetase
+94866at4751	Complete	JAVQLU010000044.1	41323	39505	-	315.8	234	https://v12-1.orthodb.org/?query=94866at4751	Rrp4
+94908at4751	Duplicated	JAVQLU010000016.1	254324	251666	-	540.9	624	https://v12-1.orthodb.org/?query=94908at4751	ribonuclease P/MRP protein subunit
+94908at4751	Duplicated	JAVQLU010000001.1	1283276	1280474	-	474.3	620	https://v12-1.orthodb.org/?query=94908at4751	ribonuclease P/MRP protein subunit
+95013at4751	Complete	JAVQLU010000001.1	428422	427929	-	127.1	103	https://v12-1.orthodb.org/?query=95013at4751	RNA polymerase
+95035at4751	Complete	JAVQLU010000032.1	65215	78228	+	474.0	432	https://v12-1.orthodb.org/?query=95035at4751	Condensin complex subunit
+95078at4751	Complete	JAVQLU010000040.1	174898	170217	-	837.3	1120	https://v12-1.orthodb.org/?query=95078at4751	nucleoporin
+95130at4751	Complete	JAVQLU010000045.1	78803	77567	-	375.7	299	https://v12-1.orthodb.org/?query=95130at4751	translation initiation factor
+95193at4751	Complete	JAVQLU010000005.1	377830	377395	-	185.7	102	https://v12-1.orthodb.org/?query=95193at4751	40S ribosomal protein
+95287at4751	Complete	JAVQLU010000020.1	64694	63956	-	244.3	212	https://v12-1.orthodb.org/?query=95287at4751	endoplasmic reticulum vesicle protein
+95315at4751	Complete	JAVQLU010000003.1	855239	852823	-	185.0	255	https://v12-1.orthodb.org/?query=95315at4751	Cyclin
+95394at4751	Missing
+95397at4751	Complete	JAVQLU010000019.1	104734	112838	+	111.9	164	https://v12-1.orthodb.org/?query=95397at4751	Enhancer of polycomb-like protein
+95497at4751	Complete	JAVQLU010000003.1	549131	549876	+	336.4	194	https://v12-1.orthodb.org/?query=95497at4751	pre-rrna-processing protein pno1
+95581at4751	Complete	JAVQLU010000007.1	533351	536266	+	611.3	670	https://v12-1.orthodb.org/?query=95581at4751	chromosome transmission fidelity protein 18
+95599at4751	Complete	JAVQLU010000029.1	86103	83273	-	1120.3	734	https://v12-1.orthodb.org/?query=95599at4751	Periodic tryptophan protein
+95609at4751	Complete	JAVQLU010000003.1	429317	430207	+	184.4	220	https://v12-1.orthodb.org/?query=95609at4751	Protein AF-9
+95689at4751	Complete	JAVQLU010000001.1	1192832	1188170	-	336.2	319	https://v12-1.orthodb.org/?query=95689at4751	Very-long-chain 3-oxoacyl-CoA reductase
+95898at4751	Complete	JAVQLU010000006.1	304082	310671	+	426.9	249	https://v12-1.orthodb.org/?query=95898at4751	dimethyladenosine transferase
+95969at4751	Duplicated	JAVQLU010000014.1	26669	28439	+	444.4	396	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95969at4751	Duplicated	JAVQLU010000021.1	354283	356054	+	443.6	396	https://v12-1.orthodb.org/?query=95969at4751	Transcriptional adapter
+95982at4751	Complete	JAVQLU010000035.1	194270	192250	-	548.2	450	https://v12-1.orthodb.org/?query=95982at4751	transporter
+96168at4751	Complete	JAVQLU010000001.1	1364400	1365599	+	407.0	205	https://v12-1.orthodb.org/?query=96168at4751	Ribosomal protein S3
+96178at4751	Complete	JAVQLU010000009.1	499763	500645	+	274.1	197	https://v12-1.orthodb.org/?query=96178at4751	Yip1
+96208at4751	Complete	JAVQLU010000064.1	65046	66409	+	402.3	341	https://v12-1.orthodb.org/?query=96208at4751	Vacuolar protein sorting-associated protein
+96260at4751	Complete	JAVQLU010000005.1	169019	167461	-	760.5	387	https://v12-1.orthodb.org/?query=96260at4751	CBF5
+96321at4751	Complete	JAVQLU010000007.1	224274	228058	+	1310.9	897	https://v12-1.orthodb.org/?query=96321at4751	coatomer, beta subunit
+96424at4751	Missing
+96451at4751	Missing
+96457at4751	Complete	JAVQLU010000008.1	259133	260082	+	317.0	228	https://v12-1.orthodb.org/?query=96457at4751	ribosome maturation protein
+96471at4751	Complete	JAVQLU010000005.1	210531	210058	-	179.5	108	https://v12-1.orthodb.org/?query=96471at4751	2Fe-2S iron-sulfur cluster binding protein domain protein
+96522at4751	Complete	JAVQLU010000011.1	203378	205516	+	344.9	373	https://v12-1.orthodb.org/?query=96522at4751	V-ATPase subunit H
+96545at4751	Complete	JAVQLU010000039.1	139845	138456	-	285.8	251	https://v12-1.orthodb.org/?query=96545at4751	SPT3
+96616at4751	Complete	JAVQLU010000037.1	56007	51984	-	313.3	266	https://v12-1.orthodb.org/?query=96616at4751	vacuolar sorting protein
+96622at4751	Complete	JAVQLU010000007.1	351447	357382	+	422.1	336	https://v12-1.orthodb.org/?query=96622at4751	SUA5
+96632at4751	Complete	JAVQLU010000021.1	26461	25698	-	143.3	106	https://v12-1.orthodb.org/?query=96632at4751	Transcription initiation factor
+96817at4751	Complete	JAVQLU010000002.1	967800	965056	-	1058.6	685	https://v12-1.orthodb.org/?query=96817at4751	dna replication licensing factor
+96853at4751	Complete	JAVQLU010000008.1	305709	306796	+	331.3	217	https://v12-1.orthodb.org/?query=96853at4751	proteasome
+97070at4751	Complete	JAVQLU010000006.1	541289	540839	-	223.6	116	https://v12-1.orthodb.org/?query=97070at4751	ribosomal protein
+97101at4751	Complete	JAVQLU010000009.1	382595	384187	+	434.5	355	https://v12-1.orthodb.org/?query=97101at4751	transcription initiation factor TFIID subunit
+97160at4751	Complete	JAVQLU010000002.1	164792	157804	-	276.0	148	https://v12-1.orthodb.org/?query=97160at4751	ribosomal protein
+97226at4751	Complete	JAVQLU010000018.1	305112	298966	-	595.0	586	https://v12-1.orthodb.org/?query=97226at4751	translocation protein
+97428at4751	Complete	JAVQLU010000055.1	56013	57753	+	602.4	388	https://v12-1.orthodb.org/?query=97428at4751	Signal recognition particle
+97437at4751	Duplicated	JAVQLU010000019.1	173854	174918	+	148.0	170	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97437at4751	Duplicated	JAVQLU010000030.1	184237	185229	+	149.5	168	https://v12-1.orthodb.org/?query=97437at4751	Small nuclear ribonucleoprotein
+97448at4751	Complete	JAVQLU010000015.1	366130	364576	-	484.2	449	https://v12-1.orthodb.org/?query=97448at4751	WD repeat protein
+97451at4751	Complete	JAVQLU010000002.1	378040	380899	+	320.4	276	https://v12-1.orthodb.org/?query=97451at4751	exoribonuclease
+97532at4751	Complete	JAVQLU010000042.1	93872	96001	+	785.9	532	https://v12-1.orthodb.org/?query=97532at4751	phosphoacetylglucosamine Mutase
+97612at4751	Complete	JAVQLU010000053.1	112394	105130	-	615.2	914	https://v12-1.orthodb.org/?query=97612at4751	Transcription initiation factor TFIID subunit
+97690at4751	Missing
+97882at4751	Complete	JAVQLU010000029.1	52616	51260	-	319.7	287	https://v12-1.orthodb.org/?query=97882at4751	translation initiation factor
+97987at4751	Complete	JAVQLU010000001.1	631575	632420	+	332.4	193	https://v12-1.orthodb.org/?query=97987at4751	60S ribosomal protein
+97989at4751	Complete	JAVQLU010000004.1	388738	388077	-	257.2	170	https://v12-1.orthodb.org/?query=97989at4751	small nucleolar ribonucleoprotein U3
+98048at4751	Duplicated	JAVQLU010000010.1	476287	475706	-	137.4	109	https://v12-1.orthodb.org/?query=98048at4751	transcription initiation factor
+98048at4751	Duplicated	JAVQLU010000010.1	513040	513635	+	137.3	109	https://v12-1.orthodb.org/?query=98048at4751	transcription initiation factor
+98082at4751	Complete	JAVQLU010000009.1	115675	116060	+	106.2	68	https://v12-1.orthodb.org/?query=98082at4751	U6 snRNA-associated Sm-like protein
+98098at4751	Complete	JAVQLU010000003.1	299354	300979	+	856.1	438	https://v12-1.orthodb.org/?query=98098at4751	Translation initiation factor
+98312at4751	Complete	JAVQLU010000005.1	257847	258702	+	278.9	179	https://v12-1.orthodb.org/?query=98312at4751	ribosomal protein
+98360at4751	Complete	JAVQLU010000009.1	485083	483734	-	287.0	266	https://v12-1.orthodb.org/?query=98360at4751	ATP-dependent(S)-NAD(P)H-hydrate dehydratase
+98366at4751	Complete	JAVQLU010000002.1	789267	788010	-	396.3	417	https://v12-1.orthodb.org/?query=98366at4751	Origin recognition complex subunit
+98448at4751	Complete	JAVQLU010000064.1	53241	55263	+	748.1	485	https://v12-1.orthodb.org/?query=98448at4751	Asparaginyl-tRNA synthetase
+98471at4751	Complete	JAVQLU010000016.1	101338	101858	+	200.1	124	https://v12-1.orthodb.org/?query=98471at4751	ribosomal protein
+98577at4751	Complete	JAVQLU010000051.1	33690	29438	-	1632.2	1155	https://v12-1.orthodb.org/?query=98577at4751	Pre-mRNA-splicing factor
+98581at4751	Complete	JAVQLU010000021.1	97247	98058	+	119.0	121	https://v12-1.orthodb.org/?query=98581at4751	Ribonuclease P
+98856at4751	Complete	JAVQLU010000023.1	268167	268996	+	203.2	207	https://v12-1.orthodb.org/?query=98856at4751	rRNA processing protein
+98863at4751	Complete	JAVQLU010000014.1	485332	477457	-	223.7	202	https://v12-1.orthodb.org/?query=98863at4751	YjeF
+98899at4751	Complete	JAVQLU010000004.1	666912	668762	+	830.3	405	https://v12-1.orthodb.org/?query=98899at4751	proteasome regulatory subunit
+98953at4751	Complete	JAVQLU010000009.1	436474	435568	-	254.5	180	https://v12-1.orthodb.org/?query=98953at4751	thymidylate kinase
+98999at4751	Missing
+99007at4751	Complete	JAVQLU010000015.1	280055	275457	-	441.9	324	https://v12-1.orthodb.org/?query=99007at4751	Sof1
+99157at4751	Complete	JAVQLU010000017.1	438292	448379	+	1669.7	1061	https://v12-1.orthodb.org/?query=99157at4751	N-acetyltransferase
+99281at4751	Complete	JAVQLU010000003.1	438510	437778	-	269.8	184	https://v12-1.orthodb.org/?query=99281at4751	YKT6
+99310at4751	Complete	JAVQLU010000025.1	57966	57223	-	200.0	150	https://v12-1.orthodb.org/?query=99310at4751	40S ribosomal protein S
+99468at4751	Duplicated	JAVQLU010000015.1	21636	22111	+	249.5	129	https://v12-1.orthodb.org/?query=99468at4751	ribosomal protein
+99468at4751	Duplicated	JAVQLU010000089.1	11770	11294	-	249.5	129	https://v12-1.orthodb.org/?query=99468at4751	ribosomal protein
+99500at4751	Complete	JAVQLU010000055.1	51530	40212	-	861.5	702	https://v12-1.orthodb.org/?query=99500at4751	reductase
+99503at4751	Complete	JAVQLU010000038.1	150496	149304	-	376.5	341	https://v12-1.orthodb.org/?query=99503at4751	tRNA methyltransferase
+99515at4751	Complete	JAVQLU010000016.1	359109	351994	-	372.0	463	https://v12-1.orthodb.org/?query=99515at4751	Anaphase-promoting complex subunit 1
+99525at4751	Missing
+99660at4751	Complete	JAVQLU010000059.1	29950	28556	-	329.7	315	https://v12-1.orthodb.org/?query=99660at4751	OTU-like cysteine protease
+99773at4751	Complete	JAVQLU010000009.1	302500	303594	+	282.3	251	https://v12-1.orthodb.org/?query=99773at4751	protein kti12
+99816at4751	Complete	JAVQLU010000015.1	62500	63239	+	290.2	145	https://v12-1.orthodb.org/?query=99816at4751	ribosomal protein
+99840at4751	Complete	JAVQLU010000051.1	49039	49905	+	210.7	191	https://v12-1.orthodb.org/?query=99840at4751	GINS complex
+99964at4751	Missing
+99992at4751	Complete	JAVQLU010000004.1	695673	700511	+	818.0	628	https://v12-1.orthodb.org/?query=99992at4751	Heat shock protein
+100036at4751	Complete	JAVQLU010000008.1	182332	183430	+	400.6	310	https://v12-1.orthodb.org/?query=100036at4751	eukaryotic translation initiation factor 3
+100051at4751	Complete	JAVQLU010000015.1	224755	231440	+	584.8	478	https://v12-1.orthodb.org/?query=100051at4751	Transcription initiation factor TFIID subunit
+100149at4751	Complete	JAVQLU010000019.1	462852	463646	+	302.1	228	https://v12-1.orthodb.org/?query=100149at4751	dephospho-CoA kinase
+100166at4751	Complete	JAVQLU010000001.1	1041864	1035201	-	1499.2	1421	https://v12-1.orthodb.org/?query=100166at4751	Ccr4-Not transcription complex subunit
+100177at4751	Complete	JAVQLU010000002.1	405256	403657	-	175.0	172	https://v12-1.orthodb.org/?query=100177at4751	E3 ubiquitin-protein ligase
+100207at4751	Complete	JAVQLU010000021.1	128762	122895	-	491.1	282	https://v12-1.orthodb.org/?query=100207at4751	Krr1
+100249at4751	Complete	JAVQLU010000003.1	142362	144564	+	177.9	103	https://v12-1.orthodb.org/?query=100249at4751	Small nuclear ribonucleoprotein
+100341at4751	Complete	JAVQLU010000003.1	607684	606122	-	558.7	349	https://v12-1.orthodb.org/?query=100341at4751	Diphthamide biosynthesis protein
+100378at4751	Complete	JAVQLU010000010.1	384799	396486	+	2473.0	1692	https://v12-1.orthodb.org/?query=100378at4751	dna polymerase
+100402at4751	Complete	JAVQLU010000009.1	519022	518147	-	171.4	137	https://v12-1.orthodb.org/?query=100402at4751	DNA-directed RNA polymerase
+100533at4751	Complete	JAVQLU010000012.1	294351	293879	-	140.6	89	https://v12-1.orthodb.org/?query=100533at4751	mitochondrial import inner membrane translocase, subunit
+100536at4751	Complete	JAVQLU010000001.1	403973	401959	-	329.9	385	https://v12-1.orthodb.org/?query=100536at4751	u3 small nucleolar ribonucleoprotein
+100557at4751	Complete	JAVQLU010000017.1	409670	414558	+	448.2	405	https://v12-1.orthodb.org/?query=100557at4751	translation initiation factor
+100615at4751	Complete	JAVQLU010000017.1	282965	284829	+	626.3	389	https://v12-1.orthodb.org/?query=100615at4751	proteasome regulatory subunit
+100624at4751	Complete	JAVQLU010000010.1	433045	434244	+	328.2	252	https://v12-1.orthodb.org/?query=100624at4751	Deoxyhypusine hydroxylase
+100644at4751	Complete	JAVQLU010000056.1	123371	121312	-	763.5	459	https://v12-1.orthodb.org/?query=100644at4751	polyadenylate-binding protein
+100673at4751	Complete	JAVQLU010000022.1	113002	106170	-	467.2	327	https://v12-1.orthodb.org/?query=100673at4751	pelota
+100702at4751	Complete	JAVQLU010000009.1	526445	527728	+	378.0	311	https://v12-1.orthodb.org/?query=100702at4751	ribosome biogenesis protein
+100726at4751	Complete	JAVQLU010000029.1	60886	72128	+	1426.8	974	https://v12-1.orthodb.org/?query=100726at4751	leucyl-tRNA synthetase
+100763at4751	Complete	JAVQLU010000001.1	727018	728726	+	448.3	344	https://v12-1.orthodb.org/?query=100763at4751	rrb1
+100768at4751	Complete	JAVQLU010000027.1	144319	143540	-	239.8	194	https://v12-1.orthodb.org/?query=100768at4751	Rrp40
+100805at4751	Complete	JAVQLU010000005.1	268989	276501	+	714.5	598	https://v12-1.orthodb.org/?query=100805at4751	Sly1 protein
+100832at4751	Complete	JAVQLU010000043.1	92292	93700	+	213.6	185	https://v12-1.orthodb.org/?query=100832at4751	U3 small nucleolar RNA-associated protein
+100833at4751	Complete	JAVQLU010000004.1	367539	364591	-	658.2	441	https://v12-1.orthodb.org/?query=100833at4751	histidine--tRNA
+100836at4751	Missing
+100851at4751	Complete	JAVQLU010000014.1	386457	383749	-	697.1	574	https://v12-1.orthodb.org/?query=100851at4751	Ribosome biogenesis protein
+100952at4751	Complete	JAVQLU010000046.1	46892	47818	+	337.2	209	https://v12-1.orthodb.org/?query=100952at4751	Ribulose-phosphate 3-epimerase
+100964at4751	Complete	JAVQLU010000034.1	169028	170536	+	471.1	334	https://v12-1.orthodb.org/?query=100964at4751	proteasome regulatory
+100968at4751	Complete	JAVQLU010000002.1	372328	373701	+	308.2	251	https://v12-1.orthodb.org/?query=100968at4751	phosphatidylserine decarboxylase
+101005at4751	Complete	JAVQLU010000001.1	782378	780692	-	370.1	340	https://v12-1.orthodb.org/?query=101005at4751	DNA polymerase
+101010at4751	Complete	JAVQLU010000022.1	311274	310099	-	283.5	219	https://v12-1.orthodb.org/?query=101010at4751	V-type ATPase subunit E
+101055at4751	Complete	JAVQLU010000028.1	72421	73432	+	438.1	300	https://v12-1.orthodb.org/?query=101055at4751	transporter
+101165at4751	Complete	JAVQLU010000001.1	1420070	1419047	-	300.1	236	https://v12-1.orthodb.org/?query=101165at4751	Pseudouridine synthase
+101258at4751	Complete	JAVQLU010000002.1	726129	723439	-	439.6	493	https://v12-1.orthodb.org/?query=101258at4751	Noc2
+101381at4751	Complete	JAVQLU010000004.1	344932	345476	+	139.8	106	https://v12-1.orthodb.org/?query=101381at4751	nascent polypeptide-associated complex
+101388at4751	Complete	JAVQLU010000062.1	37757	31709	-	164.2	114	https://v12-1.orthodb.org/?query=101388at4751	ribosomal protein
+101409at4751	Complete	JAVQLU010000037.1	28608	29370	+	184.3	198	https://v12-1.orthodb.org/?query=101409at4751	Translocation protein
+101411at4751	Complete	JAVQLU010000001.1	497224	493512	-	405.9	392	https://v12-1.orthodb.org/?query=101411at4751	DNA primase
+101429at4751	Complete	JAVQLU010000017.1	51889	52736	+	226.6	137	https://v12-1.orthodb.org/?query=101429at4751	RAN-specific GTPase-activating protein
+101548at4751	Complete	JAVQLU010000013.1	170885	159552	-	1061.2	702	https://v12-1.orthodb.org/?query=101548at4751	phosphofructokinase
+101697at4751	Complete	JAVQLU010000013.1	78011	79206	+	415.3	256	https://v12-1.orthodb.org/?query=101697at4751	ATP binding protein
+101728at4751	Complete	JAVQLU010000001.1	394079	402385	+	228.4	168	https://v12-1.orthodb.org/?query=101728at4751	phosphatidyltransferase
+101742at4751	Complete	JAVQLU010000002.1	676440	677691	+	421.3	267	https://v12-1.orthodb.org/?query=101742at4751	U3 small nucleolar ribonucleoprotein
+101812at4751	Complete	JAVQLU010000003.1	409424	409032	-	163.8	92	https://v12-1.orthodb.org/?query=101812at4751	Ribosomal protein
+101857at4751	Complete	JAVQLU010000021.1	198935	197396	-	482.9	373	https://v12-1.orthodb.org/?query=101857at4751	proteasome regulatory
+101969at4751	Complete	JAVQLU010000002.1	1039463	1042692	+	478.4	470	https://v12-1.orthodb.org/?query=101969at4751	DNA cross-link repair protein
+101996at4751	Complete	JAVQLU010000005.1	151884	153175	+	261.1	260	https://v12-1.orthodb.org/?query=101996at4751	Co-chaperone
+102095at4751	Missing
+102137at4751	Complete	JAVQLU010000018.1	171267	159785	-	834.0	545	https://v12-1.orthodb.org/?query=102137at4751	phenylalanyl-tRNA synthetase
+102142at4751	Complete	JAVQLU010000049.1	120514	119874	-	141.7	120	https://v12-1.orthodb.org/?query=102142at4751	Transcription factor
+102215at4751	Complete	JAVQLU010000028.1	223572	216393	-	307.8	357	https://v12-1.orthodb.org/?query=102215at4751	nuclear segregation protein
+102296at4751	Complete	JAVQLU010000018.1	212929	218517	+	624.2	535	https://v12-1.orthodb.org/?query=102296at4751	Multiple RNA-binding domain-containing protein 1
+102400at4751	Complete	JAVQLU010000010.1	202233	199957	-	591.3	498	https://v12-1.orthodb.org/?query=102400at4751	prolyl 3,4-dihydroxylase
+102558at4751	Complete	JAVQLU010000005.1	161559	162203	+	143.9	152	https://v12-1.orthodb.org/?query=102558at4751	rRNA biogenesis protein
+102599at4751	Complete	JAVQLU010000028.1	265749	264009	-	562.6	401	https://v12-1.orthodb.org/?query=102599at4751	Rio1
+102613at4751	Complete	JAVQLU010000059.1	62888	68541	+	570.4	449	https://v12-1.orthodb.org/?query=102613at4751	Pescadillo
+102623at4751	Complete	JAVQLU010000003.1	168496	172131	+	940.9	662	https://v12-1.orthodb.org/?query=102623at4751	DNA replication licensing factor
+102705at4751	Complete	JAVQLU010000055.1	123478	122529	-	258.1	254	https://v12-1.orthodb.org/?query=102705at4751	tRNA
+102743at4751	Complete	JAVQLU010000001.1	450084	451530	+	236.3	158	https://v12-1.orthodb.org/?query=102743at4751	sad1 unc
+103013at4751	Complete	JAVQLU010000026.1	216336	213704	-	352.1	262	https://v12-1.orthodb.org/?query=103013at4751	transport protein
+103087at4751	Complete	JAVQLU010000018.1	265096	266258	+	175.5	221	https://v12-1.orthodb.org/?query=103087at4751	MRNA capping
+103106at4751	Missing
+103191at4751	Complete	JAVQLU010000007.1	270932	267172	-	1358.0	1027	https://v12-1.orthodb.org/?query=103191at4751	Elongation factor
+103293at4751	Complete	JAVQLU010000014.1	221176	217513	-	1023.5	822	https://v12-1.orthodb.org/?query=103293at4751	phosphatidylinositol 3-kinase
+103358at4751	Complete	JAVQLU010000033.1	238638	239946	+	365.5	259	https://v12-1.orthodb.org/?query=103358at4751	asparagine synthetase
+103371at4751	Complete	JAVQLU010000022.1	242419	232538	-	3171.8	2198	https://v12-1.orthodb.org/?query=103371at4751	acetyl-CoA carboxylase
+103409at4751	Complete	JAVQLU010000006.1	117425	114413	-	160.4	189	https://v12-1.orthodb.org/?query=103409at4751	pab1 binding protein
+103485at4751	Duplicated	JAVQLU010000075.1	11886	10233	-	486.0	392	https://v12-1.orthodb.org/?query=103485at4751	Transferase
+103485at4751	Duplicated	JAVQLU010000023.1	24117	25770	+	485.4	392	https://v12-1.orthodb.org/?query=103485at4751	Transferase
+103504at4751	Complete	JAVQLU010000013.1	81194	74870	-	489.9	614	https://v12-1.orthodb.org/?query=103504at4751	actin
+114799at4751	Complete	JAVQLU010000037.1	173317	171962	-	456.1	274	https://v12-1.orthodb.org/?query=114799at4751	Vacuolar Protein
+115495at4751	Complete	JAVQLU010000053.1	84716	85250	+	253.5	147	https://v12-1.orthodb.org/?query=115495at4751	ribosomal protein
+124445at4751	Complete	JAVQLU010000005.1	619560	620870	+	369.4	273	https://v12-1.orthodb.org/?query=124445at4751	mitochondrial outer membrane protein porin
+137057at4751	Complete	JAVQLU010000011.1	85561	86079	+	163.1	115	https://v12-1.orthodb.org/?query=137057at4751	glycine cleavage system protein H
+138857at4751	Complete	JAVQLU010000019.1	250393	246447	-	939.1	817	https://v12-1.orthodb.org/?query=138857at4751	importin
+139368at4751	Complete	JAVQLU010000014.1	144090	144746	+	257.6	166	https://v12-1.orthodb.org/?query=139368at4751	adenine phosphoribosyltransferase
+148787at4751	Complete	JAVQLU010000010.1	252894	254578	+	536.5	354	https://v12-1.orthodb.org/?query=148787at4751	phosphatidate cytidylyltransferase
+150157at4751	Complete	JAVQLU010000033.1	43800	48362	+	314.1	206	https://v12-1.orthodb.org/?query=150157at4751	Acetolactate synthase
+155561at4751	Complete	JAVQLU010000015.1	505795	510497	+	506.5	594	https://v12-1.orthodb.org/?query=155561at4751	inositol phosphatase
+157325at4751	Complete	JAVQLU010000003.1	794854	800666	+	1049.2	1049	https://v12-1.orthodb.org/?query=157325at4751	condensin
+158207at4751	Complete	JAVQLU010000003.1	81721	80408	-	461.7	327	https://v12-1.orthodb.org/?query=158207at4751	kinase
+159616at4751	Complete	JAVQLU010000020.1	71896	72553	+	387.1	196	https://v12-1.orthodb.org/?query=159616at4751	40S ribosomal protein S
+161810at4751	Complete	JAVQLU010000025.1	379750	377799	-	376.4	296	https://v12-1.orthodb.org/?query=161810at4751	adenosylmethionine decarboxylase
+163740at4751	Complete	JAVQLU010000001.1	1378027	1379602	+	330.8	381	https://v12-1.orthodb.org/?query=163740at4751	phosphatase
+164920at4751	Complete	JAVQLU010000050.1	120192	115023	-	840.9	633	https://v12-1.orthodb.org/?query=164920at4751	Dynamin
+169550at4751	Missing
+171050at4751	Complete	JAVQLU010000012.1	430442	432251	+	413.6	360	https://v12-1.orthodb.org/?query=171050at4751	WD repeat containing protein
+172560at4751	Missing
+178524at4751	Complete	JAVQLU010000013.1	358459	356832	-	241.1	415	https://v12-1.orthodb.org/?query=178524at4751	NUF2
+185029at4751	Complete	JAVQLU010000021.1	195461	194574	-	219.7	188	https://v12-1.orthodb.org/?query=185029at4751	Vacuolar membrane protein
+187606at4751	Missing
+189355at4751	Complete	JAVQLU010000016.1	267639	267918	+	172.7	88	https://v12-1.orthodb.org/?query=189355at4751	H/ACA ribonucleoprotein complex subunit
+190952at4751	Complete	JAVQLU010000023.1	243807	238748	-	626.9	1125	https://v12-1.orthodb.org/?query=190952at4751	Fmp27
+191347at4751	Complete	JAVQLU010000020.1	364211	362265	-	664.7	559	https://v12-1.orthodb.org/?query=191347at4751	splicing factor
+192267at4751	Complete	JAVQLU010000022.1	213027	214601	+	269.6	296	https://v12-1.orthodb.org/?query=192267at4751	Peroxisomal membrane protein
+193235at4751	Complete	JAVQLU010000025.1	376954	371920	-	344.7	430	https://v12-1.orthodb.org/?query=193235at4751	Dynein light intermediate chain
+193792at4751	Missing
+194092at4751	Complete	JAVQLU010000007.1	415381	412680	-	440.0	455	https://v12-1.orthodb.org/?query=194092at4751	ankyrin
+221883at4751	Complete	JAVQLU010000030.1	136477	144675	+	89.0	172	https://v12-1.orthodb.org/?query=221883at4751	Transcription factor
+227016at4751	Complete	JAVQLU010000017.1	346684	353885	+	362.3	489	https://v12-1.orthodb.org/?query=227016at4751	nuclear transport factor 2
+227470at4751	Complete	JAVQLU010000015.1	421866	416897	-	206.6	179	https://v12-1.orthodb.org/?query=227470at4751	ribosomal protein
+230516at4751	Complete	JAVQLU010000040.1	133675	134320	+	179.5	174	https://v12-1.orthodb.org/?query=230516at4751	GINS complex
+231478at4751	Complete	JAVQLU010000011.1	460453	461881	+	329.6	271	https://v12-1.orthodb.org/?query=231478at4751	mitochondrial import receptor subunit
+234965at4751	Missing
+237470at4751	Complete	JAVQLU010000025.1	351191	355391	+	1491.9	979	https://v12-1.orthodb.org/?query=237470at4751	exportin
+239481at4751	Complete	JAVQLU010000026.1	114611	115075	+	127.3	102	https://v12-1.orthodb.org/?query=239481at4751	Mitochondrial ribosomal protein
+248548at4751	Complete	JAVQLU010000024.1	75603	74703	-	238.5	214	https://v12-1.orthodb.org/?query=248548at4751	exosome complex
+259316at4751	Complete	JAVQLU010000002.1	318933	321290	+	545.2	609	https://v12-1.orthodb.org/?query=259316at4751	vacuolar sorting-associated protein
+260149at4751	Complete	JAVQLU010000012.1	301583	300352	-	535.6	323	https://v12-1.orthodb.org/?query=260149at4751	V-type proton ATpase subunit
+262474at4751	Complete	JAVQLU010000020.1	197613	195842	-	381.7	379	https://v12-1.orthodb.org/?query=262474at4751	Glutamyl-tRNA(Gln) amidotransferase subunit B
+271859at4751	Complete	JAVQLU010000023.1	267818	265247	-	237.7	148	https://v12-1.orthodb.org/?query=271859at4751	Ubiquitin-conjugating enzyme, E2
+272843at4751	Missing
+282650at4751	Complete	JAVQLU010000017.1	306232	305091	-	294.2	245	https://v12-1.orthodb.org/?query=282650at4751	syntaxin
+284647at4751	Missing
+286697at4751	Complete	JAVQLU010000008.1	311171	310603	-	206.5	139	https://v12-1.orthodb.org/?query=286697at4751	ribosomal protein
+297047at4751	Complete	JAVQLU010000005.1	33737	35390	+	682.0	374	https://v12-1.orthodb.org/?query=297047at4751	actin
+298966at4751	Complete	JAVQLU010000034.1	142448	141798	-	356.7	184	https://v12-1.orthodb.org/?query=298966at4751	ribosomal protein
+303465at4751	Missing
+304803at4751	Complete	JAVQLU010000019.1	113389	109789	-	266.0	206	https://v12-1.orthodb.org/?query=304803at4751	Mitochondrial ribosomal protein
+306250at4751	Missing
+307815at4751	Complete	JAVQLU010000016.1	269480	270619	+	327.9	276	https://v12-1.orthodb.org/?query=307815at4751	splicing factor
+309626at4751	Complete	JAVQLU010000001.1	129709	136829	+	537.0	406	https://v12-1.orthodb.org/?query=309626at4751	cytochrome oxidase assembly
+313431at4751	Complete	JAVQLU010000008.1	409964	411270	+	323.2	258	https://v12-1.orthodb.org/?query=313431at4751	DnaJ
+315349at4751	Complete	JAVQLU010000002.1	272990	265220	-	726.4	786	https://v12-1.orthodb.org/?query=315349at4751	MRNA transport regulator
+317046at4751	Complete	JAVQLU010000003.1	103532	110456	+	1539.1	956	https://v12-1.orthodb.org/?query=317046at4751	p-type atpase
+318834at4751	Complete	JAVQLU010000033.1	109742	112051	+	927.3	555	https://v12-1.orthodb.org/?query=318834at4751	cTP synthase
+320939at4751	Complete	JAVQLU010000022.1	129557	130924	+	438.9	333	https://v12-1.orthodb.org/?query=320939at4751	Aminomethyltransferase
+321694at4751	Complete	JAVQLU010000009.1	498715	499629	+	344.5	217	https://v12-1.orthodb.org/?query=321694at4751	SEC22
+322151at4751	Complete	JAVQLU010000036.1	34559	41562	+	434.4	260	https://v12-1.orthodb.org/?query=322151at4751	60S ribosomal protein
+326183at4751	Missing
+326283at4751	Complete	JAVQLU010000044.1	133435	135382	+	502.0	390	https://v12-1.orthodb.org/?query=326283at4751	phosphatase
+328321at4751	Complete	JAVQLU010000008.1	293222	291332	-	348.8	257	https://v12-1.orthodb.org/?query=328321at4751	BAR protein
+331349at4751	Complete	JAVQLU010000017.1	393282	392586	-	161.0	121	https://v12-1.orthodb.org/?query=331349at4751	ATP synthase
+333279at4751	Complete	JAVQLU010000020.1	247099	246093	-	242.9	173	https://v12-1.orthodb.org/?query=333279at4751	tRNA nucleotidyltransferase
+335360at4751	Complete	JAVQLU010000003.1	231560	232948	+	464.7	301	https://v12-1.orthodb.org/?query=335360at4751	exonuclease I
+336364at4751	Complete	JAVQLU010000028.1	303636	302073	-	364.9	366	https://v12-1.orthodb.org/?query=336364at4751	dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+337912at4751	Complete	JAVQLU010000053.1	131707	133051	+	178.8	145	https://v12-1.orthodb.org/?query=337912at4751	vesicle-associated membrane protein-associated protein
+340314at4751	Complete	JAVQLU010000006.1	333053	326344	-	1918.1	1675	https://v12-1.orthodb.org/?query=340314at4751	Mot1
+341078at4751	Complete	JAVQLU010000016.1	479899	475682	-	581.9	458	https://v12-1.orthodb.org/?query=341078at4751	Translation initiation factor
+341645at4751	Complete	JAVQLU010000007.1	419720	415815	-	894.1	1054	https://v12-1.orthodb.org/?query=341645at4751	ATPase
+344406at4751	Fragmented	JAVQLU010000040.1	57564	55672	-	176.7	138	https://v12-1.orthodb.org/?query=344406at4751	ph domain-containing protein
+346437at4751	Complete	JAVQLU010000022.1	123432	125568	+	696.1	421	https://v12-1.orthodb.org/?query=346437at4751	pre-mRNA-splicing ATP-dependent RNA helicase
+347670at4751	Complete	JAVQLU010000003.1	666883	667682	+	254.9	185	https://v12-1.orthodb.org/?query=347670at4751	charged multivesicular body protein 2a
+349071at4751	Complete	JAVQLU010000056.1	60343	59297	-	352.9	241	https://v12-1.orthodb.org/?query=349071at4751	TRIOSEphosphate isomerase
+351421at4751	Complete	JAVQLU010000004.1	295856	294358	-	355.8	309	https://v12-1.orthodb.org/?query=351421at4751	adenylyltransferase
+353091at4751	Missing
+353560at4751	Complete	JAVQLU010000008.1	77959	74182	-	238.2	249	https://v12-1.orthodb.org/?query=353560at4751	eukaryotic translation initiation factor 3 subunit
+354972at4751	Complete	JAVQLU010000015.1	277880	276722	-	466.4	292	https://v12-1.orthodb.org/?query=354972at4751	coproporphyrinogen III oxidase
+355762at4751	Complete	JAVQLU010000014.1	188924	189790	+	321.9	228	https://v12-1.orthodb.org/?query=355762at4751	Zinc finger protein
+356743at4751	Complete	JAVQLU010000014.1	438274	437320	-	184.9	250	https://v12-1.orthodb.org/?query=356743at4751	tRNA-splicing endonuclease subunit
+405441at4751	Complete	JAVQLU010000002.1	574260	566579	-	346.8	343	https://v12-1.orthodb.org/?query=405441at4751	diphthamide biosynthesis protein
+406100at4751	Complete	JAVQLU010000021.1	84507	85707	+	286.1	291	https://v12-1.orthodb.org/?query=406100at4751	Phosphoserine aminotransferase
+406590at4751	Complete	JAVQLU010000001.1	667154	672000	+	824.8	411	https://v12-1.orthodb.org/?query=406590at4751	proteasome regulatory subunit
+407231at4751	Complete	JAVQLU010000026.1	267403	269081	+	395.1	306	https://v12-1.orthodb.org/?query=407231at4751	VID27
+407726at4751	Missing
+408156at4751	Missing
+409811at4751	Missing
+411361at4751	Missing
+411442at4751	Complete	JAVQLU010000023.1	114793	113779	-	233.3	209	https://v12-1.orthodb.org/?query=411442at4751	exoribonuclease
+413314at4751	Missing
+414307at4751	Complete	JAVQLU010000054.1	65939	55068	-	272.8	298	https://v12-1.orthodb.org/?query=414307at4751	mpe1
+431987at4751	Complete	JAVQLU010000028.1	195345	194199	-	347.8	322	https://v12-1.orthodb.org/?query=431987at4751	homoserine dehydrogenase
+431989at4751	Complete	JAVQLU010000030.1	164933	169869	+	239.0	220	https://v12-1.orthodb.org/?query=431989at4751	transporter
+433171at4751	Missing
+436263at4751	Missing
+436840at4751	Complete	JAVQLU010000053.1	117560	112644	-	272.5	348	https://v12-1.orthodb.org/?query=436840at4751	vacuolar fusion protein
+440150at4751	Complete	JAVQLU010000059.1	28182	26651	-	725.4	374	https://v12-1.orthodb.org/?query=440150at4751	S-adenosylmethionine
+441366at4751	Fragmented	JAVQLU010000009.1	43360	44102	+	63.5	112	https://v12-1.orthodb.org/?query=441366at4751	calcineurin A
+441458at4751	Missing
+441952at4751	Complete	JAVQLU010000002.1	291125	291929	+	200.6	193	https://v12-1.orthodb.org/?query=441952at4751	methyltransferase
+442600at4751	Complete	JAVQLU010000029.1	106602	109631	+	622.6	618	https://v12-1.orthodb.org/?query=442600at4751	exocyst complex component
+442624at4751	Complete	JAVQLU010000005.1	309718	313572	+	240.0	163	https://v12-1.orthodb.org/?query=442624at4751	GTP-binding protein
+443745at4751	Missing
+444173at4751	Missing
+444859at4751	Fragmented	JAVQLU010000003.1	852375	853991	+	89.7	118	https://v12-1.orthodb.org/?query=444859at4751	Ribosomal RNA-processing protein
+449711at4751	Complete	JAVQLU010000030.1	163184	162069	-	547.1	323	https://v12-1.orthodb.org/?query=449711at4751	Transaldolase
+453021at4751	Missing
+459586at4751	Complete	JAVQLU010000037.1	10623	20051	+	351.2	286	https://v12-1.orthodb.org/?query=459586at4751	Inner membrane protein
+466700at4751	Complete	JAVQLU010000021.1	302454	305703	+	785.2	703	https://v12-1.orthodb.org/?query=466700at4751	Vacuolar protein
+469464at4751	Complete	JAVQLU010000045.1	80259	81947	+	418.4	353	https://v12-1.orthodb.org/?query=469464at4751	COP9 signalosome subunit 1
+481151at4751	Complete	JAVQLU010000043.1	60946	61900	+	334.3	231	https://v12-1.orthodb.org/?query=481151at4751	electron transfer flavoprotein, beta subunit
+482390at4751	Missing
+487848at4751	Complete	JAVQLU010000022.1	198187	197070	-	320.9	258	https://v12-1.orthodb.org/?query=487848at4751	ATP synthase
+493069at4751	Complete	JAVQLU010000005.1	230319	233097	+	458.8	568	https://v12-1.orthodb.org/?query=493069at4751	Engulfment and cell motility protein
+496172at4751	Complete	JAVQLU010000008.1	298794	292224	-	155.9	165	https://v12-1.orthodb.org/?query=496172at4751	mediator of rna polymerase II transcription
+497341at4751	Missing
+498872at4751	Complete	JAVQLU010000005.1	240015	239291	-	272.5	185	https://v12-1.orthodb.org/?query=498872at4751	Vacuolar protein
+500018at4751	Missing
+502208at4751	Complete	JAVQLU010000008.1	270066	260027	-	401.4	346	https://v12-1.orthodb.org/?query=502208at4751	Mannosyltransferase
+502374at4751	Complete	JAVQLU010000030.1	213326	213754	+	111.5	86	https://v12-1.orthodb.org/?query=502374at4751	fcf2
+520361at4751	Complete	JAVQLU010000009.1	277493	283984	+	1653.0	838	https://v12-1.orthodb.org/?query=520361at4751	splicing factor 3b, subunit 1
+534622at4751	Complete	JAVQLU010000004.1	166914	167573	+	219.1	160	https://v12-1.orthodb.org/?query=534622at4751	actin-related protein 2/3 complex subunit 3
+573219at4751	Complete	JAVQLU010000029.1	174856	185520	+	973.4	1046	https://v12-1.orthodb.org/?query=573219at4751	transcription elongation factor
+593658at4751	Missing
+598541at4751	Complete	JAVQLU010000007.1	149295	147692	-	316.4	324	https://v12-1.orthodb.org/?query=598541at4751	WD repeat protein
+702861at4751	Complete	JAVQLU010000005.1	597020	598122	+	289.0	273	https://v12-1.orthodb.org/?query=702861at4751	arginine n-methyltransferase
+703385at4751	Complete	JAVQLU010000010.1	485201	486032	+	362.2	206	https://v12-1.orthodb.org/?query=703385at4751	Ribosomal RNA small subunit methyltransferase
+751442at4751	Complete	JAVQLU010000035.1	173820	163550	-	1305.0	1395	https://v12-1.orthodb.org/?query=751442at4751	Vacuolar protein
+789403at4751	Complete	JAVQLU010000009.1	354713	347925	-	802.2	437	https://v12-1.orthodb.org/?query=789403at4751	Gamma tubulin
+893739at4751	Complete	JAVQLU010000003.1	646815	645596	-	341.7	305	https://v12-1.orthodb.org/?query=893739at4751	Rai1
+898954at4751	Complete	JAVQLU010000004.1	64111	66912	+	968.4	498	https://v12-1.orthodb.org/?query=898954at4751	ATP synthase
+913506at4751	Complete	JAVQLU010000042.1	133787	129057	-	519.7	337	https://v12-1.orthodb.org/?query=913506at4751	Ketol-acid reductoisomerase
+918933at4751	Complete	JAVQLU010000011.1	221481	220155	-	421.5	274	https://v12-1.orthodb.org/?query=918933at4751	Geranylgeranyltransferase
+922728at4751	Complete	JAVQLU010000003.1	373830	375393	+	275.5	349	https://v12-1.orthodb.org/?query=922728at4751	eukaryotic translation initiation factor 3
+945448at4751	Missing
+953269at4751	Missing
+972763at4751	Complete	JAVQLU010000054.1	18757	17066	-	827.2	440	https://v12-1.orthodb.org/?query=972763at4751	myo-inositol-1-phosphate synthase
+1099829at4751	Complete	JAVQLU010000013.1	170316	178771	+	559.7	344	https://v12-1.orthodb.org/?query=1099829at4751	Dehydrogenase
+1103887at4751	Missing
+1119526at4751	Complete	JAVQLU010000019.1	419698	417852	-	888.1	523	https://v12-1.orthodb.org/?query=1119526at4751	Glucose-6-phosphate isomerase
+1129104at4751	Complete	JAVQLU010000020.1	39370	37876	-	671.0	490	https://v12-1.orthodb.org/?query=1129104at4751	serine palmitoyltransferase
+1130672at4751	Complete	JAVQLU010000027.1	199694	210312	+	806.7	1480	https://v12-1.orthodb.org/?query=1130672at4751	Nuclear pore
+1132616at4751	Complete	JAVQLU010000005.1	279517	286689	+	3135.2	1907	https://v12-1.orthodb.org/?query=1132616at4751	Glutamate synthase 
+1133255at4751	Complete	JAVQLU010000045.1	86914	88324	+	593.5	309	https://v12-1.orthodb.org/?query=1133255at4751	Pre-mRNA-splicing factor
+1143282at4751	Complete	JAVQLU010000010.1	331274	341893	+	994.4	1055	https://v12-1.orthodb.org/?query=1143282at4751	nonsense-mediated mRNA decay
+1152967at4751	Complete	JAVQLU010000053.1	133161	148108	+	1145.2	1162	https://v12-1.orthodb.org/?query=1152967at4751	kinase
+1153609at4751	Complete	JAVQLU010000003.1	358928	357949	-	56.4	91	https://v12-1.orthodb.org/?query=1153609at4751	Sgf29
+1158371at4751	Complete	JAVQLU010000003.1	662560	664747	+	971.9	635	https://v12-1.orthodb.org/?query=1158371at4751	Pre-mRNA-splicing factor
+1159075at4751	Complete	JAVQLU010000027.1	226983	232349	+	807.1	543	https://v12-1.orthodb.org/?query=1159075at4751	peptidyl-prolyl cis-trans isomerase
+1163812at4751	Complete	JAVQLU010000024.1	268562	261123	-	399.8	354	https://v12-1.orthodb.org/?query=1163812at4751	glycylpeptide N-tetradecanoyltransferase
+1164712at4751	Complete	JAVQLU010000034.1	137543	139398	+	556.6	439	https://v12-1.orthodb.org/?query=1164712at4751	tRNA methyltransferase
+1168888at4751	Complete	JAVQLU010000002.1	929693	922658	-	490.6	624	https://v12-1.orthodb.org/?query=1168888at4751	SMK-1 domain-containing protein
+1169007at4751	Complete	JAVQLU010000005.1	335866	340119	+	620.9	554	https://v12-1.orthodb.org/?query=1169007at4751	Splicing factor
+1171168at4751	Complete	JAVQLU010000010.1	377506	368972	-	1199.3	870	https://v12-1.orthodb.org/?query=1171168at4751	chromodomain helicase
+1172110at4751	Complete	JAVQLU010000048.1	54553	64071	+	794.3	724	https://v12-1.orthodb.org/?query=1172110at4751	SDA1
+1174443at4751	Complete	JAVQLU010000003.1	652539	654334	+	697.3	426	https://v12-1.orthodb.org/?query=1174443at4751	Phospho-2-dehydro-3-deoxyheptonate aldolase
+1177164at4751	Complete	JAVQLU010000020.1	102461	105659	+	366.8	395	https://v12-1.orthodb.org/?query=1177164at4751	chromatin assembly factor
+1240058at4751	Missing
+1241248at4751	Complete	JAVQLU010000034.1	162887	162376	-	46.4	61	https://v12-1.orthodb.org/?query=1241248at4751	ribosomal protein
+1247677at4751	Complete	JAVQLU010000003.1	891993	890347	-	773.1	417	https://v12-1.orthodb.org/?query=1247677at4751	protein
+1250659at4751	Complete	JAVQLU010000040.1	112518	108048	-	466.5	452	https://v12-1.orthodb.org/?query=1250659at4751	UPF0061 protein
+1253034at4751	Complete	JAVQLU010000056.1	53333	52580	-	217.5	155	https://v12-1.orthodb.org/?query=1253034at4751	Orm1
+1254235at4751	Complete	JAVQLU010000037.1	25396	24364	-	404.9	257	https://v12-1.orthodb.org/?query=1254235at4751	diphthine synthase
+1259573at4751	Complete	JAVQLU010000037.1	188429	186853	-	241.5	175	https://v12-1.orthodb.org/?query=1259573at4751	transport protein
+1260483at4751	Complete	JAVQLU010000022.1	199351	200595	+	353.1	303	https://v12-1.orthodb.org/?query=1260483at4751	autophagy-related protein 3
+1261320at4751	Fragmented	JAVQLU010000005.1	590275	588084	-	337.3	565	https://v12-1.orthodb.org/?query=1261320at4751	ATP-dependent DNA helicase
+1261761at4751	Fragmented	JAVQLU010000003.1	570822	569905	-	212.1	239	https://v12-1.orthodb.org/?query=1261761at4751	Signalosome subunit 3
+1262438at4751	Complete	JAVQLU010000001.1	435587	431809	-	477.8	739	https://v12-1.orthodb.org/?query=1262438at4751	Tetratricopeptide
+1263198at4751	Complete	JAVQLU010000017.1	359783	361134	+	355.2	286	https://v12-1.orthodb.org/?query=1263198at4751	Signalosome subunit 4
+1263883at4751	Complete	JAVQLU010000029.1	106130	105302	-	247.5	203	https://v12-1.orthodb.org/?query=1263883at4751	37S ribosomal protein
+1264007at4751	Missing
+1264454at4751	Complete	JAVQLU010000019.1	137640	140775	+	939.1	696	https://v12-1.orthodb.org/?query=1264454at4751	Vacuolar protein sorting-associated protein
+1265983at4751	Complete	JAVQLU010000006.1	518138	516623	-	178.0	305	https://v12-1.orthodb.org/?query=1265983at4751	transcription initiation factor
+1266389at4751	Complete	JAVQLU010000006.1	383206	383644	+	78.2	85	https://v12-1.orthodb.org/?query=1266389at4751	acetyltransferase
+1266672at4751	Complete	JAVQLU010000002.1	703548	711062	+	492.5	370	https://v12-1.orthodb.org/?query=1266672at4751	ATP-dependent RNA helicase
+1266968at4751	Complete	JAVQLU010000014.1	193985	190056	-	697.3	582	https://v12-1.orthodb.org/?query=1266968at4751	U3 small nucleolar RNA-associated protein
+1267085at4751	Missing
+1267959at4751	Complete	JAVQLU010000011.1	286472	287631	+	261.1	215	https://v12-1.orthodb.org/?query=1267959at4751	Chorismate mutase
+1268219at4751	Complete	JAVQLU010000001.1	385652	383312	-	559.6	564	https://v12-1.orthodb.org/?query=1268219at4751	Vacuolar protein
+1268837at4751	Complete	JAVQLU010000048.1	67105	67783	+	174.3	132	https://v12-1.orthodb.org/?query=1268837at4751	trafficking protein particle complex subunit
+1268916at4751	Complete	JAVQLU010000004.1	283354	285019	+	367.4	377	https://v12-1.orthodb.org/?query=1268916at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+1269018at4751	Missing
+1269268at4751	Complete	JAVQLU010000024.1	335702	334846	-	169.8	153	https://v12-1.orthodb.org/?query=1269268at4751	transcription factor
+1269344at4751	Missing
+1269412at4751	Complete	JAVQLU010000018.1	367555	365776	-	936.7	520	https://v12-1.orthodb.org/?query=1269412at4751	Heat shock protein
+1269531at4751	Complete	JAVQLU010000002.1	222292	222961	+	135.6	158	https://v12-1.orthodb.org/?query=1269531at4751	DNA-directed RNA polymerase III subunit
+1269780at4751	Complete	JAVQLU010000011.1	280175	287803	+	169.1	141	https://v12-1.orthodb.org/?query=1269780at4751	ap-3 complex subunit sigma
+1271323at4751	Complete	JAVQLU010000019.1	182270	178793	-	170.0	175	https://v12-1.orthodb.org/?query=1271323at4751	ribosomal protein
+1271631at4751	Complete	JAVQLU010000013.1	326910	327478	+	113.8	102	https://v12-1.orthodb.org/?query=1271631at4751	trafficking protein particle complex subunit
+1272216at4751	Missing
+1273107at4751	Missing
+1344104at4751	Complete	JAVQLU010000001.1	558444	560182	+	280.4	310	https://v12-1.orthodb.org/?query=1344104at4751	SWR1-complex protein
+1357856at4751	Duplicated	JAVQLU010000048.1	99480	115758	+	3408.8	3205	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1357856at4751	Duplicated	JAVQLU010000013.1	196259	215928	+	3570.2	3196	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1357856at4751	Duplicated	JAVQLU010000096.1	26482	16681	-	3065.3	2780	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1357856at4751	Duplicated	JAVQLU010000074.1	55051	45282	-	3113.1	2773	https://v12-1.orthodb.org/?query=1357856at4751	Histone acetyltransferase
+1469914at4751	Complete	JAVQLU010000038.1	147210	148025	+	331.9	187	https://v12-1.orthodb.org/?query=1469914at4751	rRNA-processing protein
+1576396at4751	Complete	JAVQLU010000002.1	914210	911511	-	884.6	542	https://v12-1.orthodb.org/?query=1576396at4751	Glutamine-dependent NAD(+) synthetase
+1596671at4751	Missing
+1767704at4751	Complete	JAVQLU010000013.1	474299	473777	-	156.4	131	https://v12-1.orthodb.org/?query=1767704at4751	anaphase promoting complex subunit
+1831536at4751	Complete	JAVQLU010000001.1	491433	493363	+	407.5	291	https://v12-1.orthodb.org/?query=1831536at4751	Peroxisomal adenine nucleotide transporter
+1851816at4751	Complete	JAVQLU010000006.1	208829	206673	-	666.1	629	https://v12-1.orthodb.org/?query=1851816at4751	signal recognition particle
+1877613at4751	Complete	JAVQLU010000021.1	175999	174655	-	548.3	371	https://v12-1.orthodb.org/?query=1877613at4751	Aminotransferase
+1897791at4751	Complete	JAVQLU010000007.1	378135	376883	-	223.4	255	https://v12-1.orthodb.org/?query=1897791at4751	Signalosome subunit 6
+1911984at4751	Complete	JAVQLU010000016.1	422712	423407	+	163.9	122	https://v12-1.orthodb.org/?query=1911984at4751	GLUTATHION PEROXIDASE
+1959048at4751	Complete	JAVQLU010000036.1	49886	60308	+	435.8	384	https://v12-1.orthodb.org/?query=1959048at4751	mitochondrial distribution and morphology protein
+1962405at4751	Complete	JAVQLU010000046.1	46517	44879	-	822.1	479	https://v12-1.orthodb.org/?query=1962405at4751	malate synthase A
+2065606at4751	Missing
+2186098at4751	Complete	JAVQLU010000022.1	200877	201243	+	230.0	121	https://v12-1.orthodb.org/?query=2186098at4751	ribosomal protein
+2188879at4751	Complete	JAVQLU010000003.1	531464	527293	-	700.8	503	https://v12-1.orthodb.org/?query=2188879at4751	sphingosine-1-phosphate lyase
+2307142at4751	Missing
+2311317at4751	Complete	JAVQLU010000018.1	322382	325345	+	410.5	288	https://v12-1.orthodb.org/?query=2311317at4751	Farnesyl pyrophosphate
+2340282at4751	Complete	JAVQLU010000033.1	222523	214687	-	347.8	313	https://v12-1.orthodb.org/?query=2340282at4751	kynurenine 3-monooxygenase
+2355374at4751	Complete	JAVQLU010000009.1	389160	391448	+	1094.0	649	https://v12-1.orthodb.org/?query=2355374at4751	tryptophan synthase
+2370670at4751	Complete	JAVQLU010000001.1	1250418	1251310	+	224.7	253	https://v12-1.orthodb.org/?query=2370670at4751	U3 small nucleolar ribonucleoprotein
+2384917at4751	Complete	JAVQLU010000016.1	234067	243155	+	332.8	275	https://v12-1.orthodb.org/?query=2384917at4751	phosphopantothenate--cysteine ligase
+2396193at4751	Complete	JAVQLU010000030.1	72896	72529	-	147.6	96	https://v12-1.orthodb.org/?query=2396193at4751	10 kDa heat shock protein: mitochondrial
+2601396at4751	Complete	JAVQLU010000002.1	590733	592179	+	293.6	251	https://v12-1.orthodb.org/?query=2601396at4751	Cyclin
+2669412at4751	Complete	JAVQLU010000017.1	398720	399035	+	157.2	82	https://v12-1.orthodb.org/?query=2669412at4751	eukaryotic translation initiation factor
+2708734at4751	Complete	JAVQLU010000001.1	1454591	1456247	+	758.4	461	https://v12-1.orthodb.org/?query=2708734at4751	cys-Gly metallodipeptidase
+2934341at4751	Complete	JAVQLU010000001.1	1115486	1120989	+	1300.2	904	https://v12-1.orthodb.org/?query=2934341at4751	lysophospholipase
+3031289at4751	Duplicated	JAVQLU010000052.1	150689	152939	+	393.2	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3031289at4751	Duplicated	JAVQLU010000052.1	137229	135591	-	372.1	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3031289at4751	Duplicated	JAVQLU010000021.1	49808	48199	-	360.0	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3031289at4751	Duplicated	JAVQLU010000021.1	165732	164303	-	353.7	283	https://v12-1.orthodb.org/?query=3031289at4751	pantothenate kinase
+3055655at4751	Complete	JAVQLU010000029.1	269403	271404	+	603.0	508	https://v12-1.orthodb.org/?query=3055655at4751	autophagy protein
+3060192at4751	Complete	JAVQLU010000055.1	86152	83776	-	923.1	576	https://v12-1.orthodb.org/?query=3060192at4751	GTP-binding protein
+3151657at4751	Complete	JAVQLU010000053.1	57216	54854	-	312.2	377	https://v12-1.orthodb.org/?query=3151657at4751	U2 snRNP-associated SURP motif-containing protein
+3180526at4751	Complete	JAVQLU010000003.1	209102	210443	+	359.4	242	https://v12-1.orthodb.org/?query=3180526at4751	1-(5-phosphoribosyl)-5-((5- phosphoribosylamino)methylideneamino) imidazole-4-carboxamide isomerase
+3214015at4751	Complete	JAVQLU010000016.1	418661	417059	-	684.8	451	https://v12-1.orthodb.org/?query=3214015at4751	anthranilate synthase
+3217053at4751	Complete	JAVQLU010000045.1	146590	145538	-	342.4	241	https://v12-1.orthodb.org/?query=3217053at4751	Protohem IX farnesyltransferase
+3217553at4751	Complete	JAVQLU010000016.1	449151	450512	+	499.2	324	https://v12-1.orthodb.org/?query=3217553at4751	hexaprenyl pyrophosphate synthetase
+3223301at4751	Missing
+3224024at4751	Missing
+3224462at4751	Complete	JAVQLU010000054.1	45279	48147	+	532.5	544	https://v12-1.orthodb.org/?query=3224462at4751	Striatin
+3230058at4751	Complete	JAVQLU010000037.1	170300	168645	-	751.7	472	https://v12-1.orthodb.org/?query=3230058at4751	nonsense-mediated mrna decay protein
+3239693at4751	Complete	JAVQLU010000004.1	181934	182903	+	66.6	64	https://v12-1.orthodb.org/?query=3239693at4751	protein phosphatase inhibitor 2
+3243217at4751	Complete	JAVQLU010000008.1	310384	309877	-	114.7	104	https://v12-1.orthodb.org/?query=3243217at4751	mitochondrial import inner membrane translocase subunit
+3243858at4751	Complete	JAVQLU010000010.1	120419	121301	+	150.7	232	https://v12-1.orthodb.org/?query=3243858at4751	thump domain-containing protein
+3250959at4751	Complete	JAVQLU010000007.1	428537	428997	+	135.2	97	https://v12-1.orthodb.org/?query=3250959at4751	transcription initiation factor IIA
+3253197at4751	Complete	JAVQLU010000009.1	82866	81969	-	315.5	190	https://v12-1.orthodb.org/?query=3253197at4751	proteasome
+3253955at4751	Complete	JAVQLU010000005.1	93705	97484	+	1098.1	761	https://v12-1.orthodb.org/?query=3253955at4751	DNA replication licensing factor
+3255389at4751	Complete	JAVQLU010000007.1	103108	95625	-	412.3	579	https://v12-1.orthodb.org/?query=3255389at4751	U3 small nucleolar RNA-associated protein
+3257351at4751	Complete	JAVQLU010000046.1	102125	100890	-	296.6	237	https://v12-1.orthodb.org/?query=3257351at4751	XAP5 protein
+3257697at4751	Missing
+3258289at4751	Complete	JAVQLU010000005.1	323327	321941	-	174.4	198	https://v12-1.orthodb.org/?query=3258289at4751	stress activated MAP kinase interacting
+3259047at4751	Complete	JAVQLU010000004.1	173579	167689	-	2912.9	1618	https://v12-1.orthodb.org/?query=3259047at4751	clathrin, heavy chain
+3263165at4751	Complete	JAVQLU010000007.1	269191	277571	+	341.2	259	https://v12-1.orthodb.org/?query=3263165at4751	Dolichyl-phosphate beta-glucosyltransferase
+3264080at4751	Complete	JAVQLU010000010.1	366544	365772	-	170.4	149	https://v12-1.orthodb.org/?query=3264080at4751	vacuolar protein sorting-associated protein
+3264560at4751	Complete	JAVQLU010000007.1	338455	337423	-	461.3	280	https://v12-1.orthodb.org/?query=3264560at4751	subunit alpha of translation initiation factor 2
+3269138at4751	Complete	JAVQLU010000025.1	356082	358503	+	1101.4	566	https://v12-1.orthodb.org/?query=3269138at4751	v-type atpase
+3271347at4751	Complete	JAVQLU010000044.1	155420	158630	+	159.5	286	https://v12-1.orthodb.org/?query=3271347at4751	Chromatin modification-related protein
+3277635at4751	Complete	JAVQLU010000001.1	1231591	1233437	+	374.0	198	https://v12-1.orthodb.org/?query=3277635at4751	nadh-ubiquinone oxidoreductase
+3278604at4751	Complete	JAVQLU010000025.1	78418	77287	-	261.1	237	https://v12-1.orthodb.org/?query=3278604at4751	Ribosomal RNA-processing protein 8
+3283754at4751	Complete	JAVQLU010000001.1	730951	729563	-	343.1	269	https://v12-1.orthodb.org/?query=3283754at4751	Ubiquitin-protein ligase
+3285959at4751	Complete	JAVQLU010000016.1	90475	92414	+	288.9	267	https://v12-1.orthodb.org/?query=3285959at4751	wd repeat protein
+3287824at4751	Complete	JAVQLU010000012.1	446861	439283	-	250.7	166	https://v12-1.orthodb.org/?query=3287824at4751	ribosome biogenesis protein
+3288086at4751	Complete	JAVQLU010000014.1	431831	432673	+	124.2	128	https://v12-1.orthodb.org/?query=3288086at4751	RRP46
+3290613at4751	Complete	JAVQLU010000002.1	979439	976460	-	435.0	559	https://v12-1.orthodb.org/?query=3290613at4751	Mitochondrial escape protein 2
+3293092at4751	Complete	JAVQLU010000005.1	527981	523793	-	1984.9	1345	https://v12-1.orthodb.org/?query=3293092at4751	Phosphoribosylformylglycinamidine synthase
+3298196at4751	Complete	JAVQLU010000023.1	117888	122839	+	268.6	184	https://v12-1.orthodb.org/?query=3298196at4751	proteolipid subunit
+3299670at4751	Missing
+3310525at4751	Missing
+3316917at4751	Complete	JAVQLU010000005.1	266511	264264	-	486.6	459	https://v12-1.orthodb.org/?query=3316917at4751	Helicase
+3317172at4751	Complete	JAVQLU010000053.1	67253	64191	-	1399.1	846	https://v12-1.orthodb.org/?query=3317172at4751	DNA replication licensing factor
+3322527at4751	Duplicated	JAVQLU010000034.1	81126	78076	-	896.4	797	https://v12-1.orthodb.org/?query=3322527at4751	Glucosidase I
+3322527at4751	Duplicated	JAVQLU010000024.1	32878	29822	-	891.8	797	https://v12-1.orthodb.org/?query=3322527at4751	Glucosidase I
+3323237at4751	Complete	JAVQLU010000047.1	117195	114934	-	271.1	346	https://v12-1.orthodb.org/?query=3323237at4751	Sulfite reductase
+3324068at4751	Missing
+3324678at4751	Complete	JAVQLU010000002.1	649069	648329	-	257.4	190	https://v12-1.orthodb.org/?query=3324678at4751	Vacuolar protein sorting-associated
+3329036at4751	Complete	JAVQLU010000015.1	350152	355784	+	479.6	417	https://v12-1.orthodb.org/?query=3329036at4751	cyclase-associated protein
+3331732at4751	Complete	JAVQLU010000043.1	59143	41649	-	1085.5	948	https://v12-1.orthodb.org/?query=3331732at4751	WD repeat protein
+3333647at4751	Complete	JAVQLU010000019.1	351548	350700	-	274.0	153	https://v12-1.orthodb.org/?query=3333647at4751	splicing factor 3b, subunit 4
+3334094at4751	Complete	JAVQLU010000054.1	146889	145904	-	229.5	251	https://v12-1.orthodb.org/?query=3334094at4751	exoribonuclease
+3337487at4751	Complete	JAVQLU010000004.1	231265	230017	-	130.9	150	https://v12-1.orthodb.org/?query=3337487at4751	Upf3
+3337834at4751	Complete	JAVQLU010000013.1	317007	320311	+	1027.2	762	https://v12-1.orthodb.org/?query=3337834at4751	Inositol hexakisphosphate
+3418189at4751	Complete	JAVQLU010000022.1	81509	82501	+	428.9	232	https://v12-1.orthodb.org/?query=3418189at4751	Succinate dehydrogenase 
+3418883at4751	Complete	JAVQLU010000013.1	482903	481028	-	205.1	139	https://v12-1.orthodb.org/?query=3418883at4751	cytochrome c oxidase assembly protein
+3419196at4751	Complete	JAVQLU010000010.1	205772	208516	+	273.7	272	https://v12-1.orthodb.org/?query=3419196at4751	UPF0160 protein
+3419473at4751	Complete	JAVQLU010000062.1	65268	64433	-	193.5	154	https://v12-1.orthodb.org/?query=3419473at4751	MOB kinase activator-like
+3421374at4751	Complete	JAVQLU010000006.1	552185	550966	-	403.0	266	https://v12-1.orthodb.org/?query=3421374at4751	GTP-binding protein
+3421455at4751	Complete	JAVQLU010000002.1	805464	804265	-	375.8	275	https://v12-1.orthodb.org/?query=3421455at4751	methyltransferase
+3422015at4751	Complete	JAVQLU010000003.1	859557	860986	+	506.1	304	https://v12-1.orthodb.org/?query=3422015at4751	Guanine nucleotide-binding subunit beta protein
+3422635at4751	Complete	JAVQLU010000037.1	196683	195916	-	236.7	156	https://v12-1.orthodb.org/?query=3422635at4751	trafficking protein particle complex subunit
+3422812at4751	Complete	JAVQLU010000009.1	128872	127901	-	377.9	250	https://v12-1.orthodb.org/?query=3422812at4751	F actin capping protein beta subunit
+3423259at4751	Missing
+3423694at4751	Complete	JAVQLU010000001.1	1295933	1297207	+	655.4	373	https://v12-1.orthodb.org/?query=3423694at4751	chorismate synthase
+3423845at4751	Missing
+3423848at4751	Complete	JAVQLU010000003.1	558752	550952	-	766.9	381	https://v12-1.orthodb.org/?query=3423848at4751	NADH:ubiquinone oxidoreductase
+3424733at4751	Complete	JAVQLU010000059.1	37476	38742	+	254.7	178	https://v12-1.orthodb.org/?query=3424733at4751	Rho GDP dissociation inhibitor
+3424971at4751	Complete	JAVQLU010000010.1	336688	335752	-	133.2	153	https://v12-1.orthodb.org/?query=3424971at4751	5'-AMP-activated protein kinase subunit beta
+3425713at4751	Complete	JAVQLU010000033.1	177928	178737	+	295.1	195	https://v12-1.orthodb.org/?query=3425713at4751	splicing factor 3a, subunit 2
+3425867at4751	Missing
+3426020at4751	Complete	JAVQLU010000006.1	145746	144634	-	416.5	246	https://v12-1.orthodb.org/?query=3426020at4751	proteasome
+3427053at4751	Complete	JAVQLU010000018.1	27576	26823	-	251.3	151	https://v12-1.orthodb.org/?query=3427053at4751	mitochondrial genome maintenance protein
+3427121at4751	Complete	JAVQLU010000042.1	140791	142053	+	440.3	341	https://v12-1.orthodb.org/?query=3427121at4751	semialdehyde dehydrogenase
+3427601at4751	Fragmented	JAVQLU010000043.1	186995	180447	-	126.4	85	https://v12-1.orthodb.org/?query=3427601at4751	Ribosomal protein
+3427739at4751	Complete	JAVQLU010000010.1	453966	452625	-	395.8	292	https://v12-1.orthodb.org/?query=3427739at4751	ARP2/3 complex
+3427916at4751	Complete	JAVQLU010000022.1	198472	199085	+	199.6	122	https://v12-1.orthodb.org/?query=3427916at4751	FeS_assembly_P domain-containing protein
+3427966at4751	Complete	JAVQLU010000016.1	303044	304566	+	482.7	328	https://v12-1.orthodb.org/?query=3427966at4751	Conidiophore development protein hymA
+3428153at4751	Duplicated	JAVQLU010000007.1	15273	15808	+	227.5	126	https://v12-1.orthodb.org/?query=3428153at4751	60S ribosomal protein
+3428153at4751	Duplicated	JAVQLU010000069.1	7848	7313	-	227.5	126	https://v12-1.orthodb.org/?query=3428153at4751	60S ribosomal protein
+3429162at4751	Missing
+3429366at4751	Complete	JAVQLU010000026.1	163393	164850	+	473.7	278	https://v12-1.orthodb.org/?query=3429366at4751	KAE1
+3430381at4751	Complete	JAVQLU010000001.1	622790	622243	-	227.9	115	https://v12-1.orthodb.org/?query=3430381at4751	Ribosomal protein
+3431125at4751	Complete	JAVQLU010000009.1	306908	299690	-	229.3	256	https://v12-1.orthodb.org/?query=3431125at4751	Leucine carboxyl methyltransferase
+3431880at4751	Missing
+3432715at4751	Missing
+3433055at4751	Complete	JAVQLU010000026.1	183744	188776	+	468.7	449	https://v12-1.orthodb.org/?query=3433055at4751	CDP diacylglycerol glycerol 3 phosphate 3 phosphatidyltransferase
+3433125at4751	Complete	JAVQLU010000028.1	261463	262342	+	356.3	292	https://v12-1.orthodb.org/?query=3433125at4751	PER1
+3433562at4751	Complete	JAVQLU010000050.1	128969	127550	-	247.9	221	https://v12-1.orthodb.org/?query=3433562at4751	Pre-mRNA-splicing factor
+3433607at4751	Complete	JAVQLU010000003.1	727079	727501	+	116.4	92	https://v12-1.orthodb.org/?query=3433607at4751	ER membrane
+3434331at4751	Complete	JAVQLU010000003.1	726501	725517	-	108.5	136	https://v12-1.orthodb.org/?query=3434331at4751	SNARE protein
+3434435at4751	Complete	JAVQLU010000006.1	382648	381604	-	169.1	192	https://v12-1.orthodb.org/?query=3434435at4751	nucleoporin
+3434483at4751	Complete	JAVQLU010000008.1	242621	237309	-	256.0	247	https://v12-1.orthodb.org/?query=3434483at4751	histidinol phosphatase
+3435197at4751	Complete	JAVQLU010000019.1	85756	86498	+	223.3	148	https://v12-1.orthodb.org/?query=3435197at4751	transport protein particle
+3435729at4751	Complete	JAVQLU010000039.1	142396	140039	-	470.1	339	https://v12-1.orthodb.org/?query=3435729at4751	Phenylalanyl-tRNA synthetase
+3436108at4751	Complete	JAVQLU010000002.1	484925	487274	+	703.8	549	https://v12-1.orthodb.org/?query=3436108at4751	Npl4
+3436212at4751	Complete	JAVQLU010000001.1	175801	172699	-	375.3	305	https://v12-1.orthodb.org/?query=3436212at4751	ornithine carbamoyltransferase
+3436264at4751	Missing
+3436356at4751	Complete	JAVQLU010000024.1	350480	347177	-	474.1	319	https://v12-1.orthodb.org/?query=3436356at4751	Delta-aminolevulinic acid dehydratase
+3436829at4751	Complete	JAVQLU010000055.1	128213	125743	-	716.0	641	https://v12-1.orthodb.org/?query=3436829at4751	ChAPs (Chs5p-Arf1p-binding proteins)
+3436906at4751	Complete	JAVQLU010000006.1	398421	396544	-	513.6	286	https://v12-1.orthodb.org/?query=3436906at4751	lipoyl synthase
+3438314at4751	Complete	JAVQLU010000015.1	390192	384020	-	269.3	206	https://v12-1.orthodb.org/?query=3438314at4751	mRNA turnover protein
+3438522at4751	Missing
+3438588at4751	Complete	JAVQLU010000021.1	169895	173032	+	194.6	151	https://v12-1.orthodb.org/?query=3438588at4751	arginine-tRNA-protein transferase
+3439897at4751	Fragmented	JAVQLU010000025.1	193718	194996	+	185.8	262	https://v12-1.orthodb.org/?query=3439897at4751	Cdc73
+3439946at4751	Complete	JAVQLU010000019.1	440511	438872	-	467.6	364	https://v12-1.orthodb.org/?query=3439946at4751	methyltransferase
+3440182at4751	Complete	JAVQLU010000019.1	451035	452075	+	442.7	286	https://v12-1.orthodb.org/?query=3440182at4751	Mitochondrial carrier
+3440381at4751	Complete	JAVQLU010000005.1	488616	488178	-	199.1	131	https://v12-1.orthodb.org/?query=3440381at4751	ribosomal protein
+3441678at4751	Complete	JAVQLU010000001.1	234733	233032	-	563.3	388	https://v12-1.orthodb.org/?query=3441678at4751	Argininosuccinate
+3441858at4751	Missing
+3442291at4751	Complete	JAVQLU010000014.1	233090	229458	-	273.1	275	https://v12-1.orthodb.org/?query=3442291at4751	porphobilinogen deaminase
+3442306at4751	Complete	JAVQLU010000001.1	572851	574244	+	601.4	345	https://v12-1.orthodb.org/?query=3442306at4751	acyl-CoA dehydrogenase
+3442373at4751	Complete	JAVQLU010000035.1	58498	56715	-	256.6	315	https://v12-1.orthodb.org/?query=3442373at4751	actin
+3442488at4751	Complete	JAVQLU010000003.1	319266	307903	-	232.6	180	https://v12-1.orthodb.org/?query=3442488at4751	Kinase
+3442714at4751	Complete	JAVQLU010000002.1	593664	592848	-	231.7	166	https://v12-1.orthodb.org/?query=3442714at4751	pre-mRNA-splicing factor
+3443183at4751	Fragmented	JAVQLU010000043.1	174368	175454	+	338.5	286	https://v12-1.orthodb.org/?query=3443183at4751	nitrogen permease regulator
+3443896at4751	Complete	JAVQLU010000025.1	171037	180471	+	655.0	524	https://v12-1.orthodb.org/?query=3443896at4751	dihydrouridine synthase
+3444009at4751	Complete	JAVQLU010000041.1	143884	134245	-	200.1	172	https://v12-1.orthodb.org/?query=3444009at4751	FAD synthase
+3444654at4751	Fragmented	JAVQLU010000040.1	154889	162972	+	680.2	941	https://v12-1.orthodb.org/?query=3444654at4751	Rav1p_C domain-containing protein
+3444909at4751	Complete	JAVQLU010000005.1	203443	204782	+	380.6	277	https://v12-1.orthodb.org/?query=3444909at4751	carrier protein
+3445003at4751	Missing
+3445007at4751	Complete	JAVQLU010000003.1	576389	573268	-	215.7	135	https://v12-1.orthodb.org/?query=3445007at4751	ribosomal protein
+3445447at4751	Complete	JAVQLU010000009.1	411524	412855	+	231.3	242	https://v12-1.orthodb.org/?query=3445447at4751	Oligosaccharyl transferase subunit
+3445454at4751	Complete	JAVQLU010000033.1	199191	197405	-	330.2	285	https://v12-1.orthodb.org/?query=3445454at4751	methyltransferase
+3446109at4751	Complete	JAVQLU010000005.1	26884	28523	+	363.1	317	https://v12-1.orthodb.org/?query=3446109at4751	Phosphomevalonate kinase
+3446158at4751	Complete	JAVQLU010000006.1	185726	182847	-	821.0	662	https://v12-1.orthodb.org/?query=3446158at4751	ubiquitin-like modifier-activating enzyme
+3446473at4751	Complete	JAVQLU010000033.1	237751	236983	-	117.2	187	https://v12-1.orthodb.org/?query=3446473at4751	FRG1
+3446654at4751	Complete	JAVQLU010000050.1	11191	21664	+	524.3	340	https://v12-1.orthodb.org/?query=3446654at4751	Transcriptional corepressor
+3447036at4751	Complete	JAVQLU010000001.1	794113	787479	-	334.1	179	https://v12-1.orthodb.org/?query=3447036at4751	Ubiquinol-cytochrome c reductase, iron-sulfur subunit
+3447994at4751	Fragmented	JAVQLU010000016.1	293088	294990	+	253.4	453	https://v12-1.orthodb.org/?query=3447994at4751	cap binding
+3448007at4751	Complete	JAVQLU010000004.1	329918	325497	-	806.6	635	https://v12-1.orthodb.org/?query=3448007at4751	gtpase activating protein
+3448036at4751	Complete	JAVQLU010000004.1	225652	227296	+	568.6	422	https://v12-1.orthodb.org/?query=3448036at4751	Folic acid synthesis protein
+3448058at4751	Complete	JAVQLU010000024.1	270924	272031	+	318.4	249	https://v12-1.orthodb.org/?query=3448058at4751	Pantoate-beta-alanine ligase
+3448533at4751	Complete	JAVQLU010000007.1	466808	452654	-	434.3	343	https://v12-1.orthodb.org/?query=3448533at4751	lariat debranching enzyme
+3448749at4751	Complete	JAVQLU010000056.1	89064	92933	+	775.6	774	https://v12-1.orthodb.org/?query=3448749at4751	protein
+3448888at4751	Missing
+3449337at4751	Complete	JAVQLU010000008.1	207776	197960	-	331.6	447	https://v12-1.orthodb.org/?query=3449337at4751	GPI transamidase
+3449341at4751	Missing
+3449423at4751	Complete	JAVQLU010000028.1	20138	17928	-	428.7	397	https://v12-1.orthodb.org/?query=3449423at4751	WD repeat-containing protein
+3449663at4751	Complete	JAVQLU010000058.1	68491	66010	-	446.7	495	https://v12-1.orthodb.org/?query=3449663at4751	Pseudouridine synthase
+3449898at4751	Complete	JAVQLU010000001.1	624084	629555	+	779.8	467	https://v12-1.orthodb.org/?query=3449898at4751	phosphatase 2a
+3449928at4751	Complete	JAVQLU010000013.1	286610	289494	+	279.8	322	https://v12-1.orthodb.org/?query=3449928at4751	wd repeat protein
+3449993at4751	Complete	JAVQLU010000019.1	356788	357864	+	472.0	253	https://v12-1.orthodb.org/?query=3449993at4751	ribosome biogenesis protein
+3450478at4751	Complete	JAVQLU010000024.1	162320	161762	-	234.3	140	https://v12-1.orthodb.org/?query=3450478at4751	Nuclear cap-binding protein subunit 2
+3450996at4751	Duplicated	JAVQLU010000012.1	177246	176023	-	230.4	318	https://v12-1.orthodb.org/?query=3450996at4751	Dehydrogenase
+3450996at4751	Duplicated	JAVQLU010000012.1	177791	178928	+	205.8	318	https://v12-1.orthodb.org/?query=3450996at4751	Dehydrogenase
+3451209at4751	Complete	JAVQLU010000047.1	122043	123057	+	287.1	227	https://v12-1.orthodb.org/?query=3451209at4751	abc transporter
+3451477at4751	Missing
+3451854at4751	Complete	JAVQLU010000016.1	332826	331945	-	280.6	182	https://v12-1.orthodb.org/?query=3451854at4751	Vacuolar protein
+3451918at4751	Missing
+3452134at4751	Complete	JAVQLU010000001.1	1382213	1383221	+	484.6	299	https://v12-1.orthodb.org/?query=3452134at4751	60s Acidic ribosomal protein
+3452526at4751	Complete	JAVQLU010000032.1	77309	73004	-	106.8	66	https://v12-1.orthodb.org/?query=3452526at4751	succinate dehydrogenase assembly factor
+3452589at4751	Complete	JAVQLU010000059.1	68443	67171	-	323.7	287	https://v12-1.orthodb.org/?query=3452589at4751	Translation initiation factor
+3452679at4751	Missing
+3452739at4751	Complete	JAVQLU010000022.1	334145	334855	+	168.1	138	https://v12-1.orthodb.org/?query=3452739at4751	DNA repair protein
+3453377at4751	Complete	JAVQLU010000011.1	411777	403392	-	326.0	441	https://v12-1.orthodb.org/?query=3453377at4751	oligomeric golgi complex subunit 3
+3453453at4751	Complete	JAVQLU010000003.1	681074	680625	-	129.7	94	https://v12-1.orthodb.org/?query=3453453at4751	NADH-ubiquinone oxidoreductase
+3453803at4751	Complete	JAVQLU010000033.1	123264	111505	-	1494.6	1173	https://v12-1.orthodb.org/?query=3453803at4751	Smc2
+3453897at4751	Complete	JAVQLU010000027.1	286095	284076	-	1021.6	578	https://v12-1.orthodb.org/?query=3453897at4751	Bifunctional purine biosynthesis protein
+3454445at4751	Complete	JAVQLU010000002.1	482573	482005	-	208.5	120	https://v12-1.orthodb.org/?query=3454445at4751	60s ribosomal protein
+3454496at4751	Missing
+3454592at4751	Complete	JAVQLU010000016.1	386327	389100	+	48.4	89	https://v12-1.orthodb.org/?query=3454592at4751	DUF833 domain-containing protein
+3454704at4751	Complete	JAVQLU010000002.1	75190	67980	-	657.2	1095	https://v12-1.orthodb.org/?query=3454704at4751	u3 small nucleolar rna-associated protein
+3455610at4751	Complete	JAVQLU010000026.1	196043	194251	-	432.1	318	https://v12-1.orthodb.org/?query=3455610at4751	V-ATPase subunit C
+3456028at4751	Complete	JAVQLU010000012.1	36372	37127	+	293.2	190	https://v12-1.orthodb.org/?query=3456028at4751	Imidazoleglycerol-phosphate deHydratase
+3456055at4751	Complete	JAVQLU010000028.1	188930	186877	-	908.4	508	https://v12-1.orthodb.org/?query=3456055at4751	GMP synthase 
+3456310at4751	Complete	JAVQLU010000003.1	118613	122289	+	1678.8	1032	https://v12-1.orthodb.org/?query=3456310at4751	DNA-directed RNA polymerase
+3456420at4751	Complete	JAVQLU010000013.1	402921	402395	-	140.4	84	https://v12-1.orthodb.org/?query=3456420at4751	RNA-binding protein
+3456610at4751	Complete	JAVQLU010000007.1	153140	153867	+	203.9	143	https://v12-1.orthodb.org/?query=3456610at4751	HAM1
+3456658at4751	Complete	JAVQLU010000017.1	216102	222430	+	203.6	170	https://v12-1.orthodb.org/?query=3456658at4751	6, 7-dimethyl-8-ribityllumazine synthase
+3457927at4751	Complete	JAVQLU010000039.1	150843	150265	-	113.7	108	https://v12-1.orthodb.org/?query=3457927at4751	V-type ATPase, G subunit
+3458008at4751	Complete	JAVQLU010000007.1	375556	374803	-	382.5	236	https://v12-1.orthodb.org/?query=3458008at4751	ATPase
+3458075at4751	Complete	JAVQLU010000037.1	189760	190977	+	348.4	285	https://v12-1.orthodb.org/?query=3458075at4751	initiation factor
+3458254at4751	Missing
+3458275at4751	Missing
+3458354at4751	Complete	JAVQLU010000058.1	9291	15009	+	1461.2	1483	https://v12-1.orthodb.org/?query=3458354at4751	UDP-glucose,glycoprotein glucosyltransferase
+3458406at4751	Complete	JAVQLU010000010.1	346856	348938	+	226.2	215	https://v12-1.orthodb.org/?query=3458406at4751	ribosomal protein
+3458458at4751	Complete	JAVQLU010000005.1	262106	262959	+	175.9	162	https://v12-1.orthodb.org/?query=3458458at4751	kinase
+3458505at4751	Complete	JAVQLU010000019.1	473481	465823	-	711.9	862	https://v12-1.orthodb.org/?query=3458505at4751	exocyst complex component
+3458650at4751	Complete	JAVQLU010000002.1	89736	92286	+	378.4	453	https://v12-1.orthodb.org/?query=3458650at4751	Vacuolar protein
+3458829at4751	Complete	JAVQLU010000002.1	227507	228371	+	435.7	276	https://v12-1.orthodb.org/?query=3458829at4751	ATP phosphoribosyltransferase
+3458896at4751	Complete	JAVQLU010000019.1	263667	255794	-	273.0	278	https://v12-1.orthodb.org/?query=3458896at4751	Beta subunit
+3458954at4751	Complete	JAVQLU010000009.1	394634	399256	+	442.6	363	https://v12-1.orthodb.org/?query=3458954at4751	Anthranilate phosphoribosyltransferase
+3459418at4751	Missing
+3459525at4751	Fragmented	JAVQLU010000022.1	63010	61555	-	157.7	235	https://v12-1.orthodb.org/?query=3459525at4751	RNA polymerase A
+3459546at4751	Missing
+3459611at4751	Complete	JAVQLU010000007.1	392737	401676	+	745.1	504	https://v12-1.orthodb.org/?query=3459611at4751	U3 small nucleolar RNA-associated protein
+3459668at4751	Complete	JAVQLU010000019.1	215443	214593	-	192.4	184	https://v12-1.orthodb.org/?query=3459668at4751	u3 small nucleolar RNA-associated protein
+3459818at4751	Complete	JAVQLU010000008.1	526123	527454	+	613.9	338	https://v12-1.orthodb.org/?query=3459818at4751	PYRUVATE DEHYDROGENASE E1 COMPONENT BETA SUBUNIT
+3459831at4751	Complete	JAVQLU010000023.1	215195	220742	+	838.7	684	https://v12-1.orthodb.org/?query=3459831at4751	n-acetyl-gamma-glutamyl-phosphate reductase
+3459834at4751	Complete	JAVQLU010000002.1	426106	425451	-	168.9	135	https://v12-1.orthodb.org/?query=3459834at4751	histone chaperone
+3459837at4751	Complete	JAVQLU010000027.1	198790	188346	-	586.7	938	https://v12-1.orthodb.org/?query=3459837at4751	Structural maintenance of
+3460273at4751	Complete	JAVQLU010000035.1	237810	238952	+	485.6	277	https://v12-1.orthodb.org/?query=3460273at4751	Proteasome regulatory subunit
+3460362at4751	Fragmented	JAVQLU010000020.1	182276	173074	-	816.1	1199	https://v12-1.orthodb.org/?query=3460362at4751	dopey
+3460547at4751	Fragmented	JAVQLU010000001.1	602467	598376	-	483.5	668	https://v12-1.orthodb.org/?query=3460547at4751	RIC1
+3460564at4751	Complete	JAVQLU010000048.1	66857	66346	-	180.9	110	https://v12-1.orthodb.org/?query=3460564at4751	60s ribosomal protein
+3460578at4751	Complete	JAVQLU010000003.1	243418	242761	-	254.4	195	https://v12-1.orthodb.org/?query=3460578at4751	Phosphoribosyltransferase
+3460748at4751	Complete	JAVQLU010000011.1	438571	430731	-	175.0	153	https://v12-1.orthodb.org/?query=3460748at4751	rRNA processing protein
+3460852at4751	Missing
+3460874at4751	Complete	JAVQLU010000021.1	122289	122656	+	154.8	79	https://v12-1.orthodb.org/?query=3460874at4751	RNA polymerases I
+3460986at4751	Complete	JAVQLU010000014.1	216967	217435	+	142.4	107	https://v12-1.orthodb.org/?query=3460986at4751	Dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit
+3461242at4751	Complete	JAVQLU010000021.1	293052	301158	+	492.3	555	https://v12-1.orthodb.org/?query=3461242at4751	F-box
+3461567at4751	Complete	JAVQLU010000046.1	102279	104042	+	493.7	431	https://v12-1.orthodb.org/?query=3461567at4751	tyrosine---tRNA ligase
+3461612at4751	Fragmented	JAVQLU010000028.1	23538	21587	-	530.3	546	https://v12-1.orthodb.org/?query=3461612at4751	ER membrane protein complex subunit 1
+3461633at4751	Complete	JAVQLU010000013.1	347323	346129	-	308.0	261	https://v12-1.orthodb.org/?query=3461633at4751	Methyltransferase
+3461750at4751	Missing
+3461916at4751	Complete	JAVQLU010000022.1	53393	49262	-	1031.4	1242	https://v12-1.orthodb.org/?query=3461916at4751	ribosomal RNA-processing protein
+3462240at4751	Complete	JAVQLU010000055.1	34411	35367	+	245.4	215	https://v12-1.orthodb.org/?query=3462240at4751	Nuclease
+3462595at4751	Complete	JAVQLU010000033.1	67668	62700	-	568.6	594	https://v12-1.orthodb.org/?query=3462595at4751	spindle pole body component
+3462735at4751	Missing
+3462868at4751	Missing
+3463135at4751	Complete	JAVQLU010000015.1	132841	133168	+	136.1	100	https://v12-1.orthodb.org/?query=3463135at4751	translation initiation factor
+3463185at4751	Complete	JAVQLU010000017.1	400623	391671	-	274.1	194	https://v12-1.orthodb.org/?query=3463185at4751	transporter
+3463964at4751	Complete	JAVQLU010000016.1	65236	65954	+	193.4	154	https://v12-1.orthodb.org/?query=3463964at4751	grpE
+3464052at4751	Fragmented	JAVQLU010000046.1	76099	81727	+	535.4	726	https://v12-1.orthodb.org/?query=3464052at4751	Trafficking protein particle complex subunit
+3464484at4751	Complete	JAVQLU010000016.1	367116	355800	-	660.6	543	https://v12-1.orthodb.org/?query=3464484at4751	exonuclease
+3464756at4751	Complete	JAVQLU010000003.1	393815	392454	-	248.3	279	https://v12-1.orthodb.org/?query=3464756at4751	TPR domain-containing protein
+3464805at4751	Complete	JAVQLU010000003.1	219138	217340	-	790.3	496	https://v12-1.orthodb.org/?query=3464805at4751	electron transfer flavoprotein-ubiquinone oxidoreductase
+3464813at4751	Missing
+3465039at4751	Complete	JAVQLU010000028.1	41985	43065	+	228.7	181	https://v12-1.orthodb.org/?query=3465039at4751	Coiled-coil domain-containing protein
+3465065at4751	Complete	JAVQLU010000001.1	1190436	1180948	-	217.5	294	https://v12-1.orthodb.org/?query=3465065at4751	Pantetheine-phosphate adenylyltransferase
+3465142at4751	Complete	JAVQLU010000001.1	811642	810211	-	141.0	255	https://v12-1.orthodb.org/?query=3465142at4751	Ribosome biogenesis protein
+3465147at4751	Complete	JAVQLU010000020.1	154824	157518	+	351.2	502	https://v12-1.orthodb.org/?query=3465147at4751	SART-1 protein
+3465326at4751	Complete	JAVQLU010000027.1	316391	318439	+	254.6	344	https://v12-1.orthodb.org/?query=3465326at4751	DNA polymerase
+3465794at4751	Fragmented	JAVQLU010000024.1	43724	41402	-	247.1	294	https://v12-1.orthodb.org/?query=3465794at4751	RNA-binding
+3466011at4751	Complete	JAVQLU010000026.1	115843	107880	-	504.5	472	https://v12-1.orthodb.org/?query=3466011at4751	u3 small nucleolar rna-associated protein
+3466060at4751	Complete	JAVQLU010000003.1	239549	243680	+	588.0	633	https://v12-1.orthodb.org/?query=3466060at4751	MesA protein
+3466272at4751	Complete	JAVQLU010000007.1	374621	372253	-	816.8	678	https://v12-1.orthodb.org/?query=3466272at4751	Eukaryotic translation initiation factor
+3466280at4751	Complete	JAVQLU010000006.1	367658	369366	+	606.0	395	https://v12-1.orthodb.org/?query=3466280at4751	Signalosome subunit 2
+3466340at4751	Complete	JAVQLU010000009.1	472096	471489	-	170.4	111	https://v12-1.orthodb.org/?query=3466340at4751	subunit F of V-type ATPase
+3466372at4751	Complete	JAVQLU010000037.1	192523	193293	+	88.4	133	https://v12-1.orthodb.org/?query=3466372at4751	mitochondrial ribosomal protein
+3466538at4751	Complete	JAVQLU010000005.1	154741	153281	-	463.5	267	https://v12-1.orthodb.org/?query=3466538at4751	GPI transamidase
+3466615at4751	Complete	JAVQLU010000062.1	35517	35792	+	103.3	58	https://v12-1.orthodb.org/?query=3466615at4751	diphthamide biosynthesis protein
+3466637at4751	Complete	JAVQLU010000009.1	460952	468042	+	153.7	111	https://v12-1.orthodb.org/?query=3466637at4751	DNA-directed RNA polymerase I
+3466765at4751	Complete	JAVQLU010000001.1	801206	802405	+	276.8	222	https://v12-1.orthodb.org/?query=3466765at4751	protein phosphatase methylesterase
+3466794at4751	Missing
+3466916at4751	Complete	JAVQLU010000022.1	129288	126941	-	394.3	568	https://v12-1.orthodb.org/?query=3466916at4751	casp
+3467000at4751	Complete	JAVQLU010000051.1	18190	21537	+	456.8	516	https://v12-1.orthodb.org/?query=3467000at4751	Armadillo
+3467231at4751	Complete	JAVQLU010000054.1	122307	127639	+	1607.2	900	https://v12-1.orthodb.org/?query=3467231at4751	tetrahydrofolate synthase
+3467243at4751	Complete	JAVQLU010000006.1	292429	283034	-	306.2	406	https://v12-1.orthodb.org/?query=3467243at4751	exocyst complex component
+3467445at4751	Fragmented	JAVQLU010000002.1	551097	554536	+	310.7	754	https://v12-1.orthodb.org/?query=3467445at4751	Transport protein
+3467459at4751	Missing
+3467514at4751	Missing
+3467582at4751	Complete	JAVQLU010000035.1	249963	251305	+	749.3	391	https://v12-1.orthodb.org/?query=3467582at4751	Elongation factor
+3467587at4751	Complete	JAVQLU010000051.1	17759	8518	-	470.8	477	https://v12-1.orthodb.org/?query=3467587at4751	acetyltransferase
+3467626at4751	Complete	JAVQLU010000015.1	116020	118721	+	729.0	719	https://v12-1.orthodb.org/?query=3467626at4751	AP-3 complex subunit delta
+3467923at4751	Missing
+3468237at4751	Missing
+3468362at4751	Complete	JAVQLU010000019.1	211167	202337	-	240.9	265	https://v12-1.orthodb.org/?query=3468362at4751	Cell division cycle protein
+3468493at4751	Complete	JAVQLU010000005.1	551408	554019	+	338.9	498	https://v12-1.orthodb.org/?query=3468493at4751	Exocyst complex EXO70
+3468662at4751	Complete	JAVQLU010000045.1	41259	43129	+	620.9	427	https://v12-1.orthodb.org/?query=3468662at4751	U4/U6.U5 tri-snRNP-associated protein
+3468692at4751	Complete	JAVQLU010000017.1	306402	312120	+	288.5	222	https://v12-1.orthodb.org/?query=3468692at4751	GDT1
+3468770at4751	Complete	JAVQLU010000001.1	556934	555512	-	198.9	248	https://v12-1.orthodb.org/?query=3468770at4751	WD repeat-containing protein
+3468795at4751	Complete	JAVQLU010000018.1	330010	325752	-	614.8	684	https://v12-1.orthodb.org/?query=3468795at4751	vacuolar protein sorting-associated protein
+3468841at4751	Complete	JAVQLU010000006.1	260468	261330	+	263.5	192	https://v12-1.orthodb.org/?query=3468841at4751	atp synthase
+3468918at4751	Complete	JAVQLU010000003.1	913545	912207	-	425.5	341	https://v12-1.orthodb.org/?query=3468918at4751	Mitochondrial processing peptidase alpha subunit
+3469091at4751	Complete	JAVQLU010000007.1	544760	545850	+	256.3	216	https://v12-1.orthodb.org/?query=3469091at4751	membrane protein
+3469538at4751	Complete	JAVQLU010000004.1	100058	101577	+	610.2	433	https://v12-1.orthodb.org/?query=3469538at4751	wd repeat protein
+3469547at4751	Complete	JAVQLU010000026.1	230898	232776	+	359.3	244	https://v12-1.orthodb.org/?query=3469547at4751	3-methyl-2-oxobutanoate hydroxymethyltransferase
+3469778at4751	Missing
+3470025at4751	Complete	JAVQLU010000030.1	52920	56022	+	540.1	550	https://v12-1.orthodb.org/?query=3470025at4751	ribosome biogenesis protein
+3470094at4751	Complete	JAVQLU010000018.1	193190	195324	+	455.1	410	https://v12-1.orthodb.org/?query=3470094at4751	Coatomer subunit delta
+3470174at4751	Complete	JAVQLU010000002.1	736091	734675	-	540.5	311	https://v12-1.orthodb.org/?query=3470174at4751	ATPase
+3470295at4751	Complete	JAVQLU010000006.1	106246	107204	+	189.8	192	https://v12-1.orthodb.org/?query=3470295at4751	cut9 interacting protein
+3470397at4751	Missing
+3470444at4751	Complete	JAVQLU010000003.1	650351	629012	-	789.2	689	https://v12-1.orthodb.org/?query=3470444at4751	Vac14
+3470484at4751	Complete	JAVQLU010000037.1	179819	181087	+	476.8	356	https://v12-1.orthodb.org/?query=3470484at4751	Histidinol-phosphate aminotransferase
+3470561at4751	Complete	JAVQLU010000013.1	277113	278787	+	764.5	413	https://v12-1.orthodb.org/?query=3470561at4751	Eukaryotic release factor 1
+3470904at4751	Complete	JAVQLU010000046.1	67287	68516	+	167.6	213	https://v12-1.orthodb.org/?query=3470904at4751	ubiquitin-protein ligase E3
+3471217at4751	Complete	JAVQLU010000002.1	782134	780193	-	553.8	478	https://v12-1.orthodb.org/?query=3471217at4751	u3 small nucleolar rna-associated protein
+3471362at4751	Complete	JAVQLU010000001.1	141034	142253	+	164.9	219	https://v12-1.orthodb.org/?query=3471362at4751	RNA polymerase II transcription factor B subunit
+3471485at4751	Complete	JAVQLU010000010.1	175513	169928	-	517.2	493	https://v12-1.orthodb.org/?query=3471485at4751	ubiquitin
+3471660at4751	Complete	JAVQLU010000019.1	120448	117657	-	669.6	552	https://v12-1.orthodb.org/?query=3471660at4751	Ubiquitin carboxyl-terminal hydrolase
+3471771at4751	Complete	JAVQLU010000026.1	76246	81586	+	1089.1	1298	https://v12-1.orthodb.org/?query=3471771at4751	Guanine nucleotide exchange factor
+3471806at4751	Complete	JAVQLU010000028.1	207259	208190	+	188.1	132	https://v12-1.orthodb.org/?query=3471806at4751	Ubiquitin fusion degradation protein
+3471928at4751	Complete	JAVQLU010000022.1	183883	188957	+	280.9	253	https://v12-1.orthodb.org/?query=3471928at4751	20S-pre-rRNA D-site endonuclease
+3472063at4751	Complete	JAVQLU010000017.1	108472	105842	-	277.3	325	https://v12-1.orthodb.org/?query=3472063at4751	RSM22
+3472301at4751	Missing
+3472378at4751	Complete	JAVQLU010000011.1	306246	304006	-	142.6	98	https://v12-1.orthodb.org/?query=3472378at4751	Mitochondrial intermembrane space import and assembly protein
+3472390at4751	Complete	JAVQLU010000004.1	303477	302794	-	99.7	135	https://v12-1.orthodb.org/?query=3472390at4751	Mog1
+3472520at4751	Complete	JAVQLU010000005.1	301549	303428	+	620.3	475	https://v12-1.orthodb.org/?query=3472520at4751	Prp4
+3472789at4751	Complete	JAVQLU010000017.1	206177	205768	-	127.7	81	https://v12-1.orthodb.org/?query=3472789at4751	ribosomal protein
+3472827at4751	Complete	JAVQLU010000001.1	163285	158769	-	550.6	632	https://v12-1.orthodb.org/?query=3472827at4751	G-patch domain-containing protein
+3472861at4751	Complete	JAVQLU010000018.1	399074	403976	+	359.4	823	https://v12-1.orthodb.org/?query=3472861at4751	vacuolar protein sorting-associated protein
+3472996at4751	Complete	JAVQLU010000005.1	372779	378094	+	375.3	343	https://v12-1.orthodb.org/?query=3472996at4751	transcription factor
+3473148at4751	Duplicated	JAVQLU010000025.1	118961	120406	+	196.8	285	https://v12-1.orthodb.org/?query=3473148at4751	AP-3 complex subunit mu
+3473148at4751	Duplicated	JAVQLU010000009.1	320307	322020	+	175.5	277	https://v12-1.orthodb.org/?query=3473148at4751	AP-3 complex subunit mu
+3473290at4751	Complete	JAVQLU010000007.1	457827	466629	+	391.5	274	https://v12-1.orthodb.org/?query=3473290at4751	Methylthioadenosine phosphorylase
+3473385at4751	Complete	JAVQLU010000039.1	128036	124088	-	1438.4	1011	https://v12-1.orthodb.org/?query=3473385at4751	Ribosome biogenesis protein
+3473690at4751	Complete	JAVQLU010000025.1	346744	346148	-	114.2	81	https://v12-1.orthodb.org/?query=3473690at4751	iron-sulfur cluster assembly protein
+3473728at4751	Complete	JAVQLU010000045.1	167562	161798	-	559.6	403	https://v12-1.orthodb.org/?query=3473728at4751	nuclear elongation and deformation 1 protein
+3473837at4751	Complete	JAVQLU010000006.1	412838	414735	+	291.8	265	https://v12-1.orthodb.org/?query=3473837at4751	splicing factor U2AF
+3473875at4751	Complete	JAVQLU010000006.1	514846	516469	+	300.0	276	https://v12-1.orthodb.org/?query=3473875at4751	UBX domain-containing protein
+3473906at4751	Complete	JAVQLU010000025.1	317372	315648	-	1052.7	520	https://v12-1.orthodb.org/?query=3473906at4751	elongator complex
+3474018at4751	Fragmented	JAVQLU010000009.1	458066	455959	-	301.7	352	https://v12-1.orthodb.org/?query=3474018at4751	histone transcription regulator
+3474276at4751	Fragmented	JAVQLU010000015.1	252709	253973	+	235.2	297	https://v12-1.orthodb.org/?query=3474276at4751	UBX domain-containing protein
+3474378at4751	Fragmented	JAVQLU010000006.1	108404	108773	+	78.7	72	https://v12-1.orthodb.org/?query=3474378at4751	tubulin-specific chaperone a
+3474582at4751	Complete	JAVQLU010000014.1	223581	232084	+	645.1	517	https://v12-1.orthodb.org/?query=3474582at4751	WD repeat-containing protein
+3474703at4751	Fragmented	JAVQLU010000001.1	1360709	1359663	-	111.5	164	https://v12-1.orthodb.org/?query=3474703at4751	Autophagy protein
+3474790at4751	Complete	JAVQLU010000013.1	514641	504734	-	363.7	326	https://v12-1.orthodb.org/?query=3474790at4751	protein
+3474889at4751	Complete	JAVQLU010000001.1	898933	898487	-	135.5	93	https://v12-1.orthodb.org/?query=3474889at4751	iron sulfur assembly protein
+3475024at4751	Complete	JAVQLU010000033.1	172576	173379	+	385.7	227	https://v12-1.orthodb.org/?query=3475024at4751	ribosomal protein
+3475190at4751	Fragmented	JAVQLU010000006.1	301900	295075	-	566.8	795	https://v12-1.orthodb.org/?query=3475190at4751	cohesin
+3475246at4751	Complete	JAVQLU010000016.1	58166	61721	+	633.6	547	https://v12-1.orthodb.org/?query=3475246at4751	transporter
+3475403at4751	Complete	JAVQLU010000039.1	188122	184726	-	782.3	729	https://v12-1.orthodb.org/?query=3475403at4751	BRO1
+3475447at4751	Missing
+3475694at4751	Complete	JAVQLU010000014.1	268997	268455	-	100.6	68	https://v12-1.orthodb.org/?query=3475694at4751	programmed cell death protein
+3475862at4751	Complete	JAVQLU010000002.1	187894	189283	+	380.5	298	https://v12-1.orthodb.org/?query=3475862at4751	protein MEMO1
+3476081at4751	Complete	JAVQLU010000007.1	300948	302150	+	207.2	181	https://v12-1.orthodb.org/?query=3476081at4751	tryptophanyl-trna synthetase
+3476115at4751	Complete	JAVQLU010000016.1	304740	306505	+	352.8	393	https://v12-1.orthodb.org/?query=3476115at4751	Pig-U
+3476271at4751	Complete	JAVQLU010000006.1	314864	323411	+	860.7	1021	https://v12-1.orthodb.org/?query=3476271at4751	rapamycin-insensitive companion of mTOR
+3476375at4751	Complete	JAVQLU010000025.1	182253	185932	+	561.5	734	https://v12-1.orthodb.org/?query=3476375at4751	exportin
+3476380at4751	Complete	JAVQLU010000005.1	194484	212853	+	190.2	167	https://v12-1.orthodb.org/?query=3476380at4751	Nucleolar protein
+3476409at4751	Complete	JAVQLU010000040.1	66888	60278	-	674.0	449	https://v12-1.orthodb.org/?query=3476409at4751	proteasome regulatory subunit
+3476442at4751	Complete	JAVQLU010000054.1	61580	57906	-	762.6	943	https://v12-1.orthodb.org/?query=3476442at4751	importin
+3476456at4751	Missing
+3476513at4751	Fragmented	JAVQLU010000009.1	403639	400104	-	307.6	563	https://v12-1.orthodb.org/?query=3476513at4751	dna polymerase
+3476525at4751	Complete	JAVQLU010000011.1	268765	266687	-	633.2	483	https://v12-1.orthodb.org/?query=3476525at4751	Protein arginine n-methyltransferase
+3476863at4751	Complete	JAVQLU010000019.1	39780	40619	+	268.1	197	https://v12-1.orthodb.org/?query=3476863at4751	GTP cyclohydrolase
+3477111at4751	Complete	JAVQLU010000027.1	308055	305840	-	423.6	352	https://v12-1.orthodb.org/?query=3477111at4751	hormone-sensitive lipase
+3477244at4751	Complete	JAVQLU010000017.1	267093	266410	-	265.7	174	https://v12-1.orthodb.org/?query=3477244at4751	Yju2
+3477299at4751	Missing
+3477334at4751	Complete	JAVQLU010000016.1	162508	163648	+	465.4	283	https://v12-1.orthodb.org/?query=3477334at4751	protein kinase
+3477501at4751	Complete	JAVQLU010000010.1	472432	473498	+	214.9	133	https://v12-1.orthodb.org/?query=3477501at4751	60S ribosomal protein
+3477552at4751	Complete	JAVQLU010000021.1	302302	301273	-	162.1	164	https://v12-1.orthodb.org/?query=3477552at4751	transporter
+3477629at4751	Complete	JAVQLU010000015.1	468044	455747	-	713.5	486	https://v12-1.orthodb.org/?query=3477629at4751	spindle pole body
+3477896at4751	Complete	JAVQLU010000035.1	240949	239053	-	315.0	439	https://v12-1.orthodb.org/?query=3477896at4751	rna polymerase iii subunit
+3478401at4751	Complete	JAVQLU010000001.1	1015859	1019666	+	540.9	705	https://v12-1.orthodb.org/?query=3478401at4751	Exocyst complex component
+3478684at4751	Complete	JAVQLU010000018.1	171454	172756	+	353.4	330	https://v12-1.orthodb.org/?query=3478684at4751	GTPase activating protein
+3478817at4751	Complete	JAVQLU010000002.1	720125	714881	-	328.5	298	https://v12-1.orthodb.org/?query=3478817at4751	transferase
+3478826at4751	Complete	JAVQLU010000015.1	132547	142845	+	257.3	145	https://v12-1.orthodb.org/?query=3478826at4751	Iron sulfur cluster assembly protein
+3478836at4751	Complete	JAVQLU010000002.1	165045	165977	+	231.5	162	https://v12-1.orthodb.org/?query=3478836at4751	Charged multivesicular body protein
+3478881at4751	Complete	JAVQLU010000031.1	118216	116528	-	349.1	362	https://v12-1.orthodb.org/?query=3478881at4751	tRNA (adenine-n -)-methyltransferase non-catalytic subunit
+3478907at4751	Complete	JAVQLU010000048.1	34813	38441	+	362.7	516	https://v12-1.orthodb.org/?query=3478907at4751	pheromone-dependent cell cycle arrest protein Far11
+3479070at4751	Complete	JAVQLU010000010.1	257239	257935	+	310.3	164	https://v12-1.orthodb.org/?query=3479070at4751	60S ribosomal protein
+3479086at4751	Complete	JAVQLU010000037.1	10673	1068	-	858.5	988	https://v12-1.orthodb.org/?query=3479086at4751	kinase
+3479150at4751	Complete	JAVQLU010000042.1	157504	158002	+	153.5	116	https://v12-1.orthodb.org/?query=3479150at4751	acyl carrier protein
+3479210at4751	Complete	JAVQLU010000004.1	332354	334271	+	469.2	591	https://v12-1.orthodb.org/?query=3479210at4751	Actin-related protein
+3479320at4751	Complete	JAVQLU010000037.1	76930	84195	+	709.8	511	https://v12-1.orthodb.org/?query=3479320at4751	Glutaminyl-tRNA synthetase
+3479467at4751	Complete	JAVQLU010000003.1	832016	832509	+	138.4	97	https://v12-1.orthodb.org/?query=3479467at4751	Prefoldin
+3479511at4751	Complete	JAVQLU010000007.1	331279	329124	-	800.8	449	https://v12-1.orthodb.org/?query=3479511at4751	Adenylosuccinate lyase
+3479683at4751	Complete	JAVQLU010000005.1	69359	81799	+	515.4	555	https://v12-1.orthodb.org/?query=3479683at4751	DNA repair protein
+3479709at4751	Complete	JAVQLU010000003.1	181184	180242	-	236.1	183	https://v12-1.orthodb.org/?query=3479709at4751	Mitochondrial distribution and morphology 34 protein
+3479765at4751	Complete	JAVQLU010000056.1	58757	53571	-	578.6	673	https://v12-1.orthodb.org/?query=3479765at4751	minichromosome loss protein
+3479777at4751	Missing
+3479875at4751	Complete	JAVQLU010000008.1	241190	232912	-	153.8	142	https://v12-1.orthodb.org/?query=3479875at4751	Vid24
+3479918at4751	Missing
+3480167at4751	Complete	JAVQLU010000017.1	260101	256660	-	1073.3	604	https://v12-1.orthodb.org/?query=3480167at4751	AMP deaminase
+3480195at4751	Complete	JAVQLU010000043.1	89343	98601	+	284.8	201	https://v12-1.orthodb.org/?query=3480195at4751	nifU-like protein
+3480240at4751	Missing
+3480381at4751	Complete	JAVQLU010000042.1	82556	81623	-	263.7	201	https://v12-1.orthodb.org/?query=3480381at4751	RNA polymerase
+3480392at4751	Missing
+3480423at4751	Complete	JAVQLU010000014.1	134567	137682	+	412.9	329	https://v12-1.orthodb.org/?query=3480423at4751	RNA 3'-terminal phosphate cyclase
+3480460at4751	Complete	JAVQLU010000024.1	164801	165951	+	458.0	324	https://v12-1.orthodb.org/?query=3480460at4751	dihydroorotase
+3480490at4751	Complete	JAVQLU010000055.1	31891	34009	+	330.8	406	https://v12-1.orthodb.org/?query=3480490at4751	kinase
+3480586at4751	Complete	JAVQLU010000001.1	557381	558394	+	77.2	84	https://v12-1.orthodb.org/?query=3480586at4751	Dre2
+3480636at4751	Complete	JAVQLU010000019.1	78273	71377	-	585.1	666	https://v12-1.orthodb.org/?query=3480636at4751	trna ligase
+3480641at4751	Complete	JAVQLU010000026.1	85450	85837	+	119.3	125	https://v12-1.orthodb.org/?query=3480641at4751	60S ribosomal protein
+3480722at4751	Complete	JAVQLU010000005.1	429981	423542	-	1516.2	918	https://v12-1.orthodb.org/?query=3480722at4751	Glutamate dehydrogenase
+3480730at4751	Complete	JAVQLU010000044.1	161025	147422	-	1354.3	999	https://v12-1.orthodb.org/?query=3480730at4751	Translation Initiation Factor
+3480760at4751	Complete	JAVQLU010000003.1	454412	455195	+	389.7	208	https://v12-1.orthodb.org/?query=3480760at4751	ribosomal protein
+3480833at4751	Fragmented	JAVQLU010000015.1	421234	422325	+	137.9	186	https://v12-1.orthodb.org/?query=3480833at4751	Protein hgh1
+3480968at4751	Complete	JAVQLU010000001.1	295180	287515	-	451.8	418	https://v12-1.orthodb.org/?query=3480968at4751	nucleolar complex protein
+3481039at4751	Complete	JAVQLU010000030.1	191405	193027	+	442.9	357	https://v12-1.orthodb.org/?query=3481039at4751	Sorting nexin
+3481237at4751	Fragmented	JAVQLU010000019.1	385809	385277	-	82.0	88	https://v12-1.orthodb.org/?query=3481237at4751	clathrin light chain
+3481452at4751	Missing
+3481518at4751	Complete	JAVQLU010000041.1	137652	143725	+	510.7	501	https://v12-1.orthodb.org/?query=3481518at4751	Prp31
+3481556at4751	Complete	JAVQLU010000037.1	166968	171591	+	177.5	193	https://v12-1.orthodb.org/?query=3481556at4751	splicing factor
+3481680at4751	Complete	JAVQLU010000003.1	257858	267542	+	229.9	239	https://v12-1.orthodb.org/?query=3481680at4751	DnaJ
+3481859at4751	Complete	JAVQLU010000023.1	221006	233838	+	403.2	274	https://v12-1.orthodb.org/?query=3481859at4751	kinase
+3481928at4751	Complete	JAVQLU010000019.1	213802	214477	+	135.9	146	https://v12-1.orthodb.org/?query=3481928at4751	SWIB/MDM2 domain protein
+3482040at4751	Complete	JAVQLU010000014.1	314532	306605	-	390.4	401	https://v12-1.orthodb.org/?query=3482040at4751	G patch domain-containing protein
+3482177at4751	Complete	JAVQLU010000036.1	125122	124507	-	244.0	179	https://v12-1.orthodb.org/?query=3482177at4751	phosphoribosylglycinamide formyltransferase
+3482369at4751	Complete	JAVQLU010000002.1	848027	860782	+	448.6	496	https://v12-1.orthodb.org/?query=3482369at4751	Trs85
+3482403at4751	Missing
+3482729at4751	Complete	JAVQLU010000001.1	1119989	1104971	-	1704.1	2126	https://v12-1.orthodb.org/?query=3482729at4751	U3 small nucleolar RNA-associated protein
+3482757at4751	Complete	JAVQLU010000003.1	282994	282563	-	166.4	106	https://v12-1.orthodb.org/?query=3482757at4751	RNA-binding protein s
+3483030at4751	Complete	JAVQLU010000025.1	147509	151286	+	663.3	834	https://v12-1.orthodb.org/?query=3483030at4751	vacuolar protein
+3483123at4751	Missing
+3483269at4751	Complete	JAVQLU010000001.1	176359	176792	+	148.5	115	https://v12-1.orthodb.org/?query=3483269at4751	ribosomal protein
+3483326at4751	Complete	JAVQLU010000002.1	549227	550510	+	529.2	330	https://v12-1.orthodb.org/?query=3483326at4751	Ferrochelatase
+3483333at4751	Complete	JAVQLU010000027.1	163958	164587	+	135.5	155	https://v12-1.orthodb.org/?query=3483333at4751	complex I
+3483416at4751	Complete	JAVQLU010000005.1	424602	433103	+	1165.4	752	https://v12-1.orthodb.org/?query=3483416at4751	regulatory subunit of 26S proteasome
+3483628at4751	Complete	JAVQLU010000013.1	283369	284403	+	240.7	273	https://v12-1.orthodb.org/?query=3483628at4751	Replication termination factor
+3483742at4751	Complete	JAVQLU010000004.1	257411	251365	-	380.2	377	https://v12-1.orthodb.org/?query=3483742at4751	DnaJ
+3483811at4751	Complete	JAVQLU010000005.1	138990	137333	-	579.0	423	https://v12-1.orthodb.org/?query=3483811at4751	ABC1
+3483942at4751	Complete	JAVQLU010000002.1	140754	149028	+	208.6	134	https://v12-1.orthodb.org/?query=3483942at4751	Peptidyl-prolyl cis-trans isomerase
+3484061at4751	Fragmented	JAVQLU010000023.1	271093	274950	+	489.1	846	https://v12-1.orthodb.org/?query=3484061at4751	sister chromatid cohesion
+3484075at4751	Fragmented	JAVQLU010000003.1	285806	296258	+	282.2	415	https://v12-1.orthodb.org/?query=3484075at4751	WD repeat protein
+3484124at4751	Complete	JAVQLU010000015.1	140721	139578	-	103.8	215	https://v12-1.orthodb.org/?query=3484124at4751	GPALPP motifs-containing protein
+3484127at4751	Complete	JAVQLU010000006.1	272186	283220	+	565.0	634	https://v12-1.orthodb.org/?query=3484127at4751	transcription initiation factor TFIID subunit
+3484129at4751	Complete	JAVQLU010000005.1	399205	403934	+	436.9	444	https://v12-1.orthodb.org/?query=3484129at4751	GTP-binding protein
+3484401at4751	Complete	JAVQLU010000033.1	107844	109449	+	715.1	485	https://v12-1.orthodb.org/?query=3484401at4751	Coronin
+3484492at4751	Complete	JAVQLU010000002.1	775671	767101	-	360.9	257	https://v12-1.orthodb.org/?query=3484492at4751	ubiquitin carboxyl-terminal hydrolase
+3484501at4751	Complete	JAVQLU010000011.1	168944	168128	-	127.1	177	https://v12-1.orthodb.org/?query=3484501at4751	Splicing factor
+3484576at4751	Missing
+3484897at4751	Complete	JAVQLU010000025.1	71216	72272	+	207.2	186	https://v12-1.orthodb.org/?query=3484897at4751	SNARE
+3485422at4751	Complete	JAVQLU010000009.1	525743	526214	+	147.4	103	https://v12-1.orthodb.org/?query=3485422at4751	ribosomal protein
+3485658at4751	Complete	JAVQLU010000001.1	552815	561309	+	313.5	191	https://v12-1.orthodb.org/?query=3485658at4751	cleavage and polyadenylation specificity factor
+3485782at4751	Complete	JAVQLU010000053.1	90413	89574	-	295.4	196	https://v12-1.orthodb.org/?query=3485782at4751	synthase
+3485823at4751	Complete	JAVQLU010000002.1	491855	481018	-	520.2	564	https://v12-1.orthodb.org/?query=3485823at4751	rna polymerase ii elongator
+3486446at4751	Complete	JAVQLU010000002.1	692222	690602	-	492.3	345	https://v12-1.orthodb.org/?query=3486446at4751	bystin
+3486526at4751	Complete	JAVQLU010000017.1	428466	418027	-	1061.4	782	https://v12-1.orthodb.org/?query=3486526at4751	pre-mRNA-splicing factor
+3486676at4751	Complete	JAVQLU010000024.1	301025	302012	+	260.6	218	https://v12-1.orthodb.org/?query=3486676at4751	kinase
+3486889at4751	Complete	JAVQLU010000026.1	142825	145999	+	559.6	547	https://v12-1.orthodb.org/?query=3486889at4751	heat shock protein
+3486891at4751	Missing
+3486904at4751	Complete	JAVQLU010000020.1	134605	140179	+	482.5	523	https://v12-1.orthodb.org/?query=3486904at4751	RNA recognition motif
+3487068at4751	Complete	JAVQLU010000047.1	70496	69253	-	311.5	259	https://v12-1.orthodb.org/?query=3487068at4751	Delta
+3487130at4751	Complete	JAVQLU010000001.1	669995	668448	-	615.7	510	https://v12-1.orthodb.org/?query=3487130at4751	Threonine synthase
+3487241at4751	Complete	JAVQLU010000008.1	277802	276686	-	337.1	257	https://v12-1.orthodb.org/?query=3487241at4751	RRP45
+3487433at4751	Missing
+3487559at4751	Complete	JAVQLU010000041.1	45559	47045	+	501.7	354	https://v12-1.orthodb.org/?query=3487559at4751	Diphosphomevalonate decarboxylase
+3487715at4751	Complete	JAVQLU010000053.1	89957	100783	+	191.4	139	https://v12-1.orthodb.org/?query=3487715at4751	RNA-binding protein
+3487743at4751	Complete	JAVQLU010000002.1	273134	273835	+	155.7	120	https://v12-1.orthodb.org/?query=3487743at4751	phosphatase
+3487796at4751	Complete	JAVQLU010000013.1	469027	465985	-	415.3	322	https://v12-1.orthodb.org/?query=3487796at4751	ceramide glucosyltransferase
+3487821at4751	Missing
+3487871at4751	Complete	JAVQLU010000012.1	48889	49875	+	139.9	161	https://v12-1.orthodb.org/?query=3487871at4751	methyltransferase
+3488032at4751	Complete	JAVQLU010000017.1	234209	237964	+	201.6	131	https://v12-1.orthodb.org/?query=3488032at4751	NADH-ubiquinone oxidoreductase 23 kda subunit
+3488283at4751	Missing
+3488325at4751	Complete	JAVQLU010000003.1	484759	487140	+	241.0	345	https://v12-1.orthodb.org/?query=3488325at4751	ENTH domain-containing protein
+3488361at4751	Missing
+3488449at4751	Complete	JAVQLU010000010.1	125079	116139	-	1025.4	834	https://v12-1.orthodb.org/?query=3488449at4751	coatomer gamma subunit
+3488874at4751	Complete	JAVQLU010000031.1	196438	192985	-	747.5	455	https://v12-1.orthodb.org/?query=3488874at4751	d-lactate dehydrogenase
+3488946at4751	Complete	JAVQLU010000021.1	52144	59108	+	678.5	395	https://v12-1.orthodb.org/?query=3488946at4751	Tryptophanyl-tRNA synthetase
+3489288at4751	Complete	JAVQLU010000034.1	101017	104338	+	955.0	867	https://v12-1.orthodb.org/?query=3489288at4751	nuclease
+3489309at4751	Complete	JAVQLU010000015.1	67377	63394	-	596.4	770	https://v12-1.orthodb.org/?query=3489309at4751	Importin
+3489365at4751	Complete	JAVQLU010000007.1	193067	192857	-	85.2	57	https://v12-1.orthodb.org/?query=3489365at4751	mRNA stability protein
+3489407at4751	Complete	JAVQLU010000056.1	101755	100601	-	402.1	295	https://v12-1.orthodb.org/?query=3489407at4751	Electron transfer flavoprotein alpha subunit
+3489410at4751	Complete	JAVQLU010000009.1	192288	191192	-	565.6	289	https://v12-1.orthodb.org/?query=3489410at4751	pyridoxal 5'-phosphate synthase
+3489538at4751	Complete	JAVQLU010000003.1	809834	805760	-	393.1	424	https://v12-1.orthodb.org/?query=3489538at4751	separase
+3489554at4751	Complete	JAVQLU010000043.1	51929	54716	+	474.8	396	https://v12-1.orthodb.org/?query=3489554at4751	ccr4-Not transcription complex
+3489670at4751	Complete	JAVQLU010000001.1	802547	803483	+	293.3	232	https://v12-1.orthodb.org/?query=3489670at4751	pre-mRNA-splicing factor
+3489725at4751	Complete	JAVQLU010000002.1	711316	714775	+	361.3	420	https://v12-1.orthodb.org/?query=3489725at4751	Subunit of the origin recognition complex
+3489767at4751	Complete	JAVQLU010000009.1	234899	232912	-	821.4	514	https://v12-1.orthodb.org/?query=3489767at4751	Phosphoglucomutase
+3490018at4751	Complete	JAVQLU010000020.1	147637	145171	-	1124.6	732	https://v12-1.orthodb.org/?query=3490018at4751	5-methyltetrahydropteroyltriglutamate- homocysteine methyltransferase
+3490082at4751	Fragmented	JAVQLU010000007.1	455853	454659	-	125.7	207	https://v12-1.orthodb.org/?query=3490082at4751	Subunit of the tRNA splicing endonuclease
+3490480at4751	Missing
+3490578at4751	Complete	JAVQLU010000008.1	29173	26008	-	504.5	391	https://v12-1.orthodb.org/?query=3490578at4751	polymerase
+3490695at4751	Complete	JAVQLU010000039.1	99587	98572	-	415.8	237	https://v12-1.orthodb.org/?query=3490695at4751	proteasome
+3490807at4751	Complete	JAVQLU010000002.1	902859	894599	-	124.2	119	https://v12-1.orthodb.org/?query=3490807at4751	PRKR-interacting protein
+3491142at4751	Complete	JAVQLU010000020.1	154606	150307	-	474.9	871	https://v12-1.orthodb.org/?query=3491142at4751	Damaged DNA binding protein
+3491618at4751	Complete	JAVQLU010000017.1	327347	329145	+	187.3	145	https://v12-1.orthodb.org/?query=3491618at4751	zinc finger protein
+3491623at4751	Complete	JAVQLU010000022.1	342054	343168	+	360.8	263	https://v12-1.orthodb.org/?query=3491623at4751	lectin
+3491700at4751	Complete	JAVQLU010000010.1	186467	186894	+	111.2	124	https://v12-1.orthodb.org/?query=3491700at4751	YL1_C domain-containing protein
+3491756at4751	Fragmented	JAVQLU010000017.1	32509	36110	+	167.7	252	https://v12-1.orthodb.org/?query=3491756at4751	oligomeric golgi complex subunit 6
+3491918at4751	Complete	JAVQLU010000019.1	463920	465332	+	345.7	308	https://v12-1.orthodb.org/?query=3491918at4751	signal peptide peptidase
+3491922at4751	Complete	JAVQLU010000047.1	98942	105513	+	388.5	228	https://v12-1.orthodb.org/?query=3491922at4751	methyltransferase
+3491959at4751	Complete	JAVQLU010000028.1	91484	93392	+	338.2	280	https://v12-1.orthodb.org/?query=3491959at4751	Membrane protein
+3492060at4751	Complete	JAVQLU010000001.1	485399	495649	+	413.9	414	https://v12-1.orthodb.org/?query=3492060at4751	peroxin
+3492265at4751	Complete	JAVQLU010000003.1	321481	320891	-	146.6	97	https://v12-1.orthodb.org/?query=3492265at4751	Transcription factor
+3492390at4751	Fragmented	JAVQLU010000016.1	392268	391076	-	262.0	319	https://v12-1.orthodb.org/?query=3492390at4751	cue domain-containing protein
+3492583at4751	Complete	JAVQLU010000039.1	205882	207706	+	386.9	428	https://v12-1.orthodb.org/?query=3492583at4751	ADP-ribosylation factor GTPase activating protein
+3492698at4751	Missing
+3492826at4751	Complete	JAVQLU010000002.1	435571	430375	-	152.9	171	https://v12-1.orthodb.org/?query=3492826at4751	zinc finger matrin-type protein 2-like protein
+3492936at4751	Complete	JAVQLU010000038.1	153233	150646	-	534.3	472	https://v12-1.orthodb.org/?query=3492936at4751	replication
+3493048at4751	Complete	JAVQLU010000014.1	360285	361690	+	410.7	322	https://v12-1.orthodb.org/?query=3493048at4751	cactin
+3493070at4751	Missing
+3493161at4751	Missing
+3493351at4751	Complete	JAVQLU010000017.1	76649	79152	+	586.9	578	https://v12-1.orthodb.org/?query=3493351at4751	tpr repeat-containing protein
+3493366at4751	Missing
+3493367at4751	Complete	JAVQLU010000007.1	191521	182365	-	1003.8	902	https://v12-1.orthodb.org/?query=3493367at4751	elongator complex protein
+3493420at4751	Complete	JAVQLU010000003.1	692411	691867	-	79.1	94	https://v12-1.orthodb.org/?query=3493420at4751	ribosomal RNA-processing protein
+3493480at4751	Complete	JAVQLU010000035.1	256161	252974	-	287.3	284	https://v12-1.orthodb.org/?query=3493480at4751	Splicing factor U2AF-associated protein 2
+3493583at4751	Complete	JAVQLU010000016.1	248879	246945	-	280.6	384	https://v12-1.orthodb.org/?query=3493583at4751	mitochondrial inner membrane protein
+3493623at4751	Complete	JAVQLU010000011.1	444924	448143	+	153.0	135	https://v12-1.orthodb.org/?query=3493623at4751	succinate dehydrogenase 
+3493659at4751	Complete	JAVQLU010000003.1	505169	503055	-	213.8	335	https://v12-1.orthodb.org/?query=3493659at4751	Transcription factor
+3493789at4751	Complete	JAVQLU010000007.1	389781	388723	-	542.3	306	https://v12-1.orthodb.org/?query=3493789at4751	Cytoplasmic tRNA 2-thiolation protein
+3493796at4751	Missing
+3494268at4751	Missing
+3494367at4751	Fragmented	JAVQLU010000003.1	921714	921109	-	96.8	137	https://v12-1.orthodb.org/?query=3494367at4751	SAC3
+3494389at4751	Complete	JAVQLU010000015.1	283144	289574	+	855.7	1472	https://v12-1.orthodb.org/?query=3494389at4751	Cell morphogenesis protein
+3494394at4751	Complete	JAVQLU010000030.1	196201	189375	-	316.6	333	https://v12-1.orthodb.org/?query=3494394at4751	Transcription factor
+3494718at4751	Complete	JAVQLU010000002.1	54280	59795	+	212.9	295	https://v12-1.orthodb.org/?query=3494718at4751	SHNi-TPR domain-containing protein
+3494745at4751	Complete	JAVQLU010000004.1	420713	419216	-	392.7	256	https://v12-1.orthodb.org/?query=3494745at4751	peptidyl-prolyl cis-trans isomerase
+3494913at4751	Complete	JAVQLU010000003.1	889147	885577	-	1199.5	840	https://v12-1.orthodb.org/?query=3494913at4751	26s proteasome regulatory subunit
+3495122at4751	Missing
+3495123at4751	Complete	JAVQLU010000002.1	472048	473444	+	166.8	225	https://v12-1.orthodb.org/?query=3495123at4751	transcription initiation factor tfiid subunit
+3495142at4751	Complete	JAVQLU010000030.1	92358	96432	+	408.8	551	https://v12-1.orthodb.org/?query=3495142at4751	topoisomerase 1-associated factor 1
+3495263at4751	Complete	JAVQLU010000023.1	49811	52968	+	1273.1	922	https://v12-1.orthodb.org/?query=3495263at4751	WD repeat-containing protein
+3495298at4751	Complete	JAVQLU010000007.1	224057	223189	-	184.1	167	https://v12-1.orthodb.org/?query=3495298at4751	lipoate-protein ligase
+3495337at4751	Complete	JAVQLU010000045.1	61842	55733	-	1616.2	1202	https://v12-1.orthodb.org/?query=3495337at4751	RNA polymerase A
+3495370at4751	Complete	JAVQLU010000034.1	55485	53465	-	285.7	314	https://v12-1.orthodb.org/?query=3495370at4751	RING finger protein
+3495462at4751	Complete	JAVQLU010000001.1	517607	519531	+	542.0	501	https://v12-1.orthodb.org/?query=3495462at4751	splicing factor
+3495530at4751	Complete	JAVQLU010000042.1	80574	79952	-	135.1	94	https://v12-1.orthodb.org/?query=3495530at4751	Prefoldin
+3495654at4751	Complete	JAVQLU010000009.1	454898	452394	-	592.9	641	https://v12-1.orthodb.org/?query=3495654at4751	Pre-rRNA-processing protein
+3495706at4751	Missing
+3495753at4751	Missing
+3495765at4751	Complete	JAVQLU010000001.1	1079897	1075180	-	1113.1	860	https://v12-1.orthodb.org/?query=3495765at4751	DNA polymerase
+3495833at4751	Complete	JAVQLU010000001.1	1045334	1043617	-	138.8	232	https://v12-1.orthodb.org/?query=3495833at4751	RNA polymerase-associated protein
+3495973at4751	Complete	JAVQLU010000011.1	48218	58406	+	843.9	865	https://v12-1.orthodb.org/?query=3495973at4751	Ubiquitin conjugation factor E4 A
+3495990at4751	Complete	JAVQLU010000021.1	124841	115978	-	1973.2	1473	https://v12-1.orthodb.org/?query=3495990at4751	glycogen debranching enzyme
+3496043at4751	Complete	JAVQLU010000014.1	353081	353972	+	188.8	209	https://v12-1.orthodb.org/?query=3496043at4751	Protein transport protein
+3496297at4751	Duplicated	JAVQLU010000015.1	489030	491038	+	424.2	381	https://v12-1.orthodb.org/?query=3496297at4751	Glucosyltransferase
+3496297at4751	Duplicated	JAVQLU010000065.1	61191	63203	+	395.0	381	https://v12-1.orthodb.org/?query=3496297at4751	Glucosyltransferase
+3496401at4751	Complete	JAVQLU010000009.1	377557	378470	+	441.2	220	https://v12-1.orthodb.org/?query=3496401at4751	ribosomal protein
+3496557at4751	Complete	JAVQLU010000002.1	187799	186645	-	137.0	113	https://v12-1.orthodb.org/?query=3496557at4751	PWI
+3496622at4751	Complete	JAVQLU010000002.1	442367	440777	-	352.2	378	https://v12-1.orthodb.org/?query=3496622at4751	MAK11 protein
+3496677at4751	Complete	JAVQLU010000013.1	382718	377282	-	701.9	706	https://v12-1.orthodb.org/?query=3496677at4751	vacuolar sorting-associated protein
+3496935at4751	Complete	JAVQLU010000052.1	148055	146913	-	238.7	199	https://v12-1.orthodb.org/?query=3496935at4751	transmembrane emp24 domain-containing protein
+3497069at4751	Complete	JAVQLU010000052.1	110208	120853	+	835.9	854	https://v12-1.orthodb.org/?query=3497069at4751	eukaryotic translation initiation factor 3
+3497073at4751	Complete	JAVQLU010000001.1	1014905	1013091	-	570.0	470	https://v12-1.orthodb.org/?query=3497073at4751	Helicase
+3497176at4751	Complete	JAVQLU010000055.1	52150	55604	+	704.5	888	https://v12-1.orthodb.org/?query=3497176at4751	MMS19 nucleotide excision repair protein
+3497207at4751	Complete	JAVQLU010000004.1	452750	444009	-	379.7	304	https://v12-1.orthodb.org/?query=3497207at4751	DNA damage-responsive transcriptional repressor
+3497432at4751	Complete	JAVQLU010000030.1	151266	148626	-	292.4	353	https://v12-1.orthodb.org/?query=3497432at4751	PAT1
+3497547at4751	Missing
+3497552at4751	Fragmented	JAVQLU010000002.1	619469	612258	-	156.8	186	https://v12-1.orthodb.org/?query=3497552at4751	Protein SDE2
+3497571at4751	Complete	JAVQLU010000017.1	231846	233007	+	132.6	170	https://v12-1.orthodb.org/?query=3497571at4751	SNARE
+3497650at4751	Complete	JAVQLU010000042.1	80687	81551	+	266.8	199	https://v12-1.orthodb.org/?query=3497650at4751	Mitochondrial inner membrane protease
+3498649at4751	Complete	JAVQLU010000005.1	342424	351232	+	941.4	672	https://v12-1.orthodb.org/?query=3498649at4751	ATPase
+3498732at4751	Complete	JAVQLU010000002.1	258089	262650	+	286.8	434	https://v12-1.orthodb.org/?query=3498732at4751	u3 small nucleolar RNA-associated protein
+3498802at4751	Complete	JAVQLU010000028.1	328716	319537	-	2229.6	2202	https://v12-1.orthodb.org/?query=3498802at4751	translational activator
+3498832at4751	Complete	JAVQLU010000002.1	67846	67325	-	143.5	120	https://v12-1.orthodb.org/?query=3498832at4751	Prefoldin
+3498907at4751	Complete	JAVQLU010000004.1	312717	309264	-	1031.5	871	https://v12-1.orthodb.org/?query=3498907at4751	importin subunit beta-2
+3499067at4751	Duplicated	JAVQLU010000053.1	99320	97741	-	490.3	402	https://v12-1.orthodb.org/?query=3499067at4751	protein
+3499067at4751	Duplicated	JAVQLU010000005.1	569178	570758	+	489.9	402	https://v12-1.orthodb.org/?query=3499067at4751	protein
+3499139at4751	Complete	JAVQLU010000003.1	781631	782360	+	267.0	139	https://v12-1.orthodb.org/?query=3499139at4751	Ubiquitin-conjugating enzyme
+3499362at4751	Missing
+3499376at4751	Complete	JAVQLU010000008.1	296723	304676	+	220.5	220	https://v12-1.orthodb.org/?query=3499376at4751	palmitoyl protein
+3499431at4751	Missing
+3499443at4751	Complete	JAVQLU010000009.1	374159	375434	+	157.9	180	https://v12-1.orthodb.org/?query=3499443at4751	transcription factor
+3499514at4751	Complete	JAVQLU010000021.1	238465	237139	-	339.7	310	https://v12-1.orthodb.org/?query=3499514at4751	Mitochondrial import inner membrane translocase subunit
+3499566at4751	Duplicated	JAVQLU010000065.1	68451	67509	-	277.3	196	https://v12-1.orthodb.org/?query=3499566at4751	Methyltransferase
+3499566at4751	Duplicated	JAVQLU010000015.1	496270	495328	-	276.9	196	https://v12-1.orthodb.org/?query=3499566at4751	Methyltransferase
+3499598at4751	Missing
+3499811at4751	Missing
+3499965at4751	Complete	JAVQLU010000015.1	300162	299602	-	240.6	158	https://v12-1.orthodb.org/?query=3499965at4751	adenylate kinase
+3500081at4751	Complete	JAVQLU010000006.1	84843	85636	+	276.4	200	https://v12-1.orthodb.org/?query=3500081at4751	Vacuolar sorting protein
+3500106at4751	Complete	JAVQLU010000054.1	35120	36399	+	649.5	364	https://v12-1.orthodb.org/?query=3500106at4751	cysteine desulfurase
+3500119at4751	Complete	JAVQLU010000034.1	181706	179439	-	670.2	466	https://v12-1.orthodb.org/?query=3500119at4751	protein phosphatase T
+3500205at4751	Complete	JAVQLU010000004.1	282326	283211	+	224.9	195	https://v12-1.orthodb.org/?query=3500205at4751	Phosducin
+3500291at4751	Complete	JAVQLU010000030.1	147202	144221	-	651.8	892	https://v12-1.orthodb.org/?query=3500291at4751	gpi inositol-deacylase
+3500369at4751	Complete	JAVQLU010000002.1	677843	680297	+	888.6	636	https://v12-1.orthodb.org/?query=3500369at4751	methyltransferase
+3500492at4751	Duplicated	JAVQLU010000002.1	146003	146991	+	198.3	188	https://v12-1.orthodb.org/?query=3500492at4751	methyltransferase
+3500492at4751	Duplicated	JAVQLU010000002.1	84459	83475	-	198.3	188	https://v12-1.orthodb.org/?query=3500492at4751	methyltransferase
+3500568at4751	Complete	JAVQLU010000001.1	803661	797754	-	730.5	609	https://v12-1.orthodb.org/?query=3500568at4751	U3 small nucleolar RNA-associated protein
+3500572at4751	Complete	JAVQLU010000003.1	382342	382974	+	119.7	107	https://v12-1.orthodb.org/?query=3500572at4751	co-chaperone
+3500645at4751	Complete	JAVQLU010000025.1	196419	205680	+	624.5	520	https://v12-1.orthodb.org/?query=3500645at4751	kinase
+3500795at4751	Complete	JAVQLU010000019.1	346913	347264	+	112.7	106	https://v12-1.orthodb.org/?query=3500795at4751	ribosomal protein
+3500935at4751	Complete	JAVQLU010000012.1	11523	8358	-	698.5	624	https://v12-1.orthodb.org/?query=3500935at4751	Eukaryotic translation initiation factor 3 subunit
+3500954at4751	Complete	JAVQLU010000015.1	360836	362707	+	377.2	396	https://v12-1.orthodb.org/?query=3500954at4751	outer membrane
+3501198at4751	Complete	JAVQLU010000010.1	258164	245153	-	1377.8	1707	https://v12-1.orthodb.org/?query=3501198at4751	Rrp5
+3501267at4751	Missing
+3501350at4751	Complete	JAVQLU010000043.1	51302	50643	-	127.6	123	https://v12-1.orthodb.org/?query=3501350at4751	ribosomal protein
+3501417at4751	Complete	JAVQLU010000007.1	84349	88308	+	536.3	739	https://v12-1.orthodb.org/?query=3501417at4751	Exocyst complex component
+3501433at4751	Duplicated	JAVQLU010000038.1	99488	98625	-	157.7	169	https://v12-1.orthodb.org/?query=3501433at4751	Cop9 signalosome
+3501433at4751	Duplicated	JAVQLU010000040.1	123274	124137	+	157.7	169	https://v12-1.orthodb.org/?query=3501433at4751	Cop9 signalosome
+3501433at4751	Duplicated	JAVQLU010000081.1	9440	8577	-	157.0	169	https://v12-1.orthodb.org/?query=3501433at4751	Cop9 signalosome
+3501512at4751	Missing
+3501609at4751	Missing
+3501610at4751	Complete	JAVQLU010000060.1	20259	26204	+	1138.6	1407	https://v12-1.orthodb.org/?query=3501610at4751	Mon2
+3501625at4751	Complete	JAVQLU010000006.1	267554	269584	+	467.1	426	https://v12-1.orthodb.org/?query=3501625at4751	Mannosyltransferase
+3501639at4751	Complete	JAVQLU010000033.1	80361	79123	-	131.8	136	https://v12-1.orthodb.org/?query=3501639at4751	DNA glycosylase
+3501738at4751	Complete	JAVQLU010000001.1	814785	812859	-	469.6	478	https://v12-1.orthodb.org/?query=3501738at4751	GPI transamidase
+3501928at4751	Complete	JAVQLU010000034.1	89494	97884	+	536.9	787	https://v12-1.orthodb.org/?query=3501928at4751	U3 small nucleolar RNA-associated protein
+3502273at4751	Complete	JAVQLU010000001.1	1449965	1450805	+	251.0	196	https://v12-1.orthodb.org/?query=3502273at4751	pre-rRNA-processing protein
+3502504at4751	Complete	JAVQLU010000025.1	336455	334623	-	492.5	396	https://v12-1.orthodb.org/?query=3502504at4751	Pan3
+3502536at4751	Complete	JAVQLU010000023.1	87609	97167	+	215.3	278	https://v12-1.orthodb.org/?query=3502536at4751	coiled-coil domain-containing 55 protein
+3502554at4751	Complete	JAVQLU010000002.1	389128	396671	+	482.7	378	https://v12-1.orthodb.org/?query=3502554at4751	Glutamate 5-kinase
+3502568at4751	Complete	JAVQLU010000014.1	277360	276658	-	252.1	189	https://v12-1.orthodb.org/?query=3502568at4751	ribosomal protein
+3502608at4751	Missing
+3502621at4751	Complete	JAVQLU010000013.1	368559	371777	+	1081.1	809	https://v12-1.orthodb.org/?query=3502621at4751	Splicing factor
+3502638at4751	Complete	JAVQLU010000003.1	534082	565526	+	961.8	1003	https://v12-1.orthodb.org/?query=3502638at4751	vacuolar membrane-associated protein
+3502763at4751	Complete	JAVQLU010000007.1	128788	130900	+	1221.7	667	https://v12-1.orthodb.org/?query=3502763at4751	branching enzyme
+3502909at4751	Missing
+3503060at4751	Complete	JAVQLU010000004.1	455298	453357	-	417.9	401	https://v12-1.orthodb.org/?query=3503060at4751	atp-dependent rna helicase
+3503086at4751	Complete	JAVQLU010000026.1	83027	81746	-	275.1	325	https://v12-1.orthodb.org/?query=3503086at4751	dihydrofolate synthetase
+3503144at4751	Complete	JAVQLU010000018.1	150036	152892	+	879.6	570	https://v12-1.orthodb.org/?query=3503144at4751	Topoisomerase
+3503424at4751	Complete	JAVQLU010000036.1	26751	25475	-	199.6	182	https://v12-1.orthodb.org/?query=3503424at4751	u1 small nuclear ribonucleoprotein
+3503495at4751	Missing
+3503500at4751	Complete	JAVQLU010000005.1	134323	144734	+	369.4	325	https://v12-1.orthodb.org/?query=3503500at4751	transporter
+3503696at4751	Complete	JAVQLU010000016.1	419226	420685	+	525.4	324	https://v12-1.orthodb.org/?query=3503696at4751	dihydrolipoyllysine-residue succinyltransferase
+3503881at4751	Complete	JAVQLU010000031.1	207703	205767	-	393.2	362	https://v12-1.orthodb.org/?query=3503881at4751	Ubiquitin carboxyl-terminal hydrolase
+3503942at4751	Complete	JAVQLU010000027.1	149444	139131	-	755.9	1142	https://v12-1.orthodb.org/?query=3503942at4751	transcription elongation factor
+3504080at4751	Complete	JAVQLU010000006.1	564061	563665	-	123.0	81	https://v12-1.orthodb.org/?query=3504080at4751	small nuclear ribonucleoprotein
+3504170at4751	Complete	JAVQLU010000019.1	192030	194397	+	301.4	449	https://v12-1.orthodb.org/?query=3504170at4751	GAA1
+3504244at4751	Missing
+3504510at4751	Complete	JAVQLU010000003.1	505335	508227	+	362.9	393	https://v12-1.orthodb.org/?query=3504510at4751	Nucleolar complex-associated protein
+3504516at4751	Complete	JAVQLU010000005.1	72922	73665	+	180.1	226	https://v12-1.orthodb.org/?query=3504516at4751	ribosomal protein
+3504621at4751	Complete	JAVQLU010000025.1	332172	324316	-	135.4	144	https://v12-1.orthodb.org/?query=3504621at4751	pre-mRNA-splicing factor
+3504901at4751	Complete	JAVQLU010000019.1	353689	356051	+	160.0	163	https://v12-1.orthodb.org/?query=3504901at4751	NSP1
+3505141at4751	Complete	JAVQLU010000053.1	70533	72056	+	176.6	161	https://v12-1.orthodb.org/?query=3505141at4751	pre-mRNA-splicing factor
+3505284at4751	Complete	JAVQLU010000003.1	342017	331619	-	749.5	549	https://v12-1.orthodb.org/?query=3505284at4751	ribosome biogenesis protein
+3505407at4751	Missing
+3505510at4751	Fragmented	JAVQLU010000021.1	128793	129394	+	127.6	129	https://v12-1.orthodb.org/?query=3505510at4751	Chitin biosynthesis protein
+3505613at4751	Complete	JAVQLU010000042.1	112513	114303	+	126.5	197	https://v12-1.orthodb.org/?query=3505613at4751	RING finger
+3505631at4751	Complete	JAVQLU010000009.1	153978	164177	+	147.6	198	https://v12-1.orthodb.org/?query=3505631at4751	MINDY_DUB domain-containing protein
+3505640at4751	Complete	JAVQLU010000010.1	244339	243772	-	168.5	164	https://v12-1.orthodb.org/?query=3505640at4751	gluconokinase
+3505740at4751	Complete	JAVQLU010000018.1	10830	7350	-	698.3	747	https://v12-1.orthodb.org/?query=3505740at4751	Vacuolar protein
+3505791at4751	Complete	JAVQLU010000003.1	633509	634666	+	106.6	180	https://v12-1.orthodb.org/?query=3505791at4751	G patch domain-containing protein
+3505793at4751	Complete	JAVQLU010000002.1	158787	168150	+	479.4	410	https://v12-1.orthodb.org/?query=3505793at4751	Mannosyltransferase
+3505840at4751	Missing
+3505850at4751	Complete	JAVQLU010000015.1	270939	268309	-	430.9	359	https://v12-1.orthodb.org/?query=3505850at4751	Sorting NeXin
+3505882at4751	Complete	JAVQLU010000002.1	895572	896723	+	131.4	261	https://v12-1.orthodb.org/?query=3505882at4751	ribosomal RNA-processing protein
+3506078at4751	Complete	JAVQLU010000002.1	647802	646319	-	406.0	307	https://v12-1.orthodb.org/?query=3506078at4751	ATP-dependent RNA helicase
+3506178at4751	Complete	JAVQLU010000045.1	44684	55582	+	397.4	494	https://v12-1.orthodb.org/?query=3506178at4751	UBA domain-containing protein
+3506361at4751	Complete	JAVQLU010000014.1	463680	462884	-	99.8	102	https://v12-1.orthodb.org/?query=3506361at4751	H/ACA ribonucleoprotein complex non-core subunit
+3506447at4751	Complete	JAVQLU010000025.1	316872	319279	+	293.1	260	https://v12-1.orthodb.org/?query=3506447at4751	KH domain
+3506462at4751	Complete	JAVQLU010000005.1	545438	547171	+	495.4	305	https://v12-1.orthodb.org/?query=3506462at4751	gtpase activating protein
+3506510at4751	Fragmented	JAVQLU010000011.1	272902	275859	+	129.7	244	https://v12-1.orthodb.org/?query=3506510at4751	mRNA cleavage and polyadenylation specificity factor complex subunit
+3506575at4751	Missing
+3506745at4751	Complete	JAVQLU010000009.1	40693	49630	+	327.1	361	https://v12-1.orthodb.org/?query=3506745at4751	Vacuolar protein sorting-associated protein
+3506748at4751	Complete	JAVQLU010000019.1	479518	479102	-	99.9	73	https://v12-1.orthodb.org/?query=3506748at4751	srp40
+3506841at4751	Complete	JAVQLU010000033.1	199251	200265	+	197.9	301	https://v12-1.orthodb.org/?query=3506841at4751	Pre-mRNA-splicing factor
+3507195at4751	Complete	JAVQLU010000002.1	169448	168541	-	249.1	169	https://v12-1.orthodb.org/?query=3507195at4751	Peptidyl-prolyl cis-trans isomerase
+3507320at4751	Missing
+3507701at4751	Complete	JAVQLU010000020.1	158823	163150	+	776.0	948	https://v12-1.orthodb.org/?query=3507701at4751	Cullin-associated NEDD8-dissociated protein

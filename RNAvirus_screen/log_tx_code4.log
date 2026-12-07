@@ -1,0 +1,66 @@
+╭───────────────────────────── Scan Configuration ─────────────────────────────╮
+│                               Scan Parameters                                │
+│ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ │
+│ ┃ Parameter                        ┃ Value                                 ┃ │
+│ ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩ │
+│ │ Input & output                   │                                       │ │
+│ │   Input File                     │ RNAvirus_screen/contigs.500.fasta     │ │
+│ │   Output Directory               │ RNAvirus_screen/rdrpcatch_code4       │ │
+│ │   Sequence Type                  │ nuc                                   │ │
+│ │                                  │                                       │ │
+│ │ Databases                        │                                       │ │
+│ │   Database Directory             │ RNAvirus_screen/rdrpcatch/rdrpcatch_… │ │
+│ │   Supported databases            │ all                                   │ │
+│ │   MMseqs DB                      │ default                               │ │
+│ │                                  │ (mmseqs_refseq_riboviria_20250211)    │ │
+│ │                                  │                                       │ │
+│ │ HMMsearch thresholds             │                                       │ │
+│ │   Default HMMER hmmsearch params │ OFF                                   │ │
+│ │   E-value                        │ 1e-05                                 │ │
+│ │   Inclusion E-value              │ 1e-05                                 │ │
+│ │   Domain E-value                 │ 1e-05                                 │ │
+│ │   Inclusion Domain E-value       │ 1e-05                                 │ │
+│ │   Z-value                        │ 1000000                               │ │
+│ │                                  │                                       │ │
+│ │ Runtime & housekeeping           │                                       │ │
+│ │   CPUs                           │ 7                                     │ │
+│ │   Length Threshold               │ 400                                   │ │
+│ │   Genetic Code                   │ 4                                     │ │
+│ │   Bundle Output                  │ OFF                                   │ │
+│ │   Save Temporary Files           │ OFF                                   │ │
+│ │   Force Overwrite                │ OFF                                   │ │
+│ │   Verbose Mode                   │ OFF                                   │ │
+│ │   Extended Output                │ OFF                                   │ │
+│ └──────────────────────────────────┴───────────────────────────────────────┘ │
+╰──────────────────────────────────────────────────────────────────────────────╯
+[19:12:53] Fetching HMM databases...                                 utils.py:94
+           Fetching default Mmseqs2 taxonomy database...             utils.py:94
+           Databases fetched successfully.                           utils.py:94
+           Nucleotide sequence detected.                             utils.py:94
+           Filtering out sequences with length less than 400 bp.     utils.py:94
+[19:12:54] Translating nucleotide sequences to protein sequences.    utils.py:94
+[19:12:55] Running HMMsearch for RVMT database.                      utils.py:94
+[19:14:10] HMMsearch for RVMT completed.                             utils.py:94
+           Running HMMsearch for NeoRdRp database.                   utils.py:94
+[19:18:31] HMMsearch for NeoRdRp completed.                          utils.py:94
+           Running HMMsearch for NeoRdRp.2.1 database.               utils.py:94
+[19:30:53] HMMsearch for NeoRdRp.2.1 completed.                      utils.py:94
+           Running HMMsearch for Olendraite_fam database.            utils.py:94
+[19:31:01] HMMsearch for Olendraite_fam completed.                   utils.py:94
+           Running HMMsearch for Olendraite_gen database.            utils.py:94
+[19:31:40] HMMsearch for Olendraite_gen completed.                   utils.py:94
+           Running HMMsearch for RDRP-scan database.                 utils.py:94
+[19:33:30] HMMsearch for RDRP-scan completed.                        utils.py:94
+           Running HMMsearch for Lucaprot_HMM database.              utils.py:94
+[19:34:33] HMMsearch for Lucaprot_HMM completed.                     utils.py:94
+           Running HMMsearch for Zayed_HMM database.                 utils.py:94
+[19:38:29] HMMsearch for Zayed_HMM completed.                        utils.py:94
+           HMMsearch completed.                                      utils.py:94
+[19:38:30] Consolidating results.                                    utils.py:94
+           Generating plots.                                         utils.py:94
+[19:38:32] Extracting RdRp sequences from the input file.            utils.py:94
+           Running mmseqs easy-taxonomy for taxonomic annotation.    utils.py:94
+[19:38:38] Running mmseqs easy-search for taxonomic annotation.      utils.py:94
+[19:38:42] Taxonomic annotation completed.                           utils.py:94
+           Total Runtime: 0 Hours 25 Minutes 49 Seconds 41 ms        utils.py:94
+           RdRpCATCH completed successfully.                         utils.py:94

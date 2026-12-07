@@ -1,0 +1,137 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         /Users/keyh/YHK116_nanopore/secmarker-0.4/library/tRNAsec_db.cm
+# target sequence database:              ref_genomes/GCA_025602915.1.genomic.fasta
+# output directed to file:               Secmarker_rerun/GCA_025602915.1/infernal.out.tmp
+# max ASCII text line length:            unlimited
+# sequence reporting threshold:          score >= 40
+# number of worker threads:              4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       eukaryota  [CLEN=89]
+Hit scores:
+ rank     E-value  score  bias  sequence           start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  ----------------- ------ ------   --- ----- ----  -----------
+  (1) !   1.1e-16   80.9   0.0  JAHLJZ010000002.1 223324 223409 +  cm    no 0.48  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+
+
+Hit alignments:
+>> JAHLJZ010000002.1  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (1) !   1.1e-16   80.9   0.0  cm        1       89 []      223324      223409 + .. 0.99    no 0.48
+
+                                v                                              v      v                       v      NC
+                           (((((((-(,,<<<<<<_____>>>>>><<<<<<_______>>>>>>,<<<<<______>>>>>,<<<<_______>>>>)-))))))) CS
+          eukaryota      1 GCccgggUGAuCcccggUGGUaccgggGugCgGgCUUCAAAcCcGuaGccGccUuagcaggCggAGcgGUUCgAUUCcgCCUcccggGC 89    
+                           GC::: :UGA+ :::::UGGU ::::: :::GG:CUUCAAA:CC:::G:CG: U AG   :CG:AG:GGUUCGAUUCC:CCU: :::GC
+  JAHLJZ010000002.1 223324 GCAGAACUGAAAUUGACUGGU-GUCGAUAAUGGACUUCAAAUCCAUUGGCGAUU-AGG-UUCGCAGAGGUUCGAUUCCUCCUGGUCUGC 223409
+                           *********************.********************************.999.****************************** PP
+                           AAAAAAAAA,,DDDDDD=====DDDDDDCCCCCC==acd==CCCCCC,VVVVV======VVVVV,TTTT=======TTTTAAAAAAAAA RF
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (89 consensus positions)
+Target sequences:                                              379  (55752148 residues searched)
+Target sequences re-searched for truncated hits:               379  (168276 residues re-searched)
+Windows   passing  local HMM SSV           filter:          135947  (0.3265); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           61576  (0.1553); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           60793  (0.1535); expected (0.15)
+Windows   passing  local HMM Forward       filter:            1548  (0.004156); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1504  (0.004035); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             600  (0.001721); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             596  (0.00171); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             576  (0.001053); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              63  (9.37e-05); expected (0.0001)
+Total CM hits reported:                                          1  (1.538e-06); includes 0 truncated hit(s)
+
+# CPU time: 9.87u 0.28s 00:00:10.14 Elapsed: 00:00:03.10
+//
+Query:       bacteria  [CLEN=94]
+Hit scores:
+ rank     E-value  score  bias  sequence           start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  ----------------- ------ ------   --- ----- ----  -----------
+  (1) !   3.4e-07   47.4   0.0  JAHLJZ010000002.1 223325 223408 +  cm    no 0.46  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+
+
+Hit alignments:
+>> JAHLJZ010000002.1  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (1) !   3.4e-07   47.4   0.0  cm        1       94 []      223325      223408 + .. 0.87    no 0.46
+
+                               v v                                      v    v      v    v                   v v     NC
+                           ((((((((,,<<<<<<____>>>>>><<<<<<_______>>>>>><<<<<<~~~~~~>>>>>>,<<<<<_______>>>>>)))))))) CS
+           bacteria      1 gGggGcgcaUgggccCuGGUGggccccccGGuCUUCAAAaCCggggggggc*[11]*gcccccGgcgGGUUCGAuUCCcgcgcgCccCc 94    
+                           ::G: C :A :::::CUGGUG::::::::GG:CUUCAAA:CC::: G:G:        :C:C   ::GGUUCGAUUCC:: : G :C::
+  JAHLJZ010000002.1 223325 CAGAACUGAAAUUGACUGGUGUCGAUAAUGGACUUCAAAUCCAUUGGCGAU*[ 4]*UUCGCA--GAGGUUCGAUUCCUC-CUGGUCUG 223408
+                           *********************************************876653...3..356666..5899*******9987.8888**** PP
+                           AAAAAAAA,,DDDDDD====DDDDDDCCCCCC==acd==CCCCCCVVVVVV~~~~~~VVVVVV,TTTTT=======TTTTTAAAAAAAA RF
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (94 consensus positions)
+Target sequences:                                              379  (55752148 residues searched)
+Target sequences re-searched for truncated hits:               379  (177372 residues re-searched)
+Windows   passing  local HMM SSV           filter:          152770  (0.3868); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           60670  (0.1647); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           59847  (0.1626); expected (0.15)
+Windows   passing  local HMM Forward       filter:            1140  (0.003273); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1088  (0.003127); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             342  (0.001093); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             332  (0.001057); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             321  (0.0006035); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              38  (5.328e-05); expected (0.0001)
+Total CM hits reported:                                          1  (1.502e-06); includes 0 truncated hit(s)
+
+# CPU time: 8.70u 0.18s 00:00:08.87 Elapsed: 00:00:02.47
+//
+Query:       archaea  [CLEN=90]
+Hit scores:
+ rank     E-value  score  bias  sequence           start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  ----------------- ------ ------   --- ----- ----  -----------
+  (1) !   1.6e-05   46.6   0.0  JAHLJZ010000002.1 223324 223409 +  cm    no 0.48  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+
+
+Hit alignments:
+>> JAHLJZ010000002.1  Paraphysoderma sedebokerense strain JEL821 BKA69scaffold_2, whole genome shotgun sequence
+ rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ ----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (1) !   1.6e-05   46.6   0.0  cm        1       90 []      223324      223409 + .. 0.96    no 0.48
+
+                                v v                                        v    v      v    v                v v      NC
+                           (((((((((,,<<<<<<<____>>>>>>><<<<<<_______>>>>>><<<<<<<____>>>>>>><<<<_______>>>>))))))))) CS
+            archaea      1 GGCgcggGguaCcgggcuUGGUagcccgGGgCGGaCUUCAGAuCCGcCGaGccCcaugugGggCuCGGGGUUCgAUUCCCCcCccgcGCC 90    
+                           G::G: : G A:: G:C UGGU G:C :::::GGACUUCA AUCC::: ::::  A     :::: G:GGUUCGAUUCC:CC : :C::C
+  JAHLJZ010000002.1 223324 GCAGAACUGAAAUUGAC-UGGU-GUCGAUAAUGGACUUCAAAUCCAUUGGCGAUUAG--GUUCGCAGAGGUUCGAUUCCUCCUGGUCUGC 223409
+                           *************9999.9***.9999*********************999998887..8899999************************ PP
+                           AAAAAAAAA,,DDDDDDD====DDDDDDDCCCCCC==acd==CCCCCCVVVVVVV====VVVVVVVTTTT=======TTTTAAAAAAAAA RF
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (90 consensus positions)
+Target sequences:                                              379  (55752148 residues searched)
+Target sequences re-searched for truncated hits:               379  (169792 residues re-searched)
+Windows   passing  local HMM SSV           filter:           96528  (0.2351); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           41741  (0.1053); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           40906  (0.1032); expected (0.15)
+Windows   passing  local HMM Forward       filter:             548  (0.001465); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:             505  (0.001342); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             111  (0.0003188); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             110  (0.0003163); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             106  (0.0001943); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              32  (4.773e-05); expected (0.0001)
+Total CM hits reported:                                          1  (1.538e-06); includes 0 truncated hit(s)
+
+# CPU time: 4.55u 0.06s 00:00:04.60 Elapsed: 00:00:01.18
+//
+[ok]

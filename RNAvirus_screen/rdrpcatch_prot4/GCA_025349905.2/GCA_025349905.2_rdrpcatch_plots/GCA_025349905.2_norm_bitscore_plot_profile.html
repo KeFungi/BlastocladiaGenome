@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-4a20d5a0e9019e0c4c4332261e28644c"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "norm_bitscore_profile", "title": "Normalized Bitscore (Profile)", "type": "quantitative"}}, "height": 400, "title": "Normalized Bitscore Distribution (Profile)", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-4a20d5a0e9019e0c4c4332261e28644c": [{"Sequence_name": "MU624926.1_5", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "666", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 4.976351367790916e-08, "score": 36.08640670776367, "norm_bitscore_profile": 0.014179334659239163, "norm_bitscore_sequence": 0.05418379385550101, "ID_score": 0.11383724513490118, "RdRp_from(AA)": "14", "RdRp_to(AA)": "363", "profile_coverage": 0.11552062868369352, "sequence_coverage": 0.5255255255255256, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

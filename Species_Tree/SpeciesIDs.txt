@@ -1,0 +1,11 @@
+0: Blastocladia_pringsheimii_YHK116.proteins.fasta
+1: GCA_000182925.2.proteins.fasta
+2: GCA_002102555.1.proteins.fasta
+3: GCA_025349905.2.proteins.fasta
+4: GCA_025594325.1.proteins.fasta
+5: GCA_025602915.1.proteins.fasta
+6: GCA_026937265.1.proteins.fasta
+7: GCA_027604645.1.proteins.fasta
+8: GCA_027604705.1.proteins.fasta
+9: GCA_051624525.1.proteins.fasta
+10: GCA_900157425.1.proteins.fasta

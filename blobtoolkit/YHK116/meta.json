@@ -1,0 +1,567 @@
+{
+ "id": "YHK116",
+ "assembly": {
+  "file": "/gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/assembly/YHK116.nextpolish.fasta",
+  "scaffold-count": 129,
+  "span": 30627203,
+  "prefix": "YHK116",
+  "alias": "Blastocladia_pringsheimii_YHK116"
+ },
+ "fields": [
+  {
+   "id": "identifiers",
+   "type": "identifier"
+  },
+  {
+   "id": "gc",
+   "preload": true,
+   "scale": "scaleLinear",
+   "name": "GC",
+   "datatype": "float",
+   "range": [
+    0.3449,
+    0.6762
+   ],
+   "type": "variable"
+  },
+  {
+   "preload": true,
+   "scale": "scaleLog",
+   "id": "length",
+   "name": "Length",
+   "clamp": false,
+   "datatype": "integer",
+   "range": [
+    3336,
+    1167665
+   ],
+   "type": "variable"
+  },
+  {
+   "scale": "scaleLinear",
+   "id": "ncount",
+   "name": "N count",
+   "datatype": "integer",
+   "range": [
+    0,
+    0
+   ],
+   "type": "variable"
+  },
+  {
+   "datatype": "string",
+   "type": "category",
+   "id": "taxonomy",
+   "name": "Taxonomy",
+   "children": [
+    {
+     "id": "bestsumorder",
+     "children": [
+      {
+       "id": "bestsumorder_positions",
+       "name": "bestsumorder_positions",
+       "type": "multiarray",
+       "datatype": "mixed",
+       "preload": false,
+       "active": false,
+       "files": [
+        "/gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/blobtoolkit_np/hits/YHK116.blastn.nt.out",
+        "/gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/blobtoolkit_np/hits/YHK116.diamond.blastx.out"
+       ],
+       "headers": [
+        "taxid",
+        "start",
+        "end",
+        "score",
+        "subject",
+        "index",
+        "title"
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_superkingdom",
+       "name": "bestsumorder_superkingdom",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_superkingdom_cindex",
+         "name": "bestsumorder_superkingdom_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          1
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_superkingdom"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_superkingdom_score",
+         "name": "bestsumorder_superkingdom_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          28502.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_superkingdom"
+        },
+        {
+         "id": "bestsumorder_superkingdom_positions",
+         "name": "bestsumorder_superkingdom_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_superkingdom"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_kingdom",
+       "name": "bestsumorder_kingdom",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_kingdom_cindex",
+         "name": "bestsumorder_kingdom_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          1
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_kingdom"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_kingdom_score",
+         "name": "bestsumorder_kingdom_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          28502.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_kingdom"
+        },
+        {
+         "id": "bestsumorder_kingdom_positions",
+         "name": "bestsumorder_kingdom_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_kingdom"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_phylum",
+       "name": "bestsumorder_phylum",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_phylum_cindex",
+         "name": "bestsumorder_phylum_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          2
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_phylum"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_phylum_score",
+         "name": "bestsumorder_phylum_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          25606.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_phylum"
+        },
+        {
+         "id": "bestsumorder_phylum_positions",
+         "name": "bestsumorder_phylum_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_phylum"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_class",
+       "name": "bestsumorder_class",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_class_cindex",
+         "name": "bestsumorder_class_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          2
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_class"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_class_score",
+         "name": "bestsumorder_class_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          25606.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_class"
+        },
+        {
+         "id": "bestsumorder_class_positions",
+         "name": "bestsumorder_class_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_class"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_order",
+       "name": "bestsumorder_order",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_order_cindex",
+         "name": "bestsumorder_order_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          2
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_order"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_order_score",
+         "name": "bestsumorder_order_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          25606.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_order"
+        },
+        {
+         "id": "bestsumorder_order_positions",
+         "name": "bestsumorder_order_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_order"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_family",
+       "name": "bestsumorder_family",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_family_cindex",
+         "name": "bestsumorder_family_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          2
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_family"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_family_score",
+         "name": "bestsumorder_family_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          25606.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_family"
+        },
+        {
+         "id": "bestsumorder_family_positions",
+         "name": "bestsumorder_family_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_family"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_genus",
+       "name": "bestsumorder_genus",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_genus_cindex",
+         "name": "bestsumorder_genus_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          3
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_genus"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_genus_score",
+         "name": "bestsumorder_genus_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          17604.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_genus"
+        },
+        {
+         "id": "bestsumorder_genus_positions",
+         "name": "bestsumorder_genus_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_genus"
+        }
+       ],
+       "parent": "bestsumorder"
+      },
+      {
+       "id": "bestsumorder_species",
+       "name": "bestsumorder_species",
+       "type": "category",
+       "data": [
+        {
+         "scale": "scaleLinear",
+         "id": "bestsumorder_species_cindex",
+         "name": "bestsumorder_species_cindex",
+         "datatype": "integer",
+         "range": [
+          0,
+          3
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_species"
+        },
+        {
+         "scale": "scaleLog",
+         "id": "bestsumorder_species_score",
+         "name": "bestsumorder_species_score",
+         "clamp": 1,
+         "datatype": "float",
+         "range": [
+          0,
+          9085.0
+         ],
+         "preload": false,
+         "active": false,
+         "type": "variable",
+         "parent": "bestsumorder_species"
+        },
+        {
+         "id": "bestsumorder_species_positions",
+         "name": "bestsumorder_species_positions",
+         "type": "multiarray",
+         "datatype": "string",
+         "preload": false,
+         "active": false,
+         "linked_field": "bestsumorder_positions",
+         "category_slot": 0,
+         "headers": [
+          "name"
+         ],
+         "parent": "bestsumorder_species"
+        }
+       ],
+       "parent": "bestsumorder"
+      }
+     ],
+     "parent": "taxonomy"
+    }
+   ]
+  },
+  {
+   "datatype": "float",
+   "type": "variable",
+   "scale": "scaleLog",
+   "id": "coverage",
+   "name": "coverage",
+   "children": [
+    {
+     "id": "base_coverage",
+     "clamp": 0.01,
+     "range": [
+      0.0,
+      945.1958
+     ],
+     "children": [
+      {
+       "id": "YHK116_cov",
+       "file": "/gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/blobtoolkit_np/YHK116.bam=YHK116",
+       "type": "variable",
+       "parent": "base_coverage"
+      }
+     ],
+     "parent": "coverage"
+    }
+   ]
+  },
+  {
+   "datatype": "mixed",
+   "type": "array",
+   "id": "busco",
+   "name": "Busco",
+   "children": [
+    {
+     "tool": "BUSCO",
+     "version": "6.0.0",
+     "set": "fungi_odb12",
+     "count": 1122,
+     "file": "/gpfs/accounts/tyjames_root/tyjames0/yihongke/YHK116_nanopore/blobtoolkit_np/YHK116.busco_full_table.tsv",
+     "id": "fungi_odb12_busco",
+     "type": "multiarray",
+     "category_slot": 1,
+     "headers": [
+      "Busco id",
+      "Status"
+     ]
+    }
+   ]
+  }
+ ],
+ "links": {},
+ "name": "YHK116",
+ "plot": {
+  "x": "gc",
+  "z": "length",
+  "cat": "bestsumorder_phylum",
+  "y": "YHK116_cov"
+ },
+ "record_type": "record",
+ "records": 129,
+ "taxon": {
+  "taxid": 945684,
+  "superkingdom": "Eukaryota",
+  "kingdom": "Fungi",
+  "phylum": "Blastocladiomycota",
+  "class": "Blastocladiomycetes",
+  "order": "Blastocladiales",
+  "family": "Blastocladiaceae",
+  "genus": "Blastocladia",
+  "species": "Blastocladia pringsheimii"
+ },
+ "version": 1,
+ "revision": 0
+}

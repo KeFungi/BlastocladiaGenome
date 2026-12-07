@@ -1,0 +1,212 @@
+IQ-TREE version 3.1.4 for MacOS ARM 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Yi-Hong-MacBook-Air-557.local (SSE4.2, 8 GB RAM)
+Command: iqtree3 -s rDNA_phylogeny/18S_aligned.fasta -m MFP -B 1000 -T 8 --prefix rDNA_phylogeny/18S
+Seed:    428304 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Nov  2 16:57:29 2026
+Kernel:  SSE2 - 8 threads (8 CPU cores detected)
+
+Reading alignment file rDNA_phylogeny/18S_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00765204 secs using 56.4% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00569201 secs using 72.54% CPU
+Alignment has 62 sequences with 7315 columns, 2508 distinct patterns
+1552 parsimony-informative, 1339 singleton sites, 4424 constant sites
+                       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000244856 secs using 180.5% CPU
+   1  AB026819.1              67.85%    failed      0.00%
+   2  AF356652.1              71.41%    passed     15.21%
+   3  DQ115781.1              75.50%    passed     11.01%
+   4  AY601708.1              76.88%    passed     59.08%
+   5  HQ888716.1              86.03%    passed     14.18%
+   6  DQ536472.1              81.75%    passed     87.10%
+   7  HQ888717.1              77.59%    passed     82.63%
+   8  HQ888718.1              77.62%    passed     89.31%
+   9  HQ888719.1              77.61%    passed     90.93%
+  10  DQ536489.1              75.68%    passed     84.43%
+  11  EF565163.1              76.43%    passed     93.25%
+  12  MT730831.1              36.92%    passed     37.21%
+  13  EU011664.1              76.35%    passed     97.34%
+  14  Z19578.1                30.44%    failed      2.87%
+  15  AY552524.1              74.59%    passed     96.33%
+  16  EF014364.1              73.74%    passed     81.70%
+  17  HQ888684.1              75.79%    passed     88.97%
+  18  HQ888685.1              75.83%    passed     90.39%
+  19  HQ888687.1              76.14%    passed     80.46%
+  20  HQ888694.1              75.93%    passed     90.47%
+  21  HQ888686.1              77.43%    passed     67.01%
+  22  HQ888683.1              75.80%    passed     89.65%
+  23  HQ888688.1              75.91%    passed     47.95%
+  24  HQ888689.1              84.98%    passed     78.20%
+  25  HQ888693.1              75.98%    passed     57.68%
+  26  HQ888690.1              75.75%    passed     58.09%
+  27  HQ888691.1              76.32%    passed     40.22%
+  28  HQ888695.1              77.01%    passed     88.10%
+  29  AY635840.1              74.72%    passed     93.90%
+  30  HQ888696.1              76.95%    passed     55.73%
+  31  YHK116_blastoSSU1_NS6   85.92%    passed     91.95%
+  32  HQ888700.1              76.27%    passed     83.07%
+  33  HQ888701.1              76.64%    passed     77.89%
+  34  HQ888713.1              76.02%    passed     82.16%
+  35  HQ888702.1              76.65%    passed     85.23%
+  36  OQ702914.1              34.45%    failed      0.00%
+  37  AY635842.1              74.29%    passed     78.76%
+  38  HQ888697.1              76.08%    passed     68.68%
+  39  HQ888699.1              75.60%    passed     37.57%
+  40  MT730790.1              34.78%    failed      0.00%
+  41  HQ888698.1              76.53%    passed     86.95%
+  42  AY635822.1              74.64%    passed     87.63%
+  43  HQ888707.1              74.76%    passed     80.95%
+  44  HQ888706.1              75.86%    passed     80.99%
+  45  MT730859.1              35.37%    passed     24.66%
+  46  HQ888703.1              77.63%    passed     68.41%
+  47  HQ888704.1              75.90%    passed     71.65%
+  48  HQ888709.1              75.71%    passed     74.57%
+  49  MT730687.1              34.82%    passed     61.42%
+  50  HQ888710.1              76.05%    passed     74.42%
+  51  HQ888711.1              78.87%    passed     39.57%
+  52  MT730891.1              33.92%    passed     51.28%
+  53  OQ702862.1              33.78%    passed     63.71%
+  54  OQ702867.1              33.81%    passed     64.17%
+  55  HQ888705.1              75.72%    passed     60.47%
+  56  HQ888708.1              77.42%    passed     44.34%
+  57  MT730878.1              33.63%    passed     59.31%
+  58  X62396.1                69.80%    failed      2.23%
+  59  AF322406.1              67.93%    failed      0.00%
+  60  HQ888712.1              64.61%    failed      0.00%
+  61  HQ888715.1              85.33%    failed      0.00%
+  62  HQ888714.1              85.40%    failed      0.00%
+WARNING: 52 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                   69.60%  9 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 0.00037384 secs using 93.09% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.009 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -36213.165
+2. Current log-likelihood: -36211.253
+3. Current log-likelihood: -36209.770
+4. Current log-likelihood: -36208.478
+5. Current log-likelihood: -36207.425
+Optimal log-likelihood: -36206.506
+Rate parameters:  A-C: 0.93581  A-G: 2.89817  A-T: 1.37140  C-G: 0.93760  C-T: 4.82331  G-T: 1.00000
+Base frequencies:  A: 0.268  C: 0.190  G: 0.255  T: 0.287
+Proportion of invariable sites: 0.239
+Gamma shape alpha: 0.596
+Parameters optimization took 5 rounds (0.312 sec)
+Time for fast ML tree search: 1.523 seconds
+
+NOTE: ModelFinder requires 60 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 7315 epsilon: 0.100) ...
+Akaike Information Criterion:           GTR+F+R5
+Corrected Akaike Information Criterion: GTR+F+R5
+Bayesian Information Criterion:         TIM3+F+R4
+Best-fit model: TIM3+F+R4 chosen according to BIC
+
+All model information printed to rDNA_phylogeny/18S.model.gz
+CPU time for ModelFinder: 171.896 seconds (0h:2m:51s)
+Wall-clock time for ModelFinder: 61.849 seconds (0h:1m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 428304)...
+
+NOTE: 29 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -36145.698
+2. Current log-likelihood: -36145.381
+Optimal log-likelihood: -36145.358
+Rate parameters:  A-C: 0.77104  A-G: 2.43479  A-T: 1.00000  C-G: 0.77104  C-T: 4.14422  G-T: 1.00000
+Base frequencies:  A: 0.268  C: 0.190  G: 0.255  T: 0.287
+Site proportion and rates:  (0.528,0.058) (0.236,0.586) (0.171,1.845) (0.065,7.912)
+Parameters optimization took 2 rounds (0.276 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00684381 secs using 421.3% CPU
+Computing ML distances took 0.007387 sec (of wall-clock time) 0.029747 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000137091 secs using 170% CPU
+Constructing RapidNJ tree: done in 0.00736213 secs using 36.61% CPU
+Computing RapidNJ tree took 0.007536 sec (of wall-clock time) 0.002957 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -36241.602
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.950 second
+Computing log-likelihood of 98 initial trees ... 5.010 seconds
+Current best score: -36145.358
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -36129.624
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -36128.176
+Iteration 10 / LogL: -36131.692 / Time: 0h:1m:20s
+Iteration 20 / LogL: -36131.717 / Time: 0h:1m:34s
+Finish initializing candidate tree set (7)
+Current best tree score: -36128.176 / CPU time: 31.497
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -36128.010
+Iteration 30 / LogL: -36128.730 / Time: 0h:1m:45s (0h:2m:22s left)
+Iteration 40 / LogL: -36128.028 / Time: 0h:1m:58s (0h:2m:2s left)
+Iteration 50 / LogL: -36128.352 / Time: 0h:2m:10s (0h:1m:43s left)
+Log-likelihood cutoff on original alignment: -36168.283
+UPDATE BEST LOG-LIKELIHOOD: -36128.006
+Iteration 60 / LogL: -36133.666 / Time: 0h:2m:22s (0h:1m:27s left)
+Iteration 70 / LogL: -36129.271 / Time: 0h:2m:36s (0h:1m:13s left)
+Iteration 80 / LogL: -36129.668 / Time: 0h:2m:48s (0h:0m:59s left)
+Iteration 90 / LogL: -36130.859 / Time: 0h:3m:0s (0h:0m:45s left)
+Iteration 100 / LogL: -36128.596 / Time: 0h:3m:12s (0h:0m:31s left)
+Log-likelihood cutoff on original alignment: -36167.765
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+UPDATE BEST LOG-LIKELIHOOD: -36128.005
+Iteration 110 / LogL: -36137.789 / Time: 0h:3m:25s (0h:1m:58s left)
+Iteration 120 / LogL: -36135.044 / Time: 0h:3m:38s (0h:1m:45s left)
+TREE SEARCH COMPLETED AFTER 125 ITERATIONS / Time: 0h:3m:44s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -36128.005
+Optimal log-likelihood: -36127.994
+Rate parameters:  A-C: 0.76716  A-G: 2.43273  A-T: 1.00000  C-G: 0.76716  C-T: 4.15755  G-T: 1.00000
+Base frequencies:  A: 0.268  C: 0.190  G: 0.255  T: 0.287
+Site proportion and rates:  (0.532,0.058) (0.237,0.598) (0.166,1.851) (0.065,7.989)
+Parameters optimization took 1 rounds (0.110 sec)
+BEST SCORE FOUND : -36127.994
+Creating bootstrap support values...
+Split supports printed to NEXUS file rDNA_phylogeny/18S.splits.nex
+Total tree length: 9.189
+
+Total number of iterations: 125
+CPU time used for tree search: 163.691 sec (0h:2m:43s)
+Wall-clock time used for tree search: 162.175 sec (0h:2m:42s)
+Total CPU time used: 337.253 sec (0h:5m:37s)
+Total wall-clock time used: 224.940 sec (0h:3m:44s)
+
+Computing bootstrap consensus tree...
+Reading input file rDNA_phylogeny/18S.splits.nex...
+62 taxa and 291 splits.
+Consensus tree written to rDNA_phylogeny/18S.contree
+Reading input trees file rDNA_phylogeny/18S.contree
+Log-likelihood of consensus tree: -36128.148
+
+Analysis results written to: 
+  IQ-TREE report:                rDNA_phylogeny/18S.iqtree
+  Maximum-likelihood tree:       rDNA_phylogeny/18S.treefile
+  Likelihood distances:          rDNA_phylogeny/18S.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          rDNA_phylogeny/18S.splits.nex
+  Consensus tree:                rDNA_phylogeny/18S.contree
+  Screen log file:               rDNA_phylogeny/18S.log
+
+Date and Time: Mon Nov  2 17:01:14 2026

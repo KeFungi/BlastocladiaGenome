@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      rquA/NF038261.HMM
+# Target file:     ref_genomes/GCA_025602915.1.proteins.fasta
+# Option settings: hmmsearch --tblout rquA/hmm/GCA_025602915.1.tbl --noali --cut_ga rquA/NF038261.HMM ref_genomes/GCA_025602915.1.proteins.fasta 
+# Current dir:     /Users/keyh/YHK116_nanopore
+# Date:            Sat Oct 24 15:29:53 2026
+# [ok]

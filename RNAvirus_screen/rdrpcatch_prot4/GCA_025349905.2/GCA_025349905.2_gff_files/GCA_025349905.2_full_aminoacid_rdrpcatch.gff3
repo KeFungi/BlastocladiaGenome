@@ -1,0 +1,2 @@
+##gff-version 3
+MU624926.1_5	rdrpcatch	feature	14	363	0	+	.	Translated_sequence_name (frame)=-;Sequence_length(AA)=666;Total_databases_that_the_sequence_was_detected(No_of_Profiles)=NeoRdRp=2;Best_hit_Database=NeoRdRp;Best_hit_profile_name=619.alnta.divvy_RDRP_0.25_1-2546.full;Best_hit_profile_length=2545;Best_hit_e-value=4.976351367790916e-08;Best_hit_bitscore=36.086;RdRp_from(AA)=14;RdRp_to(AA)=363;Best_hit_profile_coverage=0.116;Best_hit_sequence_coverage=0.526;Best_hit_norm_bitscore_profile=0.014;Best_hit_norm_bitscore_sequence=0.054;Best_hit_ID_score=0.114

@@ -1,0 +1,123 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	YHK116_mito	1	51262
+YHK116_mito	Geneious	region	1	51262	.	+	0	Is_circular=true
+YHK116_mito	Geneious	source	1	51262	.	+	.	Name=type: genomic source Genus species
+YHK116_mito	Geneious	exon	1	543	.	+	.	Name=cox1 exon 1
+YHK116_mito	Geneious	CDS	1	543	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356833.36
+YHK116_mito	Geneious	CDS	1693	2031	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356833.36
+YHK116_mito	Geneious	CDS	3134	3373	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356833.36
+YHK116_mito	Geneious	CDS	5619	6107	.	+	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356833.36
+YHK116_mito	Geneious	gene	1	6107	.	+	.	Name=cox1 gene
+YHK116_mito	Geneious	intron	544	1692	.	+	.	Name=cox1 intron 1
+YHK116_mito	Geneious	exon	1693	2031	.	+	.	Name=cox1 exon 2
+YHK116_mito	Geneious	intron	2032	3133	.	+	.	Name=cox1 intron 2
+YHK116_mito	Geneious	exon	3134	3373	.	+	.	Name=cox1 exon 3
+YHK116_mito	Geneious	intron	3374	5618	.	+	.	Name=cox1 intron 3
+YHK116_mito	Geneious	exon	5619	6107	.	+	.	Name=cox1 exon 4
+YHK116_mito	Geneious	tRNA	6329	6410	.	+	.	Name=trnY(gta) tRNA
+YHK116_mito	Geneious	gene	6329	6410	.	+	.	Name=trnY(gta) gene
+YHK116_mito	Geneious	tRNA	6585	6658	.	+	.	Name=trnE(ttc) tRNA
+YHK116_mito	Geneious	gene	6585	6658	.	+	.	Name=trnE(ttc) gene
+YHK116_mito	Geneious	tRNA	6887	6957	.	+	.	Name=trnG(tcc) tRNA
+YHK116_mito	Geneious	gene	6887	6957	.	+	.	Name=trnG(tcc) gene
+YHK116_mito	Geneious	tRNA	7225	7298	.	+	.	Name=trnR(tct) tRNA
+YHK116_mito	Geneious	gene	7225	7298	.	+	.	Name=trnR(tct) gene
+YHK116_mito	Geneious	tRNA	7541	7614	.	+	.	Name=trnA(tgc)
+YHK116_mito	Geneious	gene	7541	7614	.	+	.	Name=trnA(tgc) gene
+YHK116_mito	Geneious	CDS	8203	8886	.	+	0	Name=nad6 CDS
+YHK116_mito	Geneious	gene	8203	8886	.	+	.	Name=nad6 gene
+YHK116_mito	Geneious	tRNA	9340	9413	.	+	.	Name=trnC(gca) tRNA
+YHK116_mito	Geneious	gene	9340	9413	.	+	.	Name=trnC(gca) gene
+YHK116_mito	Geneious	tRNA	9767	9855	.	+	.	Name=trnS(tga) tRNA
+YHK116_mito	Geneious	gene	9767	9855	.	+	.	Name=trnS(tga) gene
+YHK116_mito	Geneious	tRNA	10044	10117	.	+	.	Name=trnN(gtt) tRNA
+YHK116_mito	Geneious	gene	10044	10117	.	+	.	Name=trnN(gtt) gene
+YHK116_mito	Geneious	tRNA	10169	10243	.	+	.	Name=trnH(gtg) tRNA
+YHK116_mito	Geneious	gene	10169	10243	.	+	.	Name=trnH(gtg) gene
+YHK116_mito	Geneious	tRNA	10343	10416	.	+	.	Name=trnI(gat) tRNA
+YHK116_mito	Geneious	gene	10343	10416	.	+	.	Name=trnI(gat) gene
+YHK116_mito	Geneious	rRNA	11059	12812	.	+	.	Name=rns rRNA
+YHK116_mito	Geneious	gene	11059	12812	.	+	.	Name=rns gene
+YHK116_mito	Geneious	CDS	13096	13242	.	+	0	Name=atp8 CDS
+YHK116_mito	Geneious	gene	13096	13242	.	+	.	Name=atp8 gene
+YHK116_mito	Geneious	tRNA	13556	13638	.	+	.	Name=trnL(aag) tRNA
+YHK116_mito	Geneious	gene	13556	13638	.	+	.	Name=trnL(aag) gene
+YHK116_mito	Geneious	tRNA	14699	14771	.	+	.	Name=trnT(tgt) tRNA
+YHK116_mito	Geneious	gene	14699	14771	.	+	.	Name=trnT(tgt) gene
+YHK116_mito	Geneious	CDS	15116	15460	.	+	0	Name=nad3 CDS
+YHK116_mito	Geneious	gene	15116	15460	.	+	.	Name=nad3 gene
+YHK116_mito	Geneious	tRNA	15607	15681	.	+	.	Name=trnM(cat) tRNA
+YHK116_mito	Geneious	gene	15607	15681	.	+	.	Name=trnM(cat) gene
+YHK116_mito	Geneious	CDS	16019	17467	.	+	0	Name=nad2 CDS
+YHK116_mito	Geneious	gene	16019	17467	.	+	.	Name=nad2 gene
+YHK116_mito	Geneious	tRNA	17777	17850	.	+	.	Name=trnM(cat) tRNA
+YHK116_mito	Geneious	gene	17777	17850	.	+	.	Name=trnM(cat) gene
+YHK116_mito	Geneious	tRNA	18078	18151	.	+	.	Name=trnR(tcg) tRNA
+YHK116_mito	Geneious	gene	18078	18151	.	+	.	Name=trnR(tcg) gene
+YHK116_mito	Geneious	tRNA	18584	18667	.	+	.	Name=trnS(gct) tRNA
+YHK116_mito	Geneious	gene	18584	18667	.	+	.	Name=trnS(gct) gene
+YHK116_mito	Geneious	tRNA	19576	19650	.	+	.	Name=trnV(tac) tRNA
+YHK116_mito	Geneious	gene	19576	19650	.	+	.	Name=trnV(tac) gene
+YHK116_mito	Geneious	tRNA	19813	19885	.	+	.	Name=trnW(cca) tRNA
+YHK116_mito	Geneious	gene	19813	19885	.	+	.	Name=trnW(cca) gene
+YHK116_mito	Geneious	tRNA	20076	20148	.	+	.	Name=trnP(tgg) tRNA
+YHK116_mito	Geneious	gene	20076	20148	.	+	.	Name=trnP(tgg) gene
+YHK116_mito	Geneious	tRNA	20433	20505	.	+	.	Name=trnK(ttt) tRNA
+YHK116_mito	Geneious	gene	20433	20505	.	+	.	Name=trnK(ttt) gene
+YHK116_mito	Geneious	CDS	20710	22161	.	+	0	Name=nad4 CDS
+YHK116_mito	Geneious	gene	20710	22161	.	+	.	Name=nad4 gene
+YHK116_mito	Geneious	tRNA	22171	22241	.	+	.	Name=trnM(cat) tRNA
+YHK116_mito	Geneious	gene	22171	22241	.	+	.	Name=trnM(cat) gene
+YHK116_mito	Geneious	CDS	23026	24009	.	+	0	Name=nad1 CDS
+YHK116_mito	Geneious	gene	23026	24009	.	+	.	Name=nad1 gene
+YHK116_mito	Geneious	tRNA	24245	24318	.	+	.	Name=trnD(gtc) tRNA
+YHK116_mito	Geneious	gene	24245	24318	.	+	.	Name=trnD(gtc) gene
+YHK116_mito	Geneious	CDS	24568	24864	.	+	0	Name=nad4L CDS
+YHK116_mito	Geneious	gene	24568	24864	.	+	.	Name=nad4L gene
+YHK116_mito	Geneious	CDS	25311	25535	.	+	0	Name=atp9 CDS
+YHK116_mito	Geneious	gene	25311	25535	.	+	.	Name=atp9 gene
+YHK116_mito	Geneious	tRNA	26125	26206	.	+	.	Name=trnL(taa) tRNA
+YHK116_mito	Geneious	gene	26125	26206	.	+	.	Name=trnL(taa) gene
+YHK116_mito	Geneious	tRNA	26429	26501	.	+	.	Name=trnQ(ttg) tRNA
+YHK116_mito	Geneious	gene	26429	26501	.	+	.	Name=trnQ(ttg) gene
+YHK116_mito	Geneious	tRNA	26727	26797	.	+	.	Name=trnF(gaa) tRNA
+YHK116_mito	Geneious	gene	26727	26797	.	+	.	Name=trnF(gaa) gene
+YHK116_mito	Geneious	CDS	27089	27817	.	+	0	Name=rps3 CDS
+YHK116_mito	Geneious	gene	27089	27817	.	+	.	Name=rps3 gene
+YHK116_mito	mfannot	rRNA	28117	36896	.	+	.	Name=rnl rRNA;ID=rRNA_2
+YHK116_mito	Geneious	exon	28117	31458	.	+	.	Name=rnl exon 1
+YHK116_mito	Geneious	gene	28117	36896	.	+	.	Name=rnl gene
+YHK116_mito	Geneious	intron	31459	33397	.	+	.	Name=rnl intron 1
+YHK116_mito	Geneious	exon	33398	33840	.	+	.	Name=rnl exon 2
+YHK116_mito	Geneious	intron	33841	35284	.	+	.	Name=rnl intron 2
+YHK116_mito	Geneious	exon	35285	35339	.	+	.	Name=rnl exon 3
+YHK116_mito	Geneious	intron	35340	36470	.	+	.	Name=rnl intron 3
+YHK116_mito	Geneious	exon	36471	36896	.	+	.	Name=rnl exon 4
+YHK116_mito	Geneious	exon	38029	38421	.	+	.	Name=cob exon 1
+YHK116_mito	Geneious	CDS	38029	38421	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356838.37
+YHK116_mito	Geneious	CDS	38984	39001	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356838.37
+YHK116_mito	Geneious	CDS	40089	40167	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356838.37
+YHK116_mito	Geneious	CDS	41880	42209	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356838.37
+YHK116_mito	Geneious	CDS	42721	43049	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356838.37
+YHK116_mito	Geneious	gene	38029	43049	.	+	.	Name=cob gene
+YHK116_mito	Geneious	intron	38422	38983	.	+	.	Name=cob intron 1
+YHK116_mito	Geneious	exon	38984	39001	.	+	.	Name=cob exon 2
+YHK116_mito	Geneious	intron	39002	40088	.	+	.	Name=cob intron 2
+YHK116_mito	Geneious	exon	40089	40167	.	+	.	Name=cob exon 3
+YHK116_mito	Geneious	intron	40168	41879	.	+	.	Name=cob intron 3
+YHK116_mito	Geneious	exon	41880	42209	.	+	.	Name=cob exon 4
+YHK116_mito	Geneious	intron	42210	42720	.	+	.	Name=cob intron 4
+YHK116_mito	Geneious	exon	42721	43049	.	+	.	Name=cob exon 5
+YHK116_mito	Geneious	CDS	43540	44361	.	+	0	Name=cox3 CDS
+YHK116_mito	Geneious	gene	43540	44361	.	+	.	Name=cox3 gene
+YHK116_mito	Geneious	CDS	44763	45500	.	+	0	Name=cox2 CDS
+YHK116_mito	Geneious	gene	44763	45500	.	+	.	Name=cox2 gene
+YHK116_mito	Geneious	exon	46102	47041	.	+	.	Name=nad5 exon 1
+YHK116_mito	Geneious	CDS	46102	47041	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356839.38
+YHK116_mito	Geneious	CDS	48388	49376	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356839.38
+YHK116_mito	Geneious	gene	46102	49376	.	+	.	Name=nad5 gene
+YHK116_mito	Geneious	intron	47042	48387	.	+	.	Name=nad5 intron 1
+YHK116_mito	Geneious	exon	48388	49376	.	+	.	Name=nad5 exon 2
+YHK116_mito	Geneious	CDS	50303	51079	.	+	0	Name=atp6 CDS
+YHK116_mito	Geneious	gene	50303	51079	.	+	.	Name=atp6 gene

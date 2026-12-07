@@ -1,0 +1,13 @@
+species,strain,source,accession_or_library,assembly_method,seed,notes
+Blastocladia pringsheimii,YHK116,this study,this study,contig extracted from the nuclear assembly by BLAT,U41288.1 proteins,excluded from the nuclear annotation
+Allomyces macrogynus,ATCC 46923,GenBank,U41288.1,published sequence,,seed for all AAFTF mito assemblies
+Blastocladiella sp.,,GenBank,MN873040.1,published sequence,,seed for the NOVOPlasty assembly
+Blastocladiella emersonii,,GenBank,DQ287690.1,published sequence,,identical to the ATCC 22665 assembly; not analysed separately
+Blastocladiella emersonii,ATCC 22665,SRA,SRR12507012,NOVOPlasty on a 1% subsample (seqkit sample seed 11),MN873040.1,
+Blastocladiella britannica,JEL711,SRA,SRR5167031,AAFTF trim and AAFTF mito,U41288.1,
+Catenaria anguillulae,PL171,SRA,SRR3927528,AAFTF trim and AAFTF mito,U41288.1,
+Coelomomyces lativittatus,ClRM-AVA-1,SRA,SRR12904458,AAFTF trim and AAFTF mito,U41288.1,
+Paraphysoderma sedebokerense,JEL821,SRA,SRR6447920,AAFTF trim and AAFTF mito,U41288.1,
+Allomyces javanicus,California 12,JGI,project 1249973 library GPGZZ,AAFTF trim and AAFTF mito,U41288.1,
+Allomyces arbuscula,Burma 1F,JGI,project 1249972 library GPGZY,AAFTF trim and AAFTF mito,U41288.1,
+Sorochytrium milnesiophthora,CZEUM2018,GenBank,JAVQLU010000068.1,published sequence,U41288.1,

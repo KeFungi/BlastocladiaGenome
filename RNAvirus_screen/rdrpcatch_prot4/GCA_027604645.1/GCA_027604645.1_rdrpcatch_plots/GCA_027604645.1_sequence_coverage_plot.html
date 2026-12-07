@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-243655114229b92ff28d90c1d26f4af2"}, "mark": {"type": "boxplot"}, "encoding": {"color": {"field": "db_name", "type": "nominal"}, "x": {"field": "db_name", "title": "Database", "type": "nominal"}, "y": {"field": "sequence_coverage", "title": "Sequence Coverage", "type": "quantitative"}}, "height": 400, "title": "Sequence Coverage Distribution", "width": 600, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-243655114229b92ff28d90c1d26f4af2": [{"Sequence_name": "JADHYU010000029.1_113", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "875", "Profile_name": "295.alnta.divvy_RDRP_0.25_918-1524.full", "Profile_length": "606", "E-value": 8.005557716016046e-07, "score": 33.84236526489258, "norm_bitscore_profile": 0.05584548723579633, "norm_bitscore_sequence": 0.038676988874162946, "ID_score": 0.15667761696709526, "RdRp_from(AA)": "190", "RdRp_to(AA)": "533", "profile_coverage": 0.33993399339933994, "sequence_coverage": 0.30514285714285716, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYU010000039.1_15", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "368", "Profile_name": "748.alnta.divvy_RDRP_0.25_920-1097.full", "Profile_length": "176", "E-value": 2.336382681111089e-09, "score": 42.69343948364258, "norm_bitscore_profile": 0.24257636070251465, "norm_bitscore_sequence": 0.11601478120555049, "ID_score": 0.35577866236368816, "RdRp_from(AA)": "194", "RdRp_to(AA)": "334", "profile_coverage": 0.7045454545454546, "sequence_coverage": 0.38315217391304346, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYU010000295.1_7", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "334", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 7.079421358101348e-09, "score": 38.89588928222656, "norm_bitscore_profile": 0.015283257085354248, "norm_bitscore_sequence": 0.11645475833001964, "ID_score": 0.22099937092174182, "RdRp_from(AA)": "123", "RdRp_to(AA)": "325", "profile_coverage": 0.06758349705304519, "sequence_coverage": 0.6077844311377245, "Total_positive_profiles": "1", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYU010000023.1_44", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "801", "Profile_name": "619.alnta.divvy_RDRP_0.25_1-2546.full", "Profile_length": "2545", "E-value": 3.2558168653269305e-07, "score": 33.380306243896484, "norm_bitscore_profile": 0.013116033887582116, "norm_bitscore_sequence": 0.041673291190882006, "ID_score": 0.1023935774352653, "RdRp_from(AA)": "108", "RdRp_to(AA)": "453", "profile_coverage": 0.11552062868369352, "sequence_coverage": 0.43196004993757803, "Total_positive_profiles": "2", "db_name": "NeoRdRp"}, {"Sequence_name": "JADHYU010000239.1_13", "Translated_sequence_name (frame)": "-", "Sequence_length(AA)": "167", "Profile_name": "Ipomovirus_consensusadded.c090.fasta", "Profile_length": "536", "E-value": 5.48273904520605e-13, "score": 54.04378890991211, "norm_bitscore_profile": 0.10082796438416439, "norm_bitscore_sequence": 0.32361550245456355, "ID_score": 0.4740683237711589, "RdRp_from(AA)": "8", "RdRp_to(AA)": "148", "profile_coverage": 0.22201492537313433, "sequence_coverage": 0.844311377245509, "Total_positive_profiles": "1", "db_name": "Olendraite_gen"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

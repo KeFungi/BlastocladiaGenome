@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      rquA/NF038261.HMM
+# Target file:     ref_genomes/Blastocladia_pringsheimii_YHK116.proteins.fasta
+# Option settings: hmmsearch --tblout /private/tmp/claude-501/-Users-keyh-YHK116-nanopore/a8c866e9-905e-4c5f-8610-f982f5db48bc/scratchpad/rqua/Blastocladia_pringsheimii_YHK116.tbl --noali --cut_ga rquA/NF038261.HMM ref_genomes/Blastocladia_pringsheimii_YHK116.proteins.fasta 
+# Current dir:     /Users/keyh/YHK116_nanopore
+# Date:            Sat Oct 31 14:31:18 2026
+# [ok]

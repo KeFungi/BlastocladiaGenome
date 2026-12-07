@@ -1,0 +1,107 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.5 (Sep 2023)
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         /Users/keyh/YHK116_nanopore/secmarker-0.4/library/tRNAsec_db.cm
+# target sequence database:              ref_genomes/GCA_025594325.1.genomic.fasta
+# output directed to file:               Secmarker_rerun/GCA_025594325.1/infernal.out.tmp
+# max ASCII text line length:            unlimited
+# sequence reporting threshold:          score >= 40
+# number of worker threads:              4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       eukaryota  [CLEN=89]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (89 consensus positions)
+Target sequences:                                               21  (65308450 residues searched)
+Target sequences re-searched for truncated hits:                21  (9324 residues re-searched)
+Windows   passing  local HMM SSV           filter:          206770  (0.4213); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           79761  (0.1754); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           49869  (0.1106); expected (0.15)
+Windows   passing  local HMM Forward       filter:            3332  (0.0079); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1952  (0.004603); expected (0.003)
+Windows   passing glocal HMM Forward       filter:            1381  (0.003667); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:            1284  (0.003397); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:            1285  (0.002058); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              83  (0.00011); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 15.65u 0.34s 00:00:15.99 Elapsed: 00:00:04.65
+//
+Query:       bacteria  [CLEN=94]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (94 consensus positions)
+Target sequences:                                               21  (65308450 residues searched)
+Target sequences re-searched for truncated hits:                21  (9828 residues re-searched)
+Windows   passing  local HMM SSV           filter:          232879  (0.4953); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:           96170  (0.2238); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           43240  (0.1017); expected (0.15)
+Windows   passing  local HMM Forward       filter:            3101  (0.007939); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            1299  (0.003289); expected (0.003)
+Windows   passing glocal HMM Forward       filter:             901  (0.002596); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:             799  (0.002273); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:             805  (0.001327); expected (0.003)
+Envelopes passing  local CM  CYK           filter:             130  (0.0001662); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 15.00u 0.61s 00:00:15.61 Elapsed: 00:00:06.41
+//
+Query:       archaea  [CLEN=90]
+Hit scores:
+ rank     E-value  score  bias  sequence  start    end   mdl trunc   gc  description
+ ----   --------- ------ -----  -------- ------ ------   --- ----- ----  -----------
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Hit alignments:
+
+   [No hits detected that satisfy reporting thresholds]
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (90 consensus positions)
+Target sequences:                                               21  (65308450 residues searched)
+Target sequences re-searched for truncated hits:                21  (9408 residues re-searched)
+Windows   passing  local HMM SSV           filter:          335178  (0.6625); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:          160819  (0.3564); expected (0.15)
+Windows   passing  local HMM Viterbi  bias filter:           37083  (0.08729); expected (0.15)
+Windows   passing  local HMM Forward       filter:            7362  (0.01909); expected (0.003)
+Windows   passing  local HMM Forward  bias filter:            2140  (0.00558); expected (0.003)
+Windows   passing glocal HMM Forward       filter:            1522  (0.004633); expected (0.003)
+Windows   passing glocal HMM Forward  bias filter:            1273  (0.003822); expected (0.003)
+Envelopes passing glocal HMM envelope defn filter:            1308  (0.002213); expected (0.003)
+Envelopes passing  local CM  CYK           filter:              93  (0.0001267); expected (0.0001)
+Total CM hits reported:                                          0  (0); includes 0 truncated hit(s)
+
+# CPU time: 21.71u 0.89s 00:00:22.60 Elapsed: 00:00:09.39
+//
+[ok]

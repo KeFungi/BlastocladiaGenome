@@ -1,0 +1,52 @@
+[2026-10-31 13:22:00.676] [jointLog] [info] setting maxHashResizeThreads to 8
+[2026-10-31 13:22:00.676] [jointLog] [info] Fragment incompatibility prior below threshold.  Incompatible fragments will be ignored.
+[2026-10-31 13:22:00.676] [jointLog] [info] Usage of --validateMappings implies use of minScoreFraction. Since not explicitly specified, it is being set to 0.65
+[2026-10-31 13:22:00.677] [jointLog] [info] Setting consensusSlack to selective-alignment default of 0.35.
+[2026-10-31 13:22:00.677] [jointLog] [info] parsing read library format
+[2026-10-31 13:22:00.679] [jointLog] [info] There is 1 library.
+[2026-10-31 13:22:00.682] [jointLog] [info] Loading pufferfish index
+[2026-10-31 13:22:00.683] [jointLog] [info] Loading dense pufferfish index.
+[2026-10-31 13:22:01.700] [jointLog] [info] done
+[2026-10-31 13:22:01.786] [jointLog] [info] Index contained 12,887 targets
+[2026-10-31 13:22:01.945] [jointLog] [info] Number of decoys : 0
+[2026-10-31 13:24:47.067] [jointLog] [info] Computed 24,301 rich equivalence classes for further processing
+[2026-10-31 13:24:47.067] [jointLog] [info] Counted 45,806,306 total reads in the equivalence classes 
+[2026-10-31 13:24:47.074] [jointLog] [info] Number of mappings discarded because of alignment score : 20,844,849
+[2026-10-31 13:24:47.074] [jointLog] [info] Number of fragments entirely discarded because of alignment score : 9,772,367
+[2026-10-31 13:24:47.074] [jointLog] [info] Number of fragments discarded because they are best-mapped to decoys : 0
+[2026-10-31 13:24:47.074] [jointLog] [info] Number of fragments discarded because they have only dovetail (discordant) mappings to valid targets : 15,154,485
+[2026-10-31 13:24:47.074] [jointLog] [info] Mapping rate = 75.5283%
+
+[2026-10-31 13:24:47.074] [jointLog] [info] finished quantifyLibrary()
+[2026-10-31 13:24:47.076] [jointLog] [info] Starting optimizer
+[2026-10-31 13:24:47.104] [jointLog] [info] Marked 0 weighted equivalence classes as degenerate
+[2026-10-31 13:24:47.105] [jointLog] [info] iteration = 0 | max rel diff. = 27830.6
+[2026-10-31 13:24:47.112] [jointLog] [info] iteration 11, adjusting effective lengths to account for biases
+[2026-10-31 13:24:47.067] [fileLog] [info] 
+At end of round 0
+==================
+Observed 60647903 total fragments (60647903 in most recent round)
+
+[2026-10-31 13:24:49.225] [jointLog] [info] Computed expected counts (for bias correction)
+[2026-10-31 13:24:49.225] [jointLog] [info] processed bias for 0.0% of the transcripts
+[2026-10-31 13:24:49.424] [jointLog] [info] processed bias for 10.0% of the transcripts
+[2026-10-31 13:24:49.610] [jointLog] [info] processed bias for 20.0% of the transcripts
+[2026-10-31 13:24:49.814] [jointLog] [info] processed bias for 30.0% of the transcripts
+[2026-10-31 13:24:50.004] [jointLog] [info] processed bias for 40.0% of the transcripts
+[2026-10-31 13:24:50.215] [jointLog] [info] processed bias for 50.0% of the transcripts
+[2026-10-31 13:24:50.400] [jointLog] [info] processed bias for 60.0% of the transcripts
+[2026-10-31 13:24:50.580] [jointLog] [info] processed bias for 70.0% of the transcripts
+[2026-10-31 13:24:50.763] [jointLog] [info] processed bias for 80.0% of the transcripts
+[2026-10-31 13:24:50.955] [jointLog] [info] processed bias for 90.0% of the transcripts
+[2026-10-31 13:24:51.161] [jointLog] [info] processed bias for 100.0% of the transcripts
+[2026-10-31 13:24:51.164] [jointLog] [info] processed bias for 100.0% of the transcripts
+[2026-10-31 13:24:51.228] [jointLog] [info] iteration = 100 | max rel diff. = 0.398835
+[2026-10-31 13:24:51.299] [jointLog] [info] iteration = 200 | max rel diff. = 0.0640574
+[2026-10-31 13:24:51.333] [jointLog] [info] iteration = 249 | max rel diff. = 0.0073699
+[2026-10-31 13:24:51.334] [jointLog] [info] Finished optimizer
+[2026-10-31 13:24:51.334] [jointLog] [info] writing output 
+
+[2026-10-31 13:24:51.354] [jointLog] [warning] NOTE: Read Lib [[ RNAseq/reads/9817-YK-3_S51_R1_001.fastq.gz, RNAseq/reads/9817-YK-3_S51_R2_001.fastq.gz]] :
+
+Detected a *potential* strand bias > 1% in an unstranded protocol check the file: RNAseq/quant/9817-YK-3_S51_quant/lib_format_counts.json for details
+

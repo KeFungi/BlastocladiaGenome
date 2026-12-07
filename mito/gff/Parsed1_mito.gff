@@ -1,0 +1,130 @@
+##gff-version 3
+##source-version geneious 2024.0.5
+##sequence-region	Parsed1_mito	1	44301
+Parsed1_mito	Geneious	region	1	44301	.	+	0	Is_circular=true
+Parsed1_mito	Geneious	source	1	44301	.	+	.	Name=type: genomic source Genus species
+Parsed1_mito	Geneious	CDS	8021	8415	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	CDS	6524	6665	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	CDS	5040	5220	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	CDS	3237	3394	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	CDS	1558	1920	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	CDS	1	366	.	-	0	Name=cox1 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356789.32
+Parsed1_mito	Geneious	exon	1	366	.	-	.	Name=cox1 exon 6
+Parsed1_mito	Geneious	gene	1	8415	.	-	.	Name=cox1 gene
+Parsed1_mito	Geneious	intron	367	1557	.	-	.	Name=cox1 intron 5
+Parsed1_mito	Geneious	exon	1558	1920	.	-	.	Name=cox1 exon 5
+Parsed1_mito	Geneious	intron	1921	3236	.	-	.	Name=cox1 intron 4
+Parsed1_mito	Geneious	exon	3237	3394	.	-	.	Name=cox1 exon 4
+Parsed1_mito	Geneious	intron	3395	5039	.	-	.	Name=cox1 intron 3
+Parsed1_mito	Geneious	exon	5040	5220	.	-	.	Name=cox1 exon 3
+Parsed1_mito	Geneious	intron	5221	6523	.	-	.	Name=cox1 intron 2
+Parsed1_mito	Geneious	exon	6524	6665	.	-	.	Name=cox1 exon 2
+Parsed1_mito	Geneious	intron	6666	8020	.	-	.	Name=cox1 intron 1
+Parsed1_mito	Geneious	exon	8021	8415	.	-	.	Name=cox1 exon 1
+Parsed1_mito	Geneious	CDS	8770	9501	.	+	0	Name=cox2 CDS
+Parsed1_mito	Geneious	gene	8770	9501	.	+	.	Name=cox2 gene
+Parsed1_mito	Geneious	tRNA	9600	9673	.	+	.	Name=trnH(gtg) tRNA
+Parsed1_mito	Geneious	gene	9600	9673	.	+	.	Name=trnH(gtg) gene
+Parsed1_mito	Geneious	tRNA	9846	9919	.	+	.	Name=trnV(tac) tRNA
+Parsed1_mito	Geneious	gene	9846	9919	.	+	.	Name=trnV(tac) gene
+Parsed1_mito	Geneious	tRNA	9980	10051	.	+	.	Name=trnW(cca) tRNA
+Parsed1_mito	Geneious	gene	9980	10051	.	+	.	Name=trnW(cca) gene
+Parsed1_mito	Geneious	tRNA	10071	10142	.	+	.	Name=trnG(tcc) tRNA
+Parsed1_mito	Geneious	gene	10071	10142	.	+	.	Name=trnG(tcc) gene
+Parsed1_mito	Geneious	tRNA	10266	10339	.	+	.	Name=trnR(tct) tRNA
+Parsed1_mito	Geneious	gene	10266	10339	.	+	.	Name=trnR(tct) gene
+Parsed1_mito	Geneious	CDS	10451	10594	.	+	0	Name=atp8 CDS
+Parsed1_mito	Geneious	gene	10451	10594	.	+	.	Name=atp8 gene
+Parsed1_mito	Geneious	tRNA	10732	10816	.	+	.	Name=trnL(tag) tRNA
+Parsed1_mito	Geneious	gene	10732	10816	.	+	.	Name=trnL(tag) gene
+Parsed1_mito	Geneious	tRNA	11000	11071	.	+	.	Name=trnM(cat) tRNA
+Parsed1_mito	Geneious	gene	11000	11071	.	+	.	Name=trnM(cat) gene
+Parsed1_mito	Geneious	CDS	11269	11493	.	+	0	Name=atp9 CDS
+Parsed1_mito	Geneious	gene	11269	11493	.	+	.	Name=atp9 gene
+Parsed1_mito	Geneious	CDS	11725	11925	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356822.33
+Parsed1_mito	Geneious	CDS	13684	13875	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356822.33
+Parsed1_mito	Geneious	CDS	15533	15629	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356822.33
+Parsed1_mito	Geneious	CDS	16892	17559	.	+	0	Name=cob CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356822.33
+Parsed1_mito	Geneious	exon	11725	11925	.	+	.	Name=cob exon 1
+Parsed1_mito	Geneious	gene	11725	17559	.	+	.	Name=cob gene
+Parsed1_mito	Geneious	intron	11926	13683	.	+	.	Name=cob intron 1
+Parsed1_mito	Geneious	exon	13684	13875	.	+	.	Name=cob exon 2
+Parsed1_mito	Geneious	intron	13876	15532	.	+	.	Name=cob intron 2
+Parsed1_mito	Geneious	exon	15533	15629	.	+	.	Name=cob exon 3
+Parsed1_mito	Geneious	intron	15630	16891	.	+	.	Name=cob intron 3
+Parsed1_mito	Geneious	exon	16892	17559	.	+	.	Name=cob exon 4
+Parsed1_mito	Geneious	tRNA	17652	17732	.	+	.	Name=trnY(gta) tRNA
+Parsed1_mito	Geneious	gene	17652	17732	.	+	.	Name=trnY(gta) gene
+Parsed1_mito	Geneious	tRNA	18001	18073	.	+	.	Name=trnE(ttc) tRNA
+Parsed1_mito	Geneious	gene	18001	18073	.	+	.	Name=trnE(ttc) gene
+Parsed1_mito	Geneious	tRNA	18168	18240	.	+	.	Name=trnP(tgg) tRNA
+Parsed1_mito	Geneious	gene	18168	18240	.	+	.	Name=trnP(tgg) gene
+Parsed1_mito	Geneious	tRNA	18358	18430	.	+	.	Name=trnK(ttt) tRNA
+Parsed1_mito	Geneious	gene	18358	18430	.	+	.	Name=trnK(ttt) gene
+Parsed1_mito	Geneious	CDS	18953	20401	.	+	0	Name=nad4 CDS
+Parsed1_mito	Geneious	gene	18953	20401	.	+	.	Name=nad4 gene
+Parsed1_mito	Geneious	CDS	20992	21786	.	+	0	Name=atp6 CDS
+Parsed1_mito	Geneious	gene	20992	21786	.	+	.	Name=atp6 gene
+Parsed1_mito	Geneious	CDS	22223	23785	.	+	0	Name=nad2 CDS
+Parsed1_mito	Geneious	gene	22223	23785	.	+	.	Name=nad2 gene
+Parsed1_mito	Geneious	tRNA	23856	23938	.	+	.	Name=trnL(taa) tRNA
+Parsed1_mito	Geneious	gene	23856	23938	.	+	.	Name=trnL(taa) gene
+Parsed1_mito	Geneious	rRNA	24085	26077	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356826.34
+Parsed1_mito	Geneious	rRNA	26854	27232	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356826.34
+Parsed1_mito	Geneious	rRNA	28596	28657	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356826.34
+Parsed1_mito	Geneious	rRNA	29227	29297	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356826.34
+Parsed1_mito	Geneious	rRNA	30687	31013	.	+	.	Name=rnl rRNA;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356826.34
+Parsed1_mito	Geneious	exon	24085	26077	.	+	.	Name=rnl exon 1
+Parsed1_mito	Geneious	gene	24085	31013	.	+	.	Name=rnl gene
+Parsed1_mito	Geneious	intron	26078	26853	.	+	.	Name=rnl intron 1
+Parsed1_mito	Geneious	exon	26854	27232	.	+	.	Name=rnl exon 2
+Parsed1_mito	Geneious	intron	27233	28595	.	+	.	Name=rnl intron 2
+Parsed1_mito	Geneious	exon	28596	28657	.	+	.	Name=rnl exon 3
+Parsed1_mito	Geneious	intron	28658	29226	.	+	.	Name=rnl intron 3
+Parsed1_mito	Geneious	exon	29227	29297	.	+	.	Name=rnl exon 4
+Parsed1_mito	Geneious	intron	29298	30686	.	+	.	Name=rnl intron 4
+Parsed1_mito	Geneious	exon	30687	31013	.	+	.	Name=rnl exon 5
+Parsed1_mito	Geneious	CDS	31128	31421	.	-	0	Name=nad4L CDS
+Parsed1_mito	Geneious	gene	31128	31421	.	-	.	Name=nad4L gene
+Parsed1_mito	Geneious	tRNA	31623	31694	.	-	.	Name=trnD(gtc) tRNA
+Parsed1_mito	Geneious	gene	31623	31694	.	-	.	Name=trnD(gtc) gene
+Parsed1_mito	Geneious	CDS	31794	32387	.	-	0	Name=nad6 CDS
+Parsed1_mito	Geneious	gene	31794	32387	.	-	.	Name=nad6 gene
+Parsed1_mito	Geneious	tRNA	32404	32477	.	-	.	Name=trnA(tgc)
+Parsed1_mito	Geneious	gene	32404	32477	.	-	.	Name=trnA(tgc) gene
+Parsed1_mito	Geneious	tRNA	32489	32561	.	-	.	Name=trnN(gtt) tRNA
+Parsed1_mito	Geneious	gene	32489	32561	.	-	.	Name=trnN(gtt) gene
+Parsed1_mito	Geneious	tRNA	32768	32856	.	-	.	Name=trnS(tga) tRNA
+Parsed1_mito	Geneious	gene	32768	32856	.	-	.	Name=trnS(tga) gene
+Parsed1_mito	Geneious	tRNA	33304	33375	.	+	.	Name=trnC(gca) tRNA
+Parsed1_mito	Geneious	gene	33304	33375	.	+	.	Name=trnC(gca) gene
+Parsed1_mito	Geneious	tRNA	33556	33628	.	+	.	Name=trnT(tgt) tRNA
+Parsed1_mito	Geneious	gene	33556	33628	.	+	.	Name=trnT(tgt) gene
+Parsed1_mito	Geneious	CDS	33689	34039	.	+	0	Name=nad3 CDS
+Parsed1_mito	Geneious	gene	33689	34039	.	+	.	Name=nad3 gene
+Parsed1_mito	Geneious	tRNA	34046	34120	.	+	.	Name=trnM(cat) tRNA
+Parsed1_mito	Geneious	gene	34046	34120	.	+	.	Name=trnM(cat) gene
+Parsed1_mito	Geneious	tRNA	34264	34336	.	+	.	Name=trnQ(ttg) tRNA
+Parsed1_mito	Geneious	gene	34264	34336	.	+	.	Name=trnQ(ttg) gene
+Parsed1_mito	Geneious	tRNA	34351	34424	.	+	.	Name=trnF(gaa) tRNA
+Parsed1_mito	Geneious	gene	34351	34424	.	+	.	Name=trnF(gaa) gene
+Parsed1_mito	Geneious	CDS	34778	35470	.	+	0	Name=rps3 CDS
+Parsed1_mito	Geneious	gene	34778	35470	.	+	.	Name=rps3 gene
+Parsed1_mito	Geneious	tRNA	35484	35556	.	+	.	Name=trnI(gat) tRNA
+Parsed1_mito	Geneious	gene	35484	35556	.	+	.	Name=trnI(gat) gene
+Parsed1_mito	Geneious	rRNA	35738	37123	.	+	.	Name=rns rRNA
+Parsed1_mito	Geneious	gene	35738	37123	.	+	.	Name=rns gene
+Parsed1_mito	Geneious	CDS	37420	38235	.	+	0	Name=cox3 CDS
+Parsed1_mito	Geneious	gene	37420	38235	.	+	.	Name=cox3 gene
+Parsed1_mito	Geneious	CDS	38688	39695	.	+	0	Name=nad1 CDS
+Parsed1_mito	Geneious	gene	38688	39695	.	+	.	Name=nad1 gene
+Parsed1_mito	Geneious	tRNA	39870	39943	.	+	.	Name=trnM(cat) tRNA
+Parsed1_mito	Geneious	gene	39870	39943	.	+	.	Name=trnM(cat) gene
+Parsed1_mito	Geneious	tRNA	40105	40188	.	+	.	Name=trnS(gct) tRNA
+Parsed1_mito	Geneious	gene	40105	40188	.	+	.	Name=trnS(gct) gene
+Parsed1_mito	Geneious	CDS	40587	41360	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356829.35
+Parsed1_mito	Geneious	CDS	42459	43775	.	+	0	Name=nad5 CDS;ID=WPt0KMNs46mDHFEewoJuL04CEsE.1715751356829.35
+Parsed1_mito	Geneious	exon	40587	41360	.	+	.	Name=nad5 exon 1
+Parsed1_mito	Geneious	gene	40587	43775	.	+	.	Name=nad5 gene
+Parsed1_mito	Geneious	intron	41361	42458	.	+	.	Name=nad5 intron 1
+Parsed1_mito	Geneious	exon	42459	43775	.	+	.	Name=nad5 exon 2

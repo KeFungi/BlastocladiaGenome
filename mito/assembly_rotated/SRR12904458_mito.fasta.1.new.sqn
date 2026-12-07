@@ -1,0 +1,2115 @@
+Seq-submit ::= {
+  sub {
+    contact {
+      contact {
+        name
+          name {
+            last "Last" ,
+            first "First" ,
+            initials "F." } ,
+        affil
+          std {
+            affil "Affilation" ,
+            div "Division" ,
+            city "City" ,
+            sub "Province" ,
+            country "Country" ,
+            street "Street" ,
+            email "Name@serveur.com" ,
+            fax "999 999-9999" ,
+            phone "999 999-9999" ,
+            postal-code "X9X 8Y8" } } } ,
+    cit {
+      authors {
+        names
+          std {
+            {
+              name
+                name {
+                  last "Last" ,
+                  first "First" ,
+                  initials "F." } } } ,
+        affil
+          std {
+            affil "Affilation" ,
+            div "Division" ,
+            city "City" ,
+            sub "Province" ,
+            country "Country" ,
+            street "Street" ,
+            postal-code "X9X 8Y8" } } ,
+      date
+        std {
+          year 2024 ,
+          month 5 ,
+          day 10 } } ,
+    subtype new ,
+    tool "tbl2asn 25.8 - LINUX UNIX" } ,
+  data
+    entrys {
+      set {
+        class genbank ,
+        seq-set {
+          set {
+            class nuc-prot ,
+            descr {
+              source {
+                genome mitochondrion ,
+                org {
+                  taxname "Genus species" ,
+                  orgname {
+                    mod {
+                      {
+                        subtype type ,
+                        subname "genomic" } } ,
+                    gcode 1 ,
+                    mgcode 1 } } } ,
+              pub {
+                pub {
+                  pmid 10821186 } } ,
+              comment "Complete genome" ,
+              user {
+                type
+                  str "NcbiCleanup" ,
+                data {
+                  {
+                    label
+                      str "method" ,
+                    data
+                      str "SeriousSeqEntryCleanup" } ,
+                  {
+                    label
+                      str "version" ,
+                    data
+                      int 8 } ,
+                  {
+                    label
+                      str "month" ,
+                    data
+                      int 5 } ,
+                  {
+                    label
+                      str "day" ,
+                    data
+                      int 10 } ,
+                  {
+                    label
+                      str "year" ,
+                    data
+                      int 2024 } } } ,
+              create-date
+                std {
+                  year 2024 ,
+                  month 5 ,
+                  day 10 } } ,
+            seq-set {
+              seq {
+                id {
+                  local
+                    str "C_0" } ,
+                descr {
+                  title "Dictyostelium discoideum mitochondrial DNA, complete
+ sequence." ,
+                  molinfo {
+                    biomol genomic ,
+                    completeness complete } } ,
+                inst {
+                  repr raw ,
+                  mol dna ,
+                  length 18773 ,
+                  topology circular ,
+                  seq-data
+                    iupacna "ATGAAGAGATGGATATATTCAACAAGTGCGAAAGATATAGGAGTATTAT
+ATATAATGTTTTCAATAATAGCAGGATTAATAGGGACAAGTTTATCAATGATAATAAGATTAGAGTTAGCAGGTCCGG
+GAGTACAATATGTAGGTGGACAGATATATAATGTGATAATAACAGCTCATGCATTTTTAATGATATTTTTTTTTGTGA
+TGCCAGGATTAATAGGAGGATTAGGGAATTATTTAGTACCATTAATGATAGGAGCTCCAGATGTAGCATTTCCAAGAT
+TAAATAATATAAGTTTTTGGTTATTAATACCATCAATAATATTATTATTGAGTTCAGCATTTGTAGAACAAGGAGCAG
+GAACAGGGTGGACAGTATATCCACCATTATCATTAATAGGATATCATTCAGGAGGGTCAGTAGATTTAGCGATATTTA
+GTTTACATTTAGCAGGGATATCATCAATGTTAGGAGCAATAAATTTTATAACAACAATAGTAAATATGAGAGCACCAG
+GATTAAGAATGCATAAGATACCATTATTTGTATGGACAATATTAATAACAGCGATATTATTATTAATATCATTACCAG
+TATTGGCTCGTAGGAATAACAATGTTATTAACGGATAGAAATTTTAATACATCATTTTATGACCCAGCAGGAGGTGGG
+GATCCGATATTATATCAACATTTATTTTGGTTTTTTGGTCATCCAGAGGTATATGTATTAATATTACCAGGGTTTGGA
+ATAGTGAGTCATATAATAGTACAGTTAGCGAGAAAGCCAATATTTGGGTATTTAGGATTAGTATATGCAAGTATATCA
+ATAGGGTTATTAGGATGTTTAGTATGGCGTACATCATATGTATAGTACAGGATTAGATATAGATACGAGAGCATATTT
+TACAGCACGCAACGATGGTGATAGCAATACCAACAGGGATAAAGATATTTTCATGGTTAGCGACATTATATGGAGGGA
+CAATATTATATAGAACACCAATGTATTTTGTAATAGGGTTTATAATATTATTTACAATAGGAGGATTTACAGGAGTAA
+TGTTAGCAAATGCGTCATTAGATATAGCTTTACATGATAGTTATTTTGTAGTGGCACATTTTCATTATGTATTATCAA
+TGGGAGCAGTGTTTGCATTAATGGCGGGGTTTTATTTTTGGATAGAGAAGATAATAGGAAGAAAGTATAATGAATTAT
+TAGGACAAGTACATTTTTGGACAATGATGATAGGGGTAAACGCGACATTTTTTCCAATGCATTTTTTAGGATTAGCGG
+GGATGCCAAGAAGAGTACCGGATTATCCAGATGCATATTATGAATGGAATTTAGTGAGTTCATTAGGATCAATAATAT
+CAATGGTATCAACAATGATTTTTTTATATTCAACATATGATATAATAACGAATAAGAAATCAGTATACAAATACACAA
+CAAATAATTGGAATAGACCAAGATATTTTAGTACAAATAATTCGAAGATGAATTATGCAGTAACATTAGAGTTTATAT
+TAAAGAGTCCACCATCATTTCATTCATACAATCATTTACCAGCATTAACAGTAAGTAAGGGGGGAGAAGAAAAGATAG
+CATAAATGGTAATGTATTTCACTGTAAATGAAAGATCAATTAGATTAATATAGGTTCAAGTCCTATTCTTTTCAAGAG
+GGCCATCATCGTCTAAAGGGTAAGGACACTAACCTTTCTAGTAAGTAATAAGGGTTCAAGTCCCTTTGGTGGTAGACA
+ACTATAGATTAAAGGGGTAGATTAATACGCTTCCAACGTGAGGGTGTGAGTTCAAGTCTCACTAGTTGTAAGGATCCT
+GTTTGGCTTAAGGGATAAAGCATTAGTTTTCTAAGCTAAAGGATAGGAGTTCAAGTCTTCTAACAGGGGGATGTAGCT
+TAAAAGGGAGAGTGAAGGTATTTGCGATACATTAAGTGCAGGTTCGAGTCCAGCCATCTCCAAATGGAGAAGATAATA
+ATAATGATAATAATGGGAGTAATAGGAGGAGTATTAGTAATAAGAAGTAAGCCAATGAATTCATTGTTATATTTAATA
+ATGTCATTAATAAACGGATCAATAATGATAATAATATTAGGGATGAATTATCTTAGGATTAACATTAATAATAATATA
+TGCAGTAGCAATAAGTATATTGTTGATATTTATAATAATGATGATTCCTGATTACGTAAAGGAGAAACAAGAAGGAGG
+ATCAATAAATACAATAAGTATGATAATAGGGATAATAATAATGATAATGGGAGTAATAGGAGTAAAGAACATACAAGA
+TGGAGCAATAGTATCAGTAGGATCAAGAATAATAAATTGGGAAGAGGTGATGATGAATAATAAGATAGTAAATGTGAT
+AGGATATATAATATATACAGAGAGTATGAGTAATTTAATAATGGTATCGTTAGTGTTATTAATGGTGATGATAGGGGT
+GATAAAGATATTAAAGGATTAGTAGCATAAGGGGAATGTGAAATGATTGCAAATCAGAAGATGTGAGTTCAAGTCTCA
+CTTAATCCTACAGTTGGCTGAGTGGTTGAAAGCGTTGTTTTTGAAAAGCAAAGATAAGAAATTATTCGTGAGTTCAAA
+TCTCACATTGTCCGAGTCTTAGTAGCTTAAATGGGAAAGCAGATAGCTGTTAACTAGAGAGTTATGGGTTCGAGGCCT
+ATCTAAGATAGGTGATAGTAGTAGAAGGGTGAGGACGTTAAATTGTGGATTTAGAGATGTGGGTTCGAGTCCCGCCAA
+TCACCTCACAACCAGGGTCAGCCAAGGTCTATGACCTTGGTCAGCCAGGGCCATAGGCCCTTGTTGGCAAAGGAAGGA
+TATACCAGGGGGCCATGGTTGGCCAAAGAATAATACCGCCGTGGGGTACGGGGGGGGAGAGAAAGAAGAGAATAGAGA
+ATAGTTTGGTCTTAGCTAAGAGTGAACGCTAGCTATTAACATGACACATGTTAGTCAGAGTGTGTGGCGAAAGGGTGA
+GTAAAAGGAATTCAAAACAATCGGTAAAGGAGAGTGAGGAATAAAGGAAAGAGGAGATCTCTTTAACTGATCTGAAAG
+GATGGTCAGTCACAGTGGAATTGAGAAGAGGTTCACACAATCAATAGAATTGGCAGCAGTGGGGGATATTGGACAATC
+AGTAAGAAGCTGGATCCAGTTAAATAGCAGAGAAATCGTTGAAGGAAAGAACAGAGTGAGTAAGGAATTCAAGAAGTC
+CCGGCCAAGATTCGTGCCAGCAGCCGCGGTAATACGAAAGGGACAAGCGTTAATCTAAGGGATTAGGCGTAAAGAGTA
+AAAAGACGGGGTCGGCCCGGAGATCCTGACCAGCCTGGGGATCCAGGTCAGCCAAGGAGACATTGGCGCCCACCGCCA
+GGGAGACCCTGGCGGGGGTGGGGTGTAGTAAAGGGGTAAAGATACTAGAGTAACGGTGTGGTAGAGAGAATAGAATTA
+TAGGTGTAAGGATGAAATCTGTAGAGATTTATAGGAAGATCAAAAGCGAAAGCAATTCTCAAGAAGTTACTGACGTTA
+AAAGTACGAAAGTGTGGGGAGCAAATTGGATTAGGGACCCAAATAGTCCACACTGTAAACGATGAATGTAAGAGGAGA
+ACTAGAGGCATTCCGCCTGAGAAGTAAGATCGCAAGATTGAAACTCAAAAGATTAGTCGGTTTTTTAGACAAGCAGTG
+AAGCATGAAATTTAATTTGATGATACACAAAGAACCTTACCTATTTTAGAAAAGAGCAGGCGTTGCATGGCTGTCTAA
+AGTTTGTGTTGTGAGACGACGAACAGAAATCCAAGTGAGTAATAAGCCCCGCCGATAGGCGGGGGGGGGGGAAAGGAT
+TACAGATTAGGGAACAAGTCAAGTCATTATGACCCAAATAAATAGGGCTAAATTCGTGCCACTAAATTTGAAGACAAA
+GGGGGAAGAATAAAAGGAAGAAAGGTACAGATAGAGAACTGAAATTGGTGATCTTGAAGTAGGAATTGCTAGTAATCG
+TGAATAAGGAAGTCACGGTGAATAATCAAATAAGAAATGAACTAACCGTCCGTCATAGTCTGGGAATGGAACGCATTA
+GGAAAGATTTGAAGAAATAACAAGATGCGTCGATAACTGGATTAAAGTCGTAGCAAGGTCGGGTTACGGGAACGTGGT
+CCGGAATGGAAAAAGAAGGAAAGGAGGGAGAGGAAAATGCCACAATTAGAACCAGAGTACATAATGAATACAATAAGT
+GGAGTATATATAATAATGATAATAAAGATGATAATAGTATCAAAAGTAATATTACCAAATTATATATTAAAACAAGAG
+GGATTAACAAGAATACGTTGAATCAGTAAATTAGGGGAGGGATGGACATGGCGAAAGATAAGGAAGACGCGATTATAT
+TAGGAGTAAGAAGATGTGAGTTCAAGTCTCACTGTCCATAGCAGTCGAATTAGCTAAAGGGATAGCAGCCACCTTGTA
+AGTGGAGGGATATGAGTTCGAGTCTCATATTCGACACCACCTGTAGAGAGGTAAGAAGGATATCCTCCGCAAAGGAGA
+CTTTGGCCAGCCAGGGCGCCCGCCAAATCAATACTGCCAATCGGCGGGAGAATGGGGGTAGAGGGGGGAGAAGGATAA
+AGGGAAGAGAGATGAAGATAGAAAATGTAATAGTAATGATAATATTAGTAATAACACTAGTAATAATAGTAAGTAAAG
+ATCTATTTAAGAATAGGAAAGAGATATCAAAGTTATCACCATATGAGTGTGGGTTTTCTCCATCTAGGAGAGAGAAGA
+CAGAGAATAGAGGTAAGTTATTATATAATAGCGATATTATTTATAATATTTGATTTAGAAGTAATATTTTTATTACCA
+TATGCATCAGTGATAATCAAGTTAAATTCATATGGTTACTGGATAGTAATGATATTTATAATAGTATTAACATTGGGA
+TTATTATATGAGATAAGATCAGGAGTAATATAAGGTAAAGAGAGGGAGAGATGTTGTTAATAAGTATAATAGGGATGA
+TAATAAGTAGAAGAAGGGAGGATAAGGGAACAATGATAGTGATATTAATAATAACATCAGTAATGATAATGTTAACAA
+GTATAAAGGATATGACAATAATAGGAGGGTTATTTAAGACTGAAAGTCTAATGAGGATACCAGTGATGGGGAAGTCAA
+TAGTATATATAAGTAAGGTAAGTATATATATAATAATAGTAACAATAATAATAAAGAGAATAAGTAGAGAAAGGGGGG
+AGAGAGAGTATAAAGGGGAGAAGATAATAATATTATTTACAATACTGAGGAATGCAGTTATTAATAAGTAGTTATGAT
+TTAATATCAGCATTAATAGCAATAGAGTTACAGAGTATGGGATTATATATATTAAATATATCAGGAAGTAAGAGAGCA
+ATAAGTGCGGGGATGTTATATTATATAATAGGGAGTATATCATCAGTGATAATGATAATAGGGATAATAATAGTATAT
+AAGAATACGAGGAGAGACAACAATAATAAAGAAGGAGAGAGAGATGATAGTAATAATAATAAGTATGTTAATAAAGTT
+AGGAGCGGCTCCATTTTCATATTGGGTAGCAGATGTATATTCAGGGTTAAGAACATCAAGAACGATGATAATATCAAC
+AATAGGGAAGATAGCGATAATAATATTTATAAAGAATATAATAGAGTCAGTAGGGGTATCAACATGTATAGGGATAGT
+AATAATAATGTCATTAATAATAGGTTCAGTAGGAGGGTTATCTCAGTATAGAATAAAGAGAGTAATAGGATATAGTTC
+GATAGCACATTTAGGATGGATGTTAATAGGAGAGAGTGGGTTATATGTATATCAATATTTTATAGGGGTAATGATAAT
+ATTAGCGTTAAAGTCATCATCATCAATGATCACATCATTTTTTTCATTAATGGGAATGCCACCTTTAATAGGGTTTTA
+TGGAAAGTTAGAAGTATTATATTCAAATATGGTAAATGGGGAGTATATAATAGTAATAGTAATGATAATAACATCAGT
+AATAAGTGCGGGTTATTATTTAAGAATGATAATGAATTTATATTCAAAGACGGCATTAAATAAGAAGGGGGGAGAATT
+AATGGTAGCGATATTAACAGGATATCAGATAGGGTATTTTATATTATAAATGAAGTCAATGATAAGTATATATGGAAT
+AATGATAATAATAATAGGAATAATAGGAGTGATATTAAATAGAAAGAATATAATATTAATGTTAATATCAATAGAGTT
+AATATTATTTGCATGTTGTATAATATTAATAGTAGAAGCAGTAGATAAGAATACGATAGTACCAATAGGGATAACATT
+TTATGTATTAGTATTAGCAGGGAGTGAGTTATCAATAGGATTATCAATAGTAATAAGATTATATAAGACTAAGGGAGC
+GACTCTAGAATGAGAAAGTCATGTGAATTAAGAGTAAAGTGGGGGGGGGAAGAGAGATGAGTGCGAAAGTAATAGGAG
+CAGGGTTAACGACGATAGGATTAGCAGGAGCAGCAATAGGAATAGGGTTAATATTTGCAGCATTAATAAATGGAGTAT
+CAAGAAATCCATCAATGAAGAATGAGTTATTTAATTTTACTATATTAGGATTTGCATTGGCAGAGAGTTTGGGAATAT
+TTTCGTTAATGATAACATTATTGATATTATATGGATTATAAGGTAAATAGAGTGTAACTTAAGAGGGGGTAAAGTGTA
+ACGTTGATAACGTTAAGGATAAAAGTTCGAGTCTTTTCATTCTAAAAAGGGCCCTATTTGGCGAAAATGGAAGACGCA
+TGAGCTTTAAAAGCTCAGACCGTGAGGTATAGGGGTTCGAGTCTCCTAGTAGGGAGTAGATAGTAGTCTAAGTGGAAA
+GACGATAGAATTTGAGTCTAAGAGATGGTAGTTCGAGTCTATCCTATCTAGTTCATTAAGCTTTTAAGGATGAAGTAC
+ATTATTGAAAATAATGGAAAAGGAGTTCGAGTCTCCTAGTGGACAAGGGGGGGTGATGAGTGGCTGAGTGGTTGAAAG
+CAGAAGATTGCTAATCTTTTAACTTGAGAGGGTTACCCGGGTTCAAAGCCCGGCTCGTCCGGAGGTAGTTAGCTCAGA
+GGTGGTAAAGAGCGATTTATTTACAATAAGTGGGTCATGAGTTCGAGTCTCATACTACCTAAGGGGTATAATTTAAAG
+AAGAATGATAGATTCCAAATCTATAAATGATGGTGCAAGTCCATCTATCCTTGAGGGATGTGGCGCAAAGGAAGCGTG
+GTAGCATTGGGAGCTAAGGGAAGGGGGATCGATACCCTTCATCCCTAACCGGAAGTAAGAAGAGGGAGGGAAGTGAAG
+TGGAGGGGTGGGATGTTAGTAATGATGGTAATAGTACCAATAGTGAGGAGTAATAATGATGAGAGTAGATAAGAGAGT
+GGGGATAATAACAGCGGGAGTGAATTTAATGATATCAATAGTGGTATGGTTAAGATTTGATTATAATGATGCGAATTA
+TCAAATGGTAGAGAGAGGAGTAATAGGAGTAGATGGGATATCTATATTATTTATAATATTGACGACATTTATAACATT
+ACAGATAATGAGTGAAGCAAAGACAACGGGAACGGGGGTGATAATTTTAATAATATCAAGTTTATTAATAATGACATT
+TATAAGTATAGATATAATAGTATGGTATATATGTTTTGAGACGATATTAATACCGATGTTAATAATGATAATACGAAG
+AAGGGGCGAAGGAGAGAAATAAAGAGATAAAGGATGCAGCGTATAAGTTATTTATATATACATTAATGGGATCATTAA
+TGATGTTAATAGGGATAATGATAATAGATTATGAAATAGGGACAACAAATTATATACATTATTATAAGGTGATAGTAT
+TATCAGAGGGGTCAATAAGTACGACGATAGTATTTATAACATTTATGATATCATTTATGATAAAGATACCAGTATATC
+CATTTCATATATGGTTACCATACGCACACACGGAGGCACCGACATATGGATCGATAATATTAGCGGGGATAGTATTAA
+AGTTAGGGTTATATGGAGTGATAAGATATGTGTTACCATTAGGTGTGTATAAGATATATAAGCCGATAATAGTGACAT
+TAATAATAATAAGTGTGATATATGCATCATTAATAATAATAAGGTTAGTAGATTTAAAGAAGATAATAGCATATTCAT
+CAATAATACATATGAACACATCAGTATTAGGGTTAATAAGTACGACACCAAGTATAGAGGGGACAATATTTGTGATGG
+TGAGTCATGGGATAATATCATCAGGATTATTTTATTGTGTAGGGATATTATATTCAAGAACAAAGACAAGGTTAATAA
+AGTATTATAAAGGATTAGCGGTAACGATGCCAATATTTTCAGTAGCATTATTTATATTAATAATGTCAAATGCAGCAG
+TACCGGGGACAGTAGGGTTTATAGGAGAGTTAATGTGTTTTAAGAGTGCAGCGAGAGAGTATTGGGTAACGACAATAA
+TAATAAGTGGGGTAAGTATAATAATAGGGGCAGTATATAATATATGGTTAATGACGAGAATAATATACTCAAATAGTA
+GTATAGCAATAATAGATGTAGTAAGAAGAGAGGGGATAGTAATAATACCATATATAATAATGATAATAATATTAGGAA
+TAGATCCNAATAGAATAATAGATGTAATGAATCCATCAATATATATAATACCCCAGGGATAATGACGGGAAGGTGTGT
+GTGACGAAGATAGGGGAAGGAATATCCAAATAGGTGTAACCAGCATGTGGGGGTGGGTGACCTGGGATGAAGGATAAA
+CAAAGAAGAGATGAAAGTAGTGCCAATAATAATAACGATATTAATATCAATAGCATTAATAACATTAGCAGAAAGAAA
+GATGATGGGAAGTAGTCAGAGAAGAATAGGACCAAACAAAGTGGGAGTGATAGGGATTTTACAACCAATAGCAGATGG
+AGTGAAGTTATTAAGAAAGGAGAGTATAGTACCAACAACGGCAAATAAGGTAGTATTTATAATGTCACCAATAATAGT
+GATAAGTAGTAGTATAATAGCATGGATGGTAATACCATATAAGATGACAGTAATACCAATAGTAAAGGATGTGAGTAT
+ATTATATATAATAGCAGTATCATCAATAGGGATATGGGGGGTATTATATTCGGGAATATCAGCGAATTCAAAGTATGC
+GATAATAGGGTCATTAAGATCAACGGCACAATTAATATCATATGAGATAATAATAGGGATAGTAATAATAGTGATAGC
+AGTGGAATCAACAGATGAGATAAATTCAGCATTGAATATAAGTCAGATAGTGTATTGTCAAAAGGCGATATGGTATGT
+GGTACCAAATATACCAATAATAATAGTATGGATGATATCAATATTAGCAGAGACGAATAGAACACCAATGGATTTACC
+AGAGGCGGAATCAGAATTAGTGGCGGGATTTCATACGGAACATAGTGCAATACAATTTGCGTTTTATTATTTAGGAGA
+GTATAGTAGTATAGTATTAATGTCAACATTAACAGCAGTAATATTATTAGGAGGAATAAATAAGATGATAGATACAAT
+AAAGATAATGATAATAATAGTAATGTTTATATGGACGAGATCAGCGTTACCAAGAATGAAGTATGGACAATTAATAGG
+AGTGTGTTGGAAGAAGTTATTACCAATAGTGATAGGGTATTTAATATTAGTAATATCAATAATGGAGAGCGTAGCTAA
+ATGGTAAAGGCAATAGACTTTTAATCTAAAGAATCCGGGTTCGAGCCCCGGCACTCTCTAAAAAGGTGGGGGAAAAGG
+AGTAAAGAGATGAGAGTATATAATGATACGGCAATGCCATTCCAAATGGGGTTTCAAGATGGATCAAATGAGAGTTAT
+TATAATATGATAGAGTTATATAATAGTATAATAGTATATTTAATAATAATAGGAGTATTAATAGCATGGGTATTAGTG
+GAGATAATAAGACAAAGTAGAGTAATAGGGAATAGTTCAATACATTTATATAAAGAGTCAACGATAATAGAGATAATA
+TGGACAATAACACCAGCGATAATATTAATAGCGATAGCAATACCGTCATTAAAGTTATTATATTTAAGTAATGAAGAG
+ACGTATGTAACAATAAAAGTAATAGGGAATCAATGGTATTGGAGATATGAATATACAGATGAGATAGGATATGATAGT
+TTTATGATACCGACGGAGGATTTAGAGAAAGGGAAGTTAAGATTATTAGAGGTAGATAATCCGATAGTATTACCGATA
+TTAACACCAATAAAGGCGTTAATAACATCAGCGGATGTAATACATTCATTTAGTATACCATCATTAGGAATAAAGACG
+GATGCAATACCAGGAAGAATAAATGAAGTGAATATGAATATAATAAGAGAAGGGAGTTATTACGGTCAATGTTCAGAG
+ATATGTGGTAGTTCACATGGAATGATGCCATCAGTGATAAAAGGAGTAAGTATAGAGGAATATATAAGTTGGTTATCT
+GGGTCCTAGACCCAGATCATGGAAGGTGAGGGTGTCACCATCATTTGGCCGGGGCCAGCCAGGGGTTGGCAAGGATTA
+AAGATACCAGGGTCATAGACCCTGGCCATGGGAGGATTTATGATATTGTTGGTGTTAGTACCCGCCTTTCGGCGGGTA
+TGGGTGTGGGCACCCGGCATCTGGCAAGGTCACGATTTGGGTGTGGGCACCCAATATTTGGCGTTCCAGGGTCATAGA
+CCCTGGACATGGGAGGATTTATGATATTGTTGGTGTTAGTACCCGCCTTTCGGCGGGTATGGGTGTTTAGCTTAAAGA
+GGAAGAGAGTACTTAGCTGTCTACTAAGGGGATGAGAGTTCGAGTCTCTTAACACTCGTGTGTGTGGGAGTTGGAATC
+AATGATATCTATAAGAACCAAGATAAAAAGGACTGATTTAGGATGACTAGCCATAATCCAGTGAGGGGGACGAGAGAG
+AAGAAAAGACGGTGAGTCAAATCCGATCAAAAATGAAGAATAAAGAAGAGTCTGTGAACTGAAGCATCTAAGTAACAG
+AAGGAAGAATCAAAAGAGAATGGAACGAGTAGTGGCGAACGAAAGTCCAAGGAGAAAGAGAATAGAGTGGAAAATCTA
+ACCAAAGAGGGTGAGAGTCCTGGAAGAGAGAATAAAGAGGGTGGGATACCCTTCCCAAGAGAAGAATGGAGGATGAGC
+GATAGTGAAGAGTACTGTGAAGGAAAGTTGAAAAGAACAACGGTAAAGTTGAGTGAAAGAGAATCTGAAGAAGTGAAG
+TCTAAAAGCAGTAAGACCTAAGGAGTTAGGTAGTACGTACCTTTTGCATAATGGGTCAGCAAGTTAATTGAGTTAGCA
+AAGAGGAGATCTGTAAGTTAAGGAAATTAGACCCGAAACCAAGTGATCTATCTTAAATCAAGTATGTGAGGACTGAAG
+AGGTGATCGTGGTAATGATCTCTTAAGAATTTAGGATAGTGAGTGAAAAGCTAATCGAACTTGGAAATAGCTGGTATA
+CCACGAAAACTATGTAAGTAGAACGCCATAAAGGAACTAGGATTAGTACAGCACTGGGCAACTAAACTGGGAAGAAGA
+CTAGGAGGTACAGGAGGGAGACCGCCAAATCTATCCCGCCTCTCGGCGGGAGGTGGGGGGGAGGAGATTCTGTAGGAG
+AAGTATGGTAGTCGGATGAATTGTGATAAGATAATGAATCAAGAGGGGAATAGCCCAAACCAGAAGTGAAGGTCCAAG
+AGAGGTAGTAAGTGAAGAGAACATAATCAATACAAAATACAAGTATGAAGTGGGCTTGGAGGCAGCCATCTATGGTAG
+AGAAAGCGTTATAGCTCAATGAGAGAGTAGTAGAGATTATGGAGGAGGTCTAGAATACAAAGAACCGAGACGATGGCC
+AAAGAAATTGGGGTAGTGGTGACAATCAATAAGAGATGAAGTCTAAAAGGGATTTTAGAAGGATAAAATTGAAGAGAG
+AATGCTGACATGAGTAACAAAAAATAAGGATTCTCCTAAAGTTGAAGGAATATGAATCGGTACCAAAGAAGAAGTCAA
+AGAGATGAATTTGAAGAGACCAAACGAAAGTGAGGAATACCGTACCAACCAACGCAGGGAAACTAGCGGGTGAACCGT
+GAAGGAGAATGGAAGAATCATCTTGAAGGAACTCGGCAAAGAATCCAGAACTTCGGGGAAAGGATGACTCCTACGCCA
+GGGTGACCTGGCCCCGCCGCTCGGCGGGGGGGTAGGGGAAGATGGGGGCAACTGTTTACTAAAAACACAGGAATTAGC
+ATAGAGGAAACTCGTGGTATTAGTTCTGAAACCTGTTCGGTGCAAGTAAGGTAAAGAGAATTGTGAAAGCAAGGAAGA
+GAAACTCTTGTAAACGACGGCCTTATTTATGAGGGTCCTAAGGTAGCGAAATTCCTAGTCTAATAATTGTAGTCCAGC
+ATGAATGGTGTAATGACTCCCAAACTTTCTACAAGATGAATCCAGTGAAATTGCAATATCCGTGCAGATGCGGAGAAC
+CAATGATGGGACAAAAAGACCCTATGAAGCTTTACTGTAATTAGATGAGATTATTAAAGGAATTAATTGATAAAGGAG
+ATCTATTTAATTAAAGAGATAATAAAGAGAACATTTAAGAGACAGTTTAACTGGGAAGGTTGCCTTCTAAAAAGTAAC
+GAAGGTGAACAAAGGTATATAGAGAGACAATGATATAAATATGCTTAACTGTGAGACCAACAAGTCAAACAGGGAGGA
+AACTCGGTCATAGTGAACCTTTAAATAAAGAGGGATTGATTAGAGAAAACGGATAAAAGTTACTCTAGGGGTAACAGA
+CTAATTATTCTTTAGAGTTCGTATCTACGGAATAGCTTAGCACCTCGATGTCGGCTCCATGCATCCTGGGGGTGAAGA
+AGTTCCCAAGGGTCGGACTGTTCGTCCGTTAAAGCATGACGCGAGCTGGGTTTAGAACGATGTGAATCAGTTTGGATT
+ATATCTATCATTGGTAAAAGTAGAGTCTAGAAGGAATTACTAGTACGAGAGGATTGTAAATCGTGAACCAATAGTTAC
+GGTAGAGTAGCCAAGTTCATAAAGAATAAGAGTTGAAGGCATCAAAAGAACTCGAAATGGATCTAGGGATACAAGAGG
+AGAATCGTTAAAGAGAATGACGAAGATAGACGAGAAGTCTAAAGAAGTAGATCTTGGGGGGTAGATATAGAAAAGGAG
+AAGTGGAAAATGAGAATAGTAAAAAGAAATACGATATTAAATATAGTAAATAATTATATAATAGATTCACCATTACCA
+TCAAATATAAATTATATGTGGAATTTTGGATCATTATTAGGATTATGTTTAGTGATACAAATAGTAACAGGGATAATA
+TTAGCAATGAATTATATACCATCAATAGAGTTAGCATTTAATAGTATAGAACATATAATGAGGGATTTAAATTCAGGA
+TATATAATAAGATATACACATGCAAATGGAGCATCAATATATTTTATATGTATATATATACACATAGCGAGAGGATTA
+TATTATAATTCATATACACAATCAAATATAAGAAGTACATGGCAAGTAGGGGTAATAATATTTATATTATCAATGGGA
+GCAGCGTTTATGGGGTATTGTTTACCATATGGACAGATGAGTTTATGGGGGTTAACAGTAATAACTAATTTATTATCA
+GCGATACCATATATAGGGACACAATTAGTATTATTAGTGTGGGGAAGTTTTTCAGTGGATCAACCAACATTGAATAGA
+TTTTTCAGTTTACATTATGTGACACCGTTTATAATAGCAATATTAGTGATAATACATTTAATATGTTTACATAATGCG
+AATAGTAAGTATTCATCATCAGGATCAAGTAATCCATTAGGGATATCATCAAATGTAGATAGAATAGCATTTCATCCA
+TATTATACATATAAAGATATAGTAGGATTTATAGTAATAATAAGTGGATTAGTGTATTTAGTATTTTATAATCCAAAT
+TTATTAGGACATAGTGATAATTATATACAAGGGAATCCATTAGTAACACCAATAAGTATACAAGCAGAGTGGTATTTA
+TTACCATTTTATGCAATGTTAAGAGCAATACCATCAAAGTTAGGAGGAGTAATAGTAATGTTTGGATCATTAATGATA
+TTAATAGTAATACCATATATGAATACTTCGTTAATAAGAGGGATGAATAATAGTCCAATAGGGAAGATATTTTATTGG
+ATATTTGTAGTAAATATAATAATGTTAACAAAGTTAGGATCATTACATGCAGAAGAACCATATGTAATGTTAACGAGA
+ATATTAACGATATATTATTTTAGTTATTTTATAATAATAATGCCAATGATAGGTCATTTAGAGAATATATTAATGATA
+AAAAGAAGTTAGGGGGGGGGGGAATGATAAAGAGATATCCAATACAACCATATCATTTGTTAAGTTACTCACCATGGC
+CTTTAGGGGCATCAATAGCAGGATTAATAGTGACAATAGGTGCAGTATTAAAGATGAATTCATACGGATCAATAGTAA
+TAATATTAGGGATAATAGTATTAATAATGACAATAGTATTATGGTTTAGAGATATAATAATAGAAGGATCATTAATGG
+GATATCATACAACATATGTAAGAATATCAATAACGATAGGGTTTATATTATTTATAATATCAGAAGTAATGTTATTTT
+TTTCATTATTTTGGGCATATTTTCATAGTAGTTTATCACCATCAATAGAGATAGGGAGTGTATGGCCACCAATAGGAA
+TAACAGCGATAAATAAGTATGAGTTACCATTAACAAATACAATAATATTAATAACATCAGGAGCGACAGTAACAGTGA
+GTCATAATATAATAATAGATAAGTCAAGAGAGGCATATAGAAAGGGAGTAAGATATTTAATAATAACAGTAATATTAG
+GGACAGTGTTTGTAATATTACAAGGAATAGAGTATAAGTATTCATTATATAATATAACAGATTCAATATATGGAACAG
+TATTTTATGCGACGACAAGTTTACATGGGATACATGTAATAATAGGGTTAATATATATAATAGTAGGGTTAATAAGAG
+TAATAAATTATTCAATAACAAGAGAACATCATAAAGGGTTAGAGTTTGCAATATATTATTGGCATCGCAGTAGATATA
+ATTTGGTTATTATTGTATATAATATATTATTAAGTAAGAGTGATGGAATAGAGTAAGGGAAACTTATTGGTCTCATAA
+ACCAAAGATGAATGGTTCGAGTCCTTCTTCCATCAATGTATATAATAATAATAATGTTACCATTATTAAGTTTTATGC
+TAAACAGTATGTTAGGGAGAAAGATAGGGAAACAGGGGGCGATAATAATATCAAATATCGCGATGATAATTTCAACAA
+TAATGGCGTATATAGGGAGTTATGAGATAATAATAAGAGAATCAGTAGTGAGAATAGATATAAGAGAGTGGGTAATGT
+CAATAGGATGGACGATACAGTATGATGAGTTAACGATAATGATGTGTATAATAGTATTATCAATATCGTCGGCGGTAT
+TTATATATACATCATCATATATGGAGAATGAGAAACATTTACAGAGATTTTATGGATATTTATCATTATTTATATTTT
+TTATGTTAGTAGTAATAACAAGTAATAATTATTTAGTATTATTTTTAGGGTGGGAAGGTATGAAGTATGCCTTAAATG
+GTAAAAGGAATAATAAAGGACCTCATAATAAGGATGTAATAGCAGTAATGATAGGGATATTATTAGGAGAGGGGGAAT
+TAGAGAAGAGATCAAAAGGGATAAGATTAAAGATAAAGAAATCAAACAAGAATGTAGAAGACTTAATGTGGTTGCATA
+AGTTTTTTGCTTCAAGAGGTTATTGTAATCCAATAAGACCAAAGTTAGTAGCAAGAGTAGTAAGAGGAGGAGTAGAGT
+ATTCATATAAGATAAATACATATACGTATGGGACATTAGAATGGTTATATGAAATGTTTTACAAAGATAGAAAAGAGA
+AAGGAATATCACTAGAATTAGAAAAATATATAACACCTTTATCAATAGCGGTATGGTCCATCGTGGACTACAGAGGAG
+GGGTAATAAGAGTATCAACAAAGAATTTAAAAAGAGAAGAAGTAGAAAAGTTGAGTAGAATAATAAAAAGGAAGTGGA
+ATATAGAATCAAAAGTACTAGATGGAAAGATAGAAATACCAAAAAGAATAGGAGGAAATACGAGTAGCCATAGTGAGT
+AGTAGAATACTTGCGACGTTGATGAAAACGATCAAAGAGATAAGCTTGTCTCAAGAGTCGTCGGTTGAAAGAGATCGC
+GATCGACTAGGACATTAACGGGTACAATAGGAGTGTTGTGCTCAATGCATAGTCAAAACCTAGGTAAGAACCTCCAAG
+GAATTATGTAAATCGAAGAGTCGTAATAATTTACAGGGAAGTCCGTAGAAGTGAAAAGAGTACGAGATTTAGCAGGTA
+AGAGGGGGATAGGAATATCATCATATTTATTAATAAATTATTGGTCAACAAGAGTAGAGGCAAACAGGGCAGCATTTC
+AAGCAATAATAATGAATAGAATAGGAGATTGGGGGGTAATAGTATTTATAATAAGTATAAAGAATCCAGGATTAGAGA
+TATTAGTAGGAACATCAAAGTGTGGAAGTGAGAGTATAATGACGATAGTAAGTATGTTTATAATATTAGGGGCATTAG
+GAAAGTCAGCACAAATAGGGTTACATAATTGGTTACCATTAAGTATGGAGGGACCGACACCAGTATCAGCATTATTAC
+ATGCGGCAACATTAGTAACAGCGGGAGTATATATAATAATAAGATCATTAGATTATATGACAGATGGGAGTTATTTAA
+TAATAATATTAATAGCAAGTAGTACATCAATAATGGCGGCGGTATCAGGGATAATAGTAAAAGATATAAAGAAAGTGA
+TAGCATATTCAACGTGTTCACAATTAGGGTATATGTTTTTAGCGATAGGAATGAAGCAAGAGTCAATGGGAGCATATC
+ATTTAATAAACCATGCATATTTTAAGGCGTTATTATTTTTAAGTGCGGGAGCGATAATACATGCATTGAATGATGAGC
+AAGATTATAGAAAGATGGGAGGATTAATAGTATATTTACCATGGACATATACAATGAATTTAATAGGAAGTTTATCAT
+TATTAGCGATACCATTTTTAACGGGGTATTATTCAAAGGAGATAATATTAGATTATGCGTTAAGTCCGTTATCTCAGG
+AGAGTATGAGTATAAAGGTAAGTAAGAATTGGGGATATTGGGTAGGAACATTTACAGTAATATTAACGACAATATATA
+CAATGAGTTTAAATTATAATATATATTTTGGAAGACCAAGAGTGGTGTCAAGAAAGGTAATAAATAAGATAAAGGAGA
+CATCAATGAGGAAGTCAATAGCATTAATATATTTATCAATAAGTAGTATAATAATAGGATATATAACAAATGATTTAG
+CAATATTTAGATCAAAGACATACGAATATGAGATGAGTGAAAGTGGGGTGTGGATATATATACCAACTTTAGCAACAG
+TAGTAGGGATGATAATAGTAATAATAAGTGTAATGAAGCCAAGAGGGAGAGTAGAGGGATTAATAGAGGAGATGGGGA
+ATATAAGTAATAATATAATAATAAGAGGAGTAATGATGTTAGCAATGACAATGCAAAAGAATATAGATACGGGGATAA
+TAAATCCATGGTTAGTAAAGGAGAGTATAATGAGAGTATCAAGAAGAGGGACATCAATGATGGATAAGGGGATAATAC
+AGATATATGGATATCAGATAATAGTAGGAGTAATAGTAATGATAATAATAATAGACTAAGTAAAGGGTGGGGTAAGGA
+TGAACGGGAATCCATTAGAACAATTTAGAATATATATAACACCAATAATGATAACGAATATAACAATAATAATGATAA
+TAGGGATAATAGTATATACAATAAGTATAGGGTTAAGTAATAAATTAGGGACAAGATGGGAGATAATAAAGATGAGTA
+TAATAGCAACAATAATAGGGTTATATAAGTCAATAATAAAGGGGGAAGTAAAGAGATTAGTGATGATAATAATAATAT
+TTAGTACGATATTAACATCAAATGTATTAGGGTTAATACCATATGGATTTACTCCAACAACACATATAAGTTTAACAG
+TAAGTATAAGTTTAACAATAATGATAGGGATAACGATAATGGGGAATAAGAGTATAAAGTTTTATAGTATATTTATAC
+CAAGTGGGACACCAATATATTTAGTACCATTATTAGTGGGAATAGAGTTAATATCATATATATCGAGAGTATTTTCAT
+TAGCATTAAGATTAACGGCGAATATATTAGCGGGACATACATTAATGTTAACGATAGGGACATTAGGATATAATAATT
+CAATGGGAGTAGTAGCGGTGGTAATATTAATAGGGATATATATATTAGAGACATTAGTGGCAGTAGTACAGAGTTATG
+TATTTGTATTATTAACATGTTCATACATAAATGATGTATCGTTGTCGAGTGGACAATAGCTTAAATGGCAAAGCATTT
+TGCTCATAACAAAAGGGTAAAGAGTTCGAGTCTCTTTTGTCCAAGAAAGAAGAGGAAATAGAAGGGAGGGGGGTTCGA
+GAGG" } ,
+                annot {
+                  {
+                    desc {
+                      name "Table1" } ,
+                    data
+                      ftable {
+                        {
+                          data
+                            gene {
+                              locus "cox1" } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 1613 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnY(gta)" } ,
+                          location
+                            int {
+                              from 1599 ,
+                              to 1682 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 89 ,
+                                  anticodon
+                                    int {
+                                      from 1632 ,
+                                      to 1634 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 1599 ,
+                              to 1682 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnG(tcc)" } ,
+                          location
+                            int {
+                              from 1762 ,
+                              to 1834 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 71 ,
+                                  anticodon
+                                    int {
+                                      from 1796 ,
+                                      to 1798 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 1762 ,
+                              to 1834 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnR(tct)" } ,
+                          location
+                            int {
+                              from 1839 ,
+                              to 1911 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 82 ,
+                                  anticodon
+                                    int {
+                                      from 1872 ,
+                                      to 1874 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 1839 ,
+                              to 1911 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnS(tga)" } ,
+                          location
+                            int {
+                              from 2552 ,
+                              to 2636 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 83 ,
+                                  anticodon
+                                    int {
+                                      from 2586 ,
+                                      to 2588 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 2552 ,
+                              to 2636 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnN(gtt)" } ,
+                          location
+                            int {
+                              from 2638 ,
+                              to 2710 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 78 ,
+                                  anticodon
+                                    int {
+                                      from 2671 ,
+                                      to 2673 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 2638 ,
+                              to 2710 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnH(gtg)" } ,
+                          location
+                            int {
+                              from 2711 ,
+                              to 2783 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 72 ,
+                                  anticodon
+                                    int {
+                                      from 2745 ,
+                                      to 2747 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 2711 ,
+                              to 2783 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "rns" } ,
+                          location
+                            int {
+                              from 2928 ,
+                              to 4199 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type rRNA ,
+                              ext
+                                name "small subunit ribosomal RNA" } ,
+                          location
+                            int {
+                              from 2928 ,
+                              to 4199 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "atp8" } ,
+                          location
+                            int {
+                              from 4219 ,
+                              to 4359 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnT(tgt)" } ,
+                          location
+                            int {
+                              from 4460 ,
+                              to 4530 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 84 ,
+                                  anticodon
+                                    int {
+                                      from 4491 ,
+                                      to 4493 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 4460 ,
+                              to 4530 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "nad3" } ,
+                          location
+                            int {
+                              from 4771 ,
+                              to 4995 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "orf177" } ,
+                          location
+                            int {
+                              from 4940 ,
+                              to 5473 ,
+                              strand minus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "nad4L" } ,
+                          location
+                            int {
+                              from 6182 ,
+                              to 6457 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "atp9" } ,
+                          location
+                            int {
+                              from 6483 ,
+                              to 6719 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnI(gat)" } ,
+                          location
+                            int {
+                              from 6726 ,
+                              to 6801 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 73 ,
+                                  anticodon
+                                    int {
+                                      from 6762 ,
+                                      to 6764 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 6726 ,
+                              to 6801 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnL(taa)" } ,
+                          location
+                            int {
+                              from 6808 ,
+                              to 6889 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 76 ,
+                                  anticodon
+                                    int {
+                                      from 6842 ,
+                                      to 6844 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 6808 ,
+                              to 6889 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnQ(ttg)" } ,
+                          location
+                            int {
+                              from 6891 ,
+                              to 6963 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 81 ,
+                                  anticodon
+                                    int {
+                                      from 6924 ,
+                                      to 6926 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 6891 ,
+                              to 6963 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnF(gaa)" } ,
+                          location
+                            int {
+                              from 6963 ,
+                              to 7035 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 70 ,
+                                  anticodon
+                                    int {
+                                      from 6997 ,
+                                      to 6999 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 6963 ,
+                              to 7035 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnS(gct)" } ,
+                          location
+                            int {
+                              from 7044 ,
+                              to 7129 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 83 ,
+                                  anticodon
+                                    int {
+                                      from 7078 ,
+                                      to 7080 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 7044 ,
+                              to 7129 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnV(tac)" } ,
+                          location
+                            int {
+                              from 7131 ,
+                              to 7207 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 86 ,
+                                  anticodon
+                                    int {
+                                      from 7168 ,
+                                      to 7170 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 7131 ,
+                              to 7207 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnW(cca)" } ,
+                          location
+                            int {
+                              from 7208 ,
+                              to 7277 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 87 ,
+                                  anticodon
+                                    int {
+                                      from 7239 ,
+                                      to 7241 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 7208 ,
+                              to 7277 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnP(tgg)" } ,
+                          location
+                            int {
+                              from 7278 ,
+                              to 7349 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 80 ,
+                                  anticodon
+                                    int {
+                                      from 7310 ,
+                                      to 7312 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 7278 ,
+                              to 7349 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "nad4" } ,
+                          location
+                            int {
+                              from 7436 ,
+                              to 8768 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "nad1" } ,
+                          location
+                            int {
+                              from 8873 ,
+                              to 9805 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnK(ttt)" } ,
+                          location
+                            int {
+                              from 9785 ,
+                              to 9857 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 75 ,
+                                  anticodon
+                                    int {
+                                      from 9818 ,
+                                      to 9820 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 9785 ,
+                              to 9857 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "cox2" } ,
+                          location
+                            int {
+                              from 9886 ,
+                              to 10587 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnD(gtc)" } ,
+                          location
+                            int {
+                              from 10873 ,
+                              to 10948 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 68 ,
+                                  anticodon
+                                    int {
+                                      from 10909 ,
+                                      to 10911 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 10873 ,
+                              to 10948 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "rnl" } ,
+                          location
+                            int {
+                              from 10930 ,
+                              to 13329 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type rRNA ,
+                              ext
+                                name "large subunit ribosomal RNA" } ,
+                          location
+                            int {
+                              from 10930 ,
+                              to 13329 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "cob" } ,
+                          location
+                            int {
+                              from 13318 ,
+                              to 14490 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "cox3" } ,
+                          location
+                            int {
+                              from 14502 ,
+                              to 15314 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnM(cat)" } ,
+                          comment "copy 1" ,
+                          location
+                            int {
+                              from 15300 ,
+                              to 15371 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 77 ,
+                                  anticodon
+                                    int {
+                                      from 15332 ,
+                                      to 15334 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 15300 ,
+                              to 15371 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "orf188" } ,
+                          location
+                            int {
+                              from 15786 ,
+                              to 16352 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "nad5" } ,
+                          location
+                            int {
+                              from 15372 ,
+                              to 17969 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            imp {
+                              key "exon" } ,
+                          location
+                            int {
+                              from 15372 ,
+                              to 15785 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } ,
+                          qual {
+                            {
+                              qual "number" ,
+                              val "1" } } } ,
+                        {
+                          data
+                            imp {
+                              key "exon" } ,
+                          location
+                            int {
+                              from 16593 ,
+                              to 17969 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } ,
+                          qual {
+                            {
+                              qual "number" ,
+                              val "2" } } } ,
+                        {
+                          data
+                            imp {
+                              key "intron" } ,
+                          location
+                            int {
+                              from 15786 ,
+                              to 16592 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } ,
+                          qual {
+                            {
+                              qual "number" ,
+                              val "1" } } } ,
+                        {
+                          data
+                            gene {
+                              locus "atp6" } ,
+                          location
+                            int {
+                              from 17988 ,
+                              to 18671 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            gene {
+                              locus "trnM(cat)" } ,
+                          comment "copy 2" ,
+                          location
+                            int {
+                              from 18662 ,
+                              to 18734 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } ,
+                        {
+                          data
+                            rna {
+                              type tRNA ,
+                              ext
+                                tRNA {
+                                  aa
+                                    ncbieaa 77 ,
+                                  anticodon
+                                    int {
+                                      from 18695 ,
+                                      to 18697 ,
+                                      strand plus ,
+                                      id
+                                        local
+                                          str "C_0" } } } ,
+                          location
+                            int {
+                              from 18662 ,
+                              to 18734 ,
+                              strand plus ,
+                              id
+                                local
+                                  str "C_0" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-cox1" } ,
+                descr {
+                  title "cytochrome c oxidase subunit 1 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 537 ,
+                  seq-data
+                    ncbieaa "MKRWIYSTSAKDIGVLYIMFSIIAGLIGTSLSMIIRLELAGPGVQYVGG
+QIYNVIITAHAFLMIFFFVMPGLIGGLGNYLVPLMIGAPDVAFPRLNNISFWLLIPSIILLLSSAFVEQGAGTGWTVY
+PPLSLIGYHSGGSVDLAIFSLHLAGISSMLGAINFITTIVNMRAPGLRMHKIPLFVWTILITAILLLISLPVLARRNN
+NVING*KF*YIIL*PSRRWGSDIISTFILVFWSSRGICINITRVWNSESYNSTVSEKANIWVFRISICKYINRVIRMF
+SMAYIICIVQD*I*IREHILQHATMVIAIPTGIKIFSWLATLYGGTILYRTPMYFVIGFIILFTIGGFTGVMLANASL
+DIALHDSYFVVAHFHYVLSMGAVFALMAGFYFWIEKIIGRKYNELLGQVHFWTMMIGVNATFFPMHFLGLAGMPRRVP
+DYPDAYYEWNLVSSLGSIISMVSTMIFLYSTYDIITNKKSVYKYTTNNWNRPRYFSTNNSKMNYAVTLEFILKSPPSF
+HSYNHLPALTVSKGGEEKIA" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "cytochrome c oxidase subunit 1" } ,
+                              ec {
+                                "1.9.3.1" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 536 ,
+                              id
+                                local
+                                  str "G-cox1" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-atp8" } ,
+                descr {
+                  title "ATP synthase F0 subunit 8 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 46 ,
+                  seq-data
+                    ncbieaa "MPQLEPEYIMNTISGVYIIMIIKMIIVSKVILPNYILKQEGLTRIR" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "ATP synthase F0 subunit 8" } ,
+                              ec {
+                                "7.1.2.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 45 ,
+                              id
+                                local
+                                  str "G-atp8" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-nad3" } ,
+                descr {
+                  title "NADH dehydrogenase subunit 3 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 74 ,
+                  seq-data
+                    ncbieaa "MSVGFLHLGERRQRIEVSYYIIAILFIIFDLEVIFLLPYASVIIKLNSY
+GYWIVMIFIIVLTLGLLYEIRSGVI" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "NADH dehydrogenase subunit 3" } ,
+                              ec {
+                                "7.1.1.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 73 ,
+                              id
+                                local
+                                  str "G-nad3" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-orf177" } ,
+                descr {
+                  title "hypothetical protein (mitochondrion) [Genus species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 177 ,
+                  seq-data
+                    ncbieaa "MIYSLLYNITSPHLLLSYFLIYLIYIIPYSVTLLLLMLILNHNYLLITA
+FLSIVNNIIIFSPLYSLSPLSLLILFIIIVTIIIYILTLLIYTIDFPITGILIRLSVLNNPPIIVISFILVNIIITDV
+IINITIIVPLSSLLLLIIIPIILINNISPSLYLILLLILSHIIIPMLILL" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "hypothetical protein" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 176 ,
+                              id
+                                local
+                                  str "G-orf177" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-nad4L" } ,
+                descr {
+                  title "NADH dehydrogenase subunit 4L (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 91 ,
+                  seq-data
+                    ncbieaa "MKSMISIYGIMIIIIGIIGVILNRKNIILMLISIELILFACCIILIVEA
+VDKNTIVPIGITFYVLVLAGSELSIGLSIVIRLYKTKGATLE" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "NADH dehydrogenase subunit 4L" } ,
+                              ec {
+                                "7.1.1.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 90 ,
+                              id
+                                local
+                                  str "G-nad4L" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-atp9" } ,
+                descr {
+                  title "ATP synthase F0 subunit c (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 78 ,
+                  seq-data
+                    ncbieaa "-GGGREMSAKVIGAGLTTIGLAGAAIGIGLIFAALINGVSRNPSMKNEL
+FNFTILGFALAESLGIFSLMITLLILYGL" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "ATP synthase F0 subunit c" } ,
+                              ec {
+                                "7.1.2.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 77 ,
+                              id
+                                local
+                                  str "G-atp9" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-nad4" } ,
+                descr {
+                  title "NADH dehydrogenase subunit 4 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 444 ,
+                  seq-data
+                    ncbieaa "MMRVDKRVGIITAGVNLMISIVVWLRFDYNDANYQMVERGVIGVDGISI
+LFIILTTFITLQIMSEAKTTGTGVIILIISSLLIMTFISIDIIVWYICFETILIPMLIMIIRRRGEGEK*RDKGCSV*
+VIYIYINGIINDVNRDNDNRL*NRDNKLYTLL*GDSIIRGVNKYDDSIYNIYDIIYDKDTSISISYMVTIRTHGGTDI
+WIDNISGDSIKVRVIWSDKICVTIRCV*DI*ADNSDINNNKCDICIINNNKVSRFKEDNSIFINNTYEHISIRVNKYD
+TKYRGDNICDGESWDNIIRIILLCRDIIFKNKDKVNKVL*RISGNDANIFSSIIYINNVKCSSTGDSRVYRRVNVF*E
+CSERVLGNDNNNKWGKYNNRGSI*YMVNDENNILK**YSNNRCSKKRGDSNNTIYNNDNNIRNRSX*NNRCNESINIY
+NTPGI" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "NADH dehydrogenase subunit 4" } ,
+                              ec {
+                                "7.1.1.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 443 ,
+                              id
+                                local
+                                  str "G-nad4" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-nad1" } ,
+                descr {
+                  title "NADH dehydrogenase subunit 1 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 310 ,
+                  seq-data
+                    ncbieaa "MKVVPIIITILISIALITLAERKMMGSSQRRIGPNKVGVIGILQPIADG
+VKLLRKESIVPTTANKVVFIMSPIIVISSSIIAWMVIPYKMTVIPIVKDVSILYIIAVSSIGIWGVLYSGISANSKYA
+IIGSLRSTAQLISYEIIIGIVIIVIAVESTDEINSALNISQIVYCQKAIWYVVPNIPIIIVWMISILAETNRTPMDLP
+EAESELVAGFHTEHSAIQFAFYYLGEYSSIVLMSTLTAVILLGGINKMIDTIKIMIIIVMFIWTRSALPRMKYGQLIG
+VCWKKLLPIVIGYLILVISIMESVAKW" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "NADH dehydrogenase subunit 1" } ,
+                              ec {
+                                "7.1.1.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 309 ,
+                              id
+                                local
+                                  str "G-nad1" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-cox2" } ,
+                descr {
+                  title "cytochrome c oxidase subunit 2 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 233 ,
+                  seq-data
+                    ncbieaa "MRVYNDTAMPFQMGFQDGSNESYYNMIELYNSIIVYLIIIGVLIAWVLV
+EIIRQSRVIGNSSIHLYKESTIIEIIWTITPAIILIAIAIPSLKLLYLSNEETYVTIKVIGNQWYWRYEYTDEIGYDS
+FMIPTEDLEKGKLRLLEVDNPIVLPILTPIKALITSADVIHSFSIPSLGIKTDAIPGRINEVNMNIIREGSYYGQCSE
+ICGSSHGMMPSVIKGVSIEEYISWLSGS" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "cytochrome c oxidase subunit 2" } ,
+                              ec {
+                                "1.9.3.1" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 232 ,
+                              id
+                                local
+                                  str "G-cox2" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-cob" } ,
+                descr {
+                  title "apocytochrome b (mitochondrion) [Genus species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 390 ,
+                  seq-data
+                    ncbieaa "MRIVKRNTILNIVNNYIIDSPLPSNINYMWNFGSLLGLCLVIQIVTGII
+LAMNYIPSIELAFNSIEHIMRDLNSGYIIRYTHANGASIYFICIYIHIARGLYYNSYTQSNIRSTWQVGVIIFILSMG
+AAFMGYCLPYGQMSLWGLTVITNLLSAIPYIGTQLVLLVWGSFSVDQPTLNRFFSLHYVTPFIIAILVIIHLICLHNA
+NSKYSSSGSSNPLGISSNVDRIAFHPYYTYKDIVGFIVIISGLVYLVFYNPNLLGHSDNYIQGNPLVTPISIQAEWYL
+LPFYAMLRAIPSKLGGVIVMFGSLMILIVIPYMNTSLIRGMNNSPIGKIFYWIFVVNIIMLTKLGSLHAEEPYVMLTR
+ILTIYYFSYFIIIMPMIGHLENILMIKRS" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "apocytochrome b" } ,
+                              ec {
+                                "7.1.1.8" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 389 ,
+                              id
+                                local
+                                  str "G-cob" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-cox3" } ,
+                descr {
+                  title "cytochrome c oxidase subunit 3 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 270 ,
+                  seq-data
+                    ncbieaa "MIKRYPIQPYHLLSYSPWPLGASIAGLIVTIGAVLKMNSYGSIVIILGI
+IVLIMTIVLWFRDIIIEGSLMGYHTTYVRISITIGFILFIISEVMLFFSLFWAYFHSSLSPSIEIGSVWPPIGITAIN
+KYELPLTNTIILITSGATVTVSHNIIIDKSREAYRKGVRYLIITVILGTVFVILQGIEYKYSLYNITDSIYGTVFYAT
+TSLHGIHVIIGLIYIIVGLIRVINYSITREHHKGLEFAIYYWHRSRYNLVIIVYNILLSKSDGIE" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "cytochrome c oxidase subunit 3" } ,
+                              ec {
+                                "1.9.3.1" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 269 ,
+                              id
+                                local
+                                  str "G-cox3" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-orf188" } ,
+                descr {
+                  title "hypothetical protein (mitochondrion) [Genus species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 188 ,
+                  seq-data
+                    ncbieaa "MKYALNGKRNNKGPHNKDVIAVMIGILLGEGELEKRSKGIRLKIKKSNK
+NVEDLMWLHKFFASRGYCNPIRPKLVARVVRGGVEYSYKINTYTYGTLEWLYEMFYKDRKEKGISLELEKYITPLSIA
+VWSIVDYRGGVIRVSTKNLKREEVEKLSRIIKRKWNIESKVLDGKIEIPKRIGGNTSSHSE" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "hypothetical protein" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 187 ,
+                              id
+                                local
+                                  str "G-orf188" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-nad5" } ,
+                descr {
+                  title "NADH dehydrogenase subunit 5 (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 596 ,
+                  seq-data
+                    ncbieaa "MYIIIIMLPLLSFMLNSMLGRKIGKQGAIIISNIAMIISTIMAYIGSYE
+IIIRESVVRIDIREWVMSIGWTIQYDELTIMMCIIVLSISSAVFIYTSSYMENEKHLQRFYGYLSLFIFFMLVVITSN
+NYLVLFLGWEGIGISSYLLINYWSTRVEANRAAFQAIIMNRIGDWGVIVFIISIKNPGLEILVGTSKCGSESIMTIVS
+MFIILGALGKSAQIGLHNWLPLSMEGPTPVSALLHAATLVTAGVYIIIRSLDYMTDGSYLIIILIASSTSIMAAVSGI
+IVKDIKKVIAYSTCSQLGYMFLAIGMKQESMGAYHLINHAYFKALLFLSAGAIIHALNDEQDYRKMGGLIVYLPWTYT
+MNLIGSLSLLAIPFLTGYYSKEIILDYALSPLSQESMSIKVSKNWGYWVGTFTVILTTIYTMSLNYNIYFGRPRVVSR
+KVINKIKETSMRKSIALIYLSISSIIIGYITNDLAIFRSKTYEYEMSESGVWIYIPTLATVVGMIIVIISVMKPRGRV
+EGLIEEMGNISNNIIIRGVMMLAMTMQKNIDTGIINPWLVKESIMRVSRRGTSMMDKGIIQIYGYQIIVGVIVMIIII
+D" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "NADH dehydrogenase subunit 5" } ,
+                              ec {
+                                "7.1.1.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 595 ,
+                              id
+                                local
+                                  str "G-nad5" } } } } } } ,
+              seq {
+                id {
+                  local
+                    str "G-atp6" } ,
+                descr {
+                  title "ATP synthase F0 subunit a (mitochondrion) [Genus
+ species]" ,
+                  molinfo {
+                    biomol peptide ,
+                    tech concept-trans } } ,
+                inst {
+                  repr raw ,
+                  mol aa ,
+                  length 227 ,
+                  seq-data
+                    ncbieaa "MNGNPLEQFRIYITPIMITNITIIMIIGIIVYTISIGLSNKLGTRWEII
+KMSIIATIIGLYKSIIKGEVKRLVMIIIIFSTILTSNVLGLIPYGFTPTTHISLTVSISLTIMIGITIMGNKSIKFYS
+IFIPSGTPIYLVPLLVGIELISYISRVFSLALRLTANILAGHTLMLTIGTLGYNNSMGVVAVVILIGIYILETLVAVV
+QSYVFVLLTCSYINDVSLSSGQ" } ,
+                annot {
+                  {
+                    data
+                      ftable {
+                        {
+                          data
+                            prot {
+                              name {
+                                "ATP synthase F0 subunit a" } ,
+                              ec {
+                                "7.1.2.2" } } ,
+                          location
+                            int {
+                              from 0 ,
+                              to 226 ,
+                              id
+                                local
+                                  str "G-atp6" } } } } } } } ,
+            annot {
+              {
+                data
+                  ftable {
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-cox1" ,
+                      location
+                        int {
+                          from 0 ,
+                          to 1613 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-atp8" ,
+                      location
+                        int {
+                          from 4219 ,
+                          to 4359 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-nad3" ,
+                      location
+                        int {
+                          from 4771 ,
+                          to 4995 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-orf177" ,
+                      location
+                        int {
+                          from 4940 ,
+                          to 5473 ,
+                          strand minus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-nad4L" ,
+                      location
+                        int {
+                          from 6182 ,
+                          to 6457 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-atp9" ,
+                      location
+                        int {
+                          from 6483 ,
+                          to 6719 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-nad4" ,
+                      location
+                        int {
+                          from 7436 ,
+                          to 8768 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-nad1" ,
+                      location
+                        int {
+                          from 8873 ,
+                          to 9805 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-cox2" ,
+                      location
+                        int {
+                          from 9886 ,
+                          to 10587 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-cob" ,
+                      location
+                        int {
+                          from 13318 ,
+                          to 14490 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-cox3" ,
+                      location
+                        int {
+                          from 14502 ,
+                          to 15314 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } ,
+                          code-break {
+                            {
+                              loc
+                                int {
+                                  from 15786 ,
+                                  to 15788 ,
+                                  strand plus ,
+                                  id
+                                    local
+                                      str "C_0" } ,
+                              aa
+                                ncbieaa 77 } } } ,
+                      comment "LAGLIDADG" ,
+                      product
+                        whole
+                          local
+                            str "G-orf188" ,
+                      location
+                        int {
+                          from 15786 ,
+                          to 16352 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-nad5" ,
+                      location
+                        mix {
+                          int {
+                            from 15372 ,
+                            to 15785 ,
+                            strand plus ,
+                            id
+                              local
+                                str "C_0" } ,
+                          int {
+                            from 16593 ,
+                            to 17969 ,
+                            strand plus ,
+                            id
+                              local
+                                str "C_0" } } } ,
+                    {
+                      data
+                        cdregion {
+                          frame one ,
+                          code {
+                            id 1 } } ,
+                      product
+                        whole
+                          local
+                            str "G-atp6" ,
+                      location
+                        int {
+                          from 17988 ,
+                          to 18671 ,
+                          strand plus ,
+                          id
+                            local
+                              str "C_0" } } } } } } } } } }

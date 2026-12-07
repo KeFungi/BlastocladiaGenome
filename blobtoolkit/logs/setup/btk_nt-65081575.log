@@ -1,0 +1,12 @@
+which: no gsutil in (/home/yihongke/miniconda3/envs/blobtoolkit/bin:/home/yihongke/.nvm/versions/node/v20.19.5/bin:/home/yihongke/signalp-4.1:/home/yihongke/edirect:/home/yihongke/miniconda3/condabin:/home/yihongke/.local/bin:/home/yihongke/bin:/opt/TurboVNC/bin:/sw/pkgs/arc/usertools/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/dell/srvadmin/sbin:/usr/lpp/mmfs/bin:/opt/dell/srvadmin/sbin)
+which: no gcloud in (/home/yihongke/miniconda3/envs/blobtoolkit/bin:/home/yihongke/.nvm/versions/node/v20.19.5/bin:/home/yihongke/signalp-4.1:/home/yihongke/edirect:/home/yihongke/miniconda3/condabin:/home/yihongke/.local/bin:/home/yihongke/bin:/opt/TurboVNC/bin:/sw/pkgs/arc/usertools/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/dell/srvadmin/sbin:/usr/lpp/mmfs/bin:/opt/dell/srvadmin/sbin)
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt (92 volumes) ...
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz...curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+corrupt https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz or https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz.md5 download, trying again.
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz...curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+corrupt https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz or https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz.md5 download, trying again.
+Downloading https://ftp.ncbi.nlm.nih.gov/blast/db/core_nt.00.tar.gz...curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+curl: (4) A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+too many failures, aborting download! Please try again later or use the --source aws option

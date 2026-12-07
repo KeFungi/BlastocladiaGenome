@@ -1,0 +1,45 @@
+#nexus
+
+BEGIN Taxa;
+DIMENSIONS ntax=11;
+TAXLABELS
+[1] 'Blastocladia_pringsheimii_YHK116.proteins'
+[2] 'GCA_000182925.2.proteins'
+[3] 'GCA_002102555.1.proteins'
+[4] 'GCA_025349905.2.proteins'
+[5] 'GCA_025594325.1.proteins'
+[6] 'GCA_025602915.1.proteins'
+[7] 'GCA_026937265.1.proteins'
+[8] 'GCA_027604645.1.proteins'
+[9] 'GCA_027604705.1.proteins'
+[10] 'GCA_051624525.1.proteins'
+[11] 'GCA_900157425.1.proteins'
+;
+END; [Taxa]
+
+BEGIN Splits;
+DIMENSIONS ntax=11 nsplits=19;
+FORMAT labels=no weights=yes confidences=no intervals=no;
+MATRIX
+	100	 1,
+	100	 8,
+	100	 9,
+	100	 8 9,
+	100	 1 8 9,
+	100	 3,
+	100	 4,
+	100	 3 4,
+	100	 5,
+	100	 3 4 5,
+	100	 2 6 7 10 11,
+	100	 7,
+	100	 2 6 10 11,
+	100	 10,
+	100	 2 6 11,
+	100	 6,
+	100	 2 11,
+	100	 11,
+	100	 2,
+;
+END; [Splits]
+

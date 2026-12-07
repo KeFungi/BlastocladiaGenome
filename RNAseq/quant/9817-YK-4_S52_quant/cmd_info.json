@@ -1,0 +1,12 @@
+{
+    "salmon_version": "1.10.3",
+    "index": "RNAseq/Blastocladia_pringsheimii_YHK116.mrna-transcripts",
+    "libType": "IU",
+    "gcBias": [],
+    "mates1": "RNAseq/reads/9817-YK-4_S52_R1_001.fastq.gz",
+    "mates2": "RNAseq/reads/9817-YK-4_S52_R2_001.fastq.gz",
+    "threads": "8",
+    "validateMappings": [],
+    "output": "RNAseq/quant/9817-YK-4_S52_quant",
+    "auxDir": "aux_info"
+}

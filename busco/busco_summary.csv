@@ -1,0 +1,10 @@
+genome_id,strain,busco_version,lineage,lineage_creation,n_markers,complete_pct,single_pct,dup_pct,frag_pct,missing_pct,complete_n,single_n,dup_n,frag_n,missing_n,internal_stop_n,scaffolds,total_length,scaffold_n50
+GCA_002102555.1,Catenaria anguillulae PL171,6.0.0,fungi_odb12,2026-05-22,1122,75.8,45.5,30.4,3.9,20.2,851,510,341,44,227,429,509,41337528,217 kbp
+GCA_025349905.2,Blastocladiella britannica JEL711,6.0.0,fungi_odb12,2026-05-22,1122,67.2,66.9,0.3,6.3,26.5,754,751,3,71,297,403,1504,19075314,23 kbp
+GCA_025594325.1,Blastocladiella emersonii ATCC 22665,6.0.0,fungi_odb12,2026-05-22,1122,79.3,77.9,1.4,4.0,16.7,890,874,16,45,187,438,21,32654225,2 Mbp
+GCA_025602915.1,Paraphysoderma sedebokerense JEL821,6.0.0,fungi_odb12,2026-05-22,1122,88.4,81.9,6.5,2.5,9.1,992,919,73,28,102,443,379,27876074,239 kbp
+GCA_026937265.1,Coelomomyces lativittatus ClRM-AVA-1,6.0.0,fungi_odb12,2026-05-22,1122,42.5,42.1,0.4,15.2,42.3,477,472,5,170,475,210,5002,21857322,6 kbp
+GCA_027604645.1,Allomyces javanicus California 12,6.0.0,fungi_odb12,2026-05-22,1122,76.4,68.4,8.0,3.9,19.7,857,767,90,44,221,431,763,29927322,104 kbp
+GCA_027604705.1,Allomyces arbuscula Burma 1F,6.0.0,fungi_odb12,2026-05-22,1122,81.6,78.2,3.4,3.6,14.9,915,877,38,40,167,461,362,26482826,317 kbp
+GCA_051624525.1,Sorochytrium milnesiophthora CZEUM2018,6.0.0,fungi_odb12,2026-05-22,1122,82.7,80.8,1.9,3.7,13.5,928,907,21,42,152,443,222,24905392,427 kbp
+YHK116,Blastocladia pringsheimii YHK116,6.0.0,fungi_odb12,2026-05-22,1122,75.7,70.5,5.2,3.5,20.9,849,791,58,39,234,448,126,30611988,416 kbp
