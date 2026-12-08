@@ -36,6 +36,11 @@ CAPTIONS[7] = (f"Table S7. The {len(_s7)} fungi_odb12 markers absent from at lea
 
 OUT = "submission"
 
+# supplementary tables are numbered by first citation in the manuscript text;
+# the CAPTIONS and file keys above are the content numbers, renumbered at the end
+TABLE_ORDER = [6, 7, 2, 8, 9, 10, 11, 12, 13, 14, 1, 3, 4, 5]
+RENUMBER = {old: new for new, old in enumerate(TABLE_ORDER, 1)}
+
 FIGURES = [
     ("Figure_1_morphology.jpg",             "data/figure_src/Figure_1_morphology.jpg"),
     ("Figure_2_comparative_genomics.pdf",   "plots/comparative_genomics.pdf"),
@@ -164,6 +169,20 @@ print(f"copied {len(FIGURES) + len(TABLES) - len(missing)} of {len(FIGURES) + le
 for dst, src in missing:
     print(f"  MISSING  {dst:38s} <- {src}")
 
+
+# apply the citation-order numbering to the files and captions
+staged = []
+for f in glob.glob(f"{OUT}/Table_S*.csv"):
+    old = int(re.search(r"_S(\d+)_", f).group(1))
+    tmp = f.replace(f"Table_S{old}_", f"tmp_S{RENUMBER[old]}_")
+    os.rename(f, tmp)
+    staged.append(tmp)
+for f in staged:
+    os.rename(f, f.replace("tmp_S", "Table_S"))
+CAPTIONS = {RENUMBER[old]: re.sub(r"^Table S\d+\.", f"Table S{RENUMBER[old]}.", cap)
+            for old, cap in CAPTIONS.items()}
+for old, new in sorted(RENUMBER.items(), key=lambda x: x[1]):
+    print(f"Table S{old:<2d} -> Table S{new}")
 
 # one workbook, a sheet per table, the caption on the first row
 def write_workbook(path):
